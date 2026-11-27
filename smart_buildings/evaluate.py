@@ -44,7 +44,15 @@ from smart_buildings.baselines.pid import PIDPolicy
 # from. They are base classes, not runnable policies, so only the leaf is
 # imported here.
 from smart_buildings.baselines.pid_plus import PIDWaterResetPolicy
-from smart_buildings.baselines.transfer_policy import TransferPolicy
+from smart_buildings.baselines.transfer_policy import TransferPolicy, TransferPolicyV1
+from smart_buildings.baselines.transfer_policy_v3 import TransferPolicyV3
+from smart_buildings.baselines.transfer_policy_v5 import (
+    TransferPolicyV5, TransferPolicyV5NoMargin, TransferPolicyV5EcoRecovery, TransferPolicyV5RecoveryOnly,
+    TransferPolicyV5CoolingFlow, TransferPolicyV5CoolingFlowMild, TransferPolicyV5HeatPriority,
+)
+from smart_buildings.baselines.transfer_policy_v4 import (
+    TransferPolicyV4, TransferPolicyV4StabilityOnly, TransferPolicyV4PressureOnly,
+)
 
 # Gin registration imports. These are intentionally kept even if not directly
 # referenced below, because gin needs the configurables to be imported before
@@ -77,9 +85,9 @@ from smart_buildings.smart_control.utils.scenario_generator import (
 
 # Runnable policies, keyed by what you pass to --policies.
 #
-# "transfer" is the template you edit: it lives in baselines/transfer_policy.py,
-# ships returning the zero action, and its module docstring is the interface
-# contract. Register your own policy here.
+# "transfer" is the editable V2 controller. "transfer_v1" preserves its
+# previous cooling rule for controlled comparisons. Both live in
+# baselines/transfer_policy.py, whose docstring is the interface contract.
 #
 # The other five are hand-written reference controllers. Four of them --
 # bang_bang, fixed_setpoint, pid and pid_water -- form the fixed baseline set
@@ -90,6 +98,18 @@ from smart_buildings.smart_control.utils.scenario_generator import (
 # There is no learned baseline, and no policy here requires torch.
 POLICY_MAP: dict[str, type[Any]] = {
     "transfer": TransferPolicy,
+    "transfer_v1": TransferPolicyV1,
+    "transfer_v3": TransferPolicyV3,
+    "transfer_v4": TransferPolicyV4,
+    "transfer_v4_stability": TransferPolicyV4StabilityOnly,
+    "transfer_v4_pressure": TransferPolicyV4PressureOnly,
+    "transfer_v5": TransferPolicyV5,
+    "transfer_v5_no_margin": TransferPolicyV5NoMargin,
+    "transfer_v5_eco_recovery": TransferPolicyV5EcoRecovery,
+    "transfer_v5_recovery": TransferPolicyV5RecoveryOnly,
+    "transfer_v5_cooling_flow": TransferPolicyV5CoolingFlow,
+    "transfer_v5_cooling_flow_mild": TransferPolicyV5CoolingFlowMild,
+    "transfer_v5_heat_priority": TransferPolicyV5HeatPriority,
     # The baseline set.
     "bang_bang": BangBangPolicy,
     "fixed_setpoint": FixedSetpointPolicy,

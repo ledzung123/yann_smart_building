@@ -15,6 +15,10 @@ The competition runs on Kaggle. For the rules, the leaderboard, the submission
 template and how to enter, see the competition page:
 **<https://www.kaggle.com/competitions/neurips-2026-smart-buildings/>**
 
+## Team documentation
+
+Vietnamese guide: [TransferPolicy V1 and V2: design, results, limitations, and reproduction](docs/transfer-policy-v1-v2.md).
+
 ## Task
 
 **Action (hybrid, per step):** for each air handler and the hot-water pump, a
@@ -93,9 +97,13 @@ python -m smart_buildings.evaluate
 ```
 
 That runs `transfer`, the starter policy in
-`smart_buildings/baselines/transfer_policy.py`. As shipped it returns the zero
-action every step, so the evaluator works out of the box and you have a running
-shape to edit. **That file is where you write your policy.**
+`smart_buildings/baselines/transfer_policy.py`. In this working copy it contains
+a simple proportional controller: each zone requests heating/cooling against
+its observed comfort band, AHU pressure follows the largest request, and the
+hot-water pump runs only when heating is requested. V2 fixes the cooling
+supply-air setpoint at 290 K (16.85 C). The previous demand-dependent rule is
+available as `--policies transfer_v1` for comparison. **That file is where you
+write your policy.**
 
 The 30 scenarios are 6 buildings against 30 weather strips, paired so that each
 building sees one strip per station and no strip is used twice. Strips are named
@@ -177,6 +185,20 @@ episode is less negative, so a weaker policy can look better.
 
 This writes `smart_buildings/results/<building>/<weather>/<policy>/summary.json`
 (plus charts and time series) for every scenario.
+
+For the local V2 experiment, compare its fixed cooling-air target against V1
+and `pid_water` on the same seven-day windows:
+
+```bash
+python -m smart_buildings.evaluate --policies transfer_v1 transfer pid_water \
+    --buildings building_train_1 --weathers fairbanks_1 phoenix_5 \
+    --steps 2016 --results-dir results/policy_v2_7days
+python compare_transfer_versions.py results/policy_v2_7days --steps 2016
+```
+
+The comparison script checks matching horizons, timestamps and occupancy,
+then writes a comparison chart and tables. Its mean loss is diagnostic;
+seven-day returns are not comparable to the shipped 30-day baseline returns.
 
 ## Generating more training data
 

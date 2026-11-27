@@ -1,0 +1,22 @@
+{
+  "policy_version": "V3",
+  "template_url": "https://www.kaggle.com/code/ayushrai1114/transferpolicy-notebook",
+  "source_hashes": {
+    "smart_buildings/baselines/transfer_policy.py": "50bf2a46b9af8d28e2405cb3ee65196458722de8450dfc7f0db6891cfe4028e2",
+    "smart_buildings/baselines/transfer_policy_v3.py": "8f7682103fc27d6ca0de016c773a0b29d5470340606fde9ccbeda7beef73b45b"
+  },
+  "source_path": "smart_buildings/baselines/transfer_policy.py",
+  "source_sha256": "50bf2a46b9af8d28e2405cb3ee65196458722de8450dfc7f0db6891cfe4028e2",
+  "embedded_policy_sha256": "6f86567df74fe179f209cb77c08395d173f236173a03e0bbc859b7f62dd41a0e",
+  "notebook_sha256": "2eb58beddc08ea8674e02c1039684d2ee88ad48bcbdcbc5ea26b7601fc563ebe",
+  "build_python": "3.12.16",
+  "inference_dependencies": {
+    "numpy": "2.0.2"
+  },
+  "gateway_dependency": "kaggle_evaluation supplied by the competition input",
+  "learned_weights": [],
+  "policy_random_seeds": [],
+  "policy_is_deterministic": true,
+  "internet_required_by_policy": false,
+  "kaggle_execution_verified": false
+}

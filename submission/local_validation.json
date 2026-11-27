@@ -1,0 +1,56 @@
+{
+  "offline_policy_checks": "passed",
+  "external_network_blocked": true,
+  "notebook_code_cells_compile": true,
+  "scenarios": [
+    {
+      "scenario": "building_train_1/phoenix_5",
+      "observation_shape": [
+        352
+      ],
+      "continuous_shape": [
+        92
+      ],
+      "discrete_shape": [
+        5
+      ],
+      "exact_action_comparisons": 28,
+      "simulator_steps": 24,
+      "mean_comparison_and_validation_ms": 1.281433326463836
+    },
+    {
+      "scenario": "building_train_8/fairbanks_8",
+      "observation_shape": [
+        283
+      ],
+      "continuous_shape": [
+        71
+      ],
+      "discrete_shape": [
+        4
+      ],
+      "exact_action_comparisons": 28,
+      "simulator_steps": 24,
+      "mean_comparison_and_validation_ms": 1.031095826571497
+    },
+    {
+      "scenario": "building_train_2/singapore_1",
+      "observation_shape": [
+        703
+      ],
+      "continuous_shape": [
+        199
+      ],
+      "discrete_shape": [
+        10
+      ],
+      "exact_action_comparisons": 28,
+      "simulator_steps": 24,
+      "mean_comparison_and_validation_ms": 2.1610416588373482
+    }
+  ],
+  "official_gateway_installed_locally": false,
+  "gateway_transport_tested": false,
+  "kaggle_execution_verified": false,
+  "note": "Adapter interface checked with a contract stand-in; official gateway not executed."
+}
