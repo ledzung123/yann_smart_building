@@ -49,6 +49,7 @@ from smart_buildings.baselines.transfer_policy_v3 import TransferPolicyV3
 from smart_buildings.baselines.transfer_policy_v5 import (
     TransferPolicyV5, TransferPolicyV5NoMargin, TransferPolicyV5EcoRecovery, TransferPolicyV5RecoveryOnly,
     TransferPolicyV5CoolingFlow, TransferPolicyV5CoolingFlowMild, TransferPolicyV5HeatPriority,
+    TransferPolicyV5Tuned,
 )
 from smart_buildings.baselines.transfer_policy_v4 import (
     TransferPolicyV4, TransferPolicyV4StabilityOnly, TransferPolicyV4PressureOnly,
@@ -110,6 +111,7 @@ POLICY_MAP: dict[str, type[Any]] = {
     "transfer_v5_cooling_flow": TransferPolicyV5CoolingFlow,
     "transfer_v5_cooling_flow_mild": TransferPolicyV5CoolingFlowMild,
     "transfer_v5_heat_priority": TransferPolicyV5HeatPriority,
+    "transfer_v5_tuned": TransferPolicyV5Tuned,
     # The baseline set.
     "bang_bang": BangBangPolicy,
     "fixed_setpoint": FixedSetpointPolicy,

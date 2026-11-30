@@ -90,4 +90,91 @@ Bốn rollout mới đều đủ 2.016 bước: bỏ margin Phoenix 231 giây; e
 
 Kiểm thêm cơ hội economizer từ log V4: trên Phoenix, nhiệt độ ngoài trời 300,95–319,25 K; không có bước có người nào ngoài trời mát hơn nhiệt hồi toàn building ít nhất 1 K (0/779). Fairbanks có 624/624 bước như vậy nhưng đang thiếu nhiệt. Đây chỉ là sàng lọc từ log hồi khí toàn building, không phải sensor hồi khí từng AHU hoặc chứng minh hiệu quả economizer; chưa chọn tăng khí ngoài trời làm hướng chính.
 
-**Bước tiếp theo:** chẩn đoán giới hạn công suất làm lạnh và phối hợp nhiệt độ gió cấp–lưu lượng–reheat từ V4, ưu tiên những AHU/zone còn lệch nhiều; sau đó thiết kế nhóm điều khiển theo tải thực. Tạm dừng quét margin/eco/preheat hiện tại, không chạy validation cho bản chưa đạt. Đây chưa phải bước cuối V5 và chưa có bằng chứng V5 cải thiện đáng kể.
+## Thử điều khiển theo tải — hoàn tất ngày 28/11
+
+Ba class bổ sung nằm trong cùng file V5, không thêm file nguồn: `transfer_v5_cooling_flow` (285 K), `transfer_v5_cooling_flow_mild` (288 K), `transfer_v5_heat_priority`. Nhánh làm lạnh kế thừa V4, chỉ chạy khi ngoài trời ấm và AHU không có zone cần sưởi: giảm nhiệt độ cấp, đồng thời giảm damper/áp suất theo xấp xỉ `Q ~ damper × sqrt(pressure)` để giữ công suất lạnh. Nhánh ưu tiên nhiệt giữ gió/bơm/nhiệt độ nước V4, chỉ khi thiếu nhiệt lớn nhất > 5 K mới đổi van từ `min(heat/2, 1)` thành `heat/max_heat`, thử phân bổ nước theo mức thiếu nhiệt. Đây là giả thuyết điều khiển, không phải giải tối ưu công suất có bảo đảm.
+
+Đã phát hiện lỗi ở lượt 285 K đầu: measurement AHU-system là `ahu_1_outside_air_temperature_sensor`, không phải tên chung `outside_air_temperature_sensor`; giải chuẩn hóa theo tên chung làm đọc sai. Đã sửa và thêm test cho cả raw/prefixed-normalized sensor; V4 không đọc sensor này nên không bị ảnh hưởng. **Loại cả hai lượt đầu 285 K khỏi chọn ứng viên**, giữ log và [experiment_status.json](../results/v5_cooling_flow_screen/experiment_status.json), không ghi đè. Lượt 288 K sau sửa là kết quả hợp lệ.
+
+| Hướng hợp lệ | Fairbanks: mean loss / so V4 | Phoenix: mean loss / so V4 | Quyết định |
+| --- | --- | --- | --- |
+| V4 | 0,128948 / mốc | 0,054506 / mốc | Giữ đối chứng/bản nộp |
+| Gió cấp 288 K + giảm lưu lượng | 0,128948 / trùng V4 | 0,057081 / **tăng 4,73%** | Không chọn |
+| Ưu tiên nước nóng | 0,170502 / **tăng 32,23%** | 0,054506 / trùng V4 | Không chọn |
+
+Ở Phoenix, bản 288 K giảm energy loss 8,62% nhưng comfort tăng 18,75%, carbon tăng 1,83%. Ở Fairbanks, ưu tiên nước nóng làm comfort tăng 64,40%, energy tăng 15,84%, carbon tăng 14,52%. Chưa có V5 thắng V4 ổn định; không dùng các lợi ích đơn lẻ để kết luận đã cải tiến.
+
+Hai lượt ưu tiên nhiệt tối 27/11 bị gián đoạn ở 1.440/2.016, không có checkpoint/process còn sống khi kiểm tra sáng 28/11. Đã chạy lại đúng hai lượt vào [v5_heat_priority_screen_retry](../results/v5_heat_priority_screen_retry), mỗi lượt 2.016 bước, khoảng 261 giây khi chạy đồng thời. Giữ thư mục cũ làm bằng chứng gián đoạn. Hai lượt 288 K đã hoàn tất trước đó trong khoảng 282/285 giây, không chạy lại. Các đối chứng đều tái dùng; timestamp/occupancy/thời tiết và hash simulator/V2–V4/config khớp. Nguồn giữ nguyên trong từng rollout.
+
+**34 test đều qua; không chọn hai hướng này, không chạy validation/đóng gói V5.** Không đổi V1–V4 hoặc notebook. Tổng hợp máy đọc được: [v5_followup_summary.json](../results/v5_followup_summary.json); bảng từng lượt trong thư mục kết quả tương ứng. Mọi lượt của đợt này đã kết thúc, không còn mô phỏng chạy ngầm.
+
+## Đo V4 và chốt đợt tìm kiếm tham số — 28/11
+
+Đã mở rộng [trace_heating.py](../trace_heating.py) để chọn V4 và thư mục đối chứng; giữ chế độ V2 mặc định. Không sửa policy V1–V4, vật lý simulator hoặc notebook. Đã đo **720 bước/case** trên building 1/Fairbanks và Phoenix, mỗi lượt khoảng 105–106 giây khi chạy đồng thời. Cả hai hoàn tất; timestamp/occupancy khớp, nhiệt độ/reward sai lệch tối đa `5,69e-14`, trong dung sai `1e-10`. Hash nguồn policy/simulator được đối chiếu với cache và kiểm tra không đổi trong lượt đo. Đây là prefix ngắn, không thay kết quả 2.016 bước.
+
+| Mẫu zone có người | Fairbanks | Phoenix |
+| --- | ---: | ---: |
+| Số mẫu lạnh / nóng so với dải tại thời điểm solver | 2.186 / 159 | 451 / 3.834 |
+| Mẫu lạnh chạm giới hạn nhiệt độ gió ra | 57,64% | 21,29% |
+| Mẫu lạnh có nhiệt ròng âm | 40,53% | 30,38% |
+| Mẫu lạnh bị giới hạn tổng lưu lượng AHU | 0% | 0% |
+
+**Diễn giải:** Chưa có cơ sở ưu tiên tăng nhiệt độ nước ở Fairbanks: nước thực tế đã gần mục tiêu, chỉ khoảng 1,05% mẫu lạnh thấp hơn mục tiêu >2 K. Trong mẫu thiếu nhiệt >3 K, 84,56% chạm giới hạn gió ra; giảm gió thêm có thể làm giảm nhiệt mang vào phòng. Tuy nhiên nhiều mẫu lạnh nhẹ vẫn bị gió cấp lạnh kéo nhiệt xuống, nên tăng gió đồng loạt cũng chưa có cơ sở. Cần tìm phối hợp lượng gió và độ mạnh phản hồi. Phoenix khi AHU bật chủ yếu đã cấp lạnh đúng chiều; chỉ 3,70% mẫu nóng mở hết damper, không có dấu hiệu chạm trần tổng lưu lượng trong prefix này. Ưu tiên phối hợp gain với nhiệt độ gió cấp thay vì giảm lưu lượng theo công thức vừa thất bại.
+
+Nhiệt ròng ở đây tính theo nhiệt độ zone trước solver; occupancy lấy thụ động từ reward sau bước. Policy quyết định bằng observation trước đó, vì vậy các mẫu chuyển lịch/trễ một bước không chứng minh action sai. Khi AHU tắt, luồng khí sàn số học chỉ tạo khoảng 0,045 W ở Phoenix: không gọi đây là sưởi ngược đáng kể. Chẩn đoán dùng thêm ngưỡng ±1 W. Dữ liệu và hash: [v4_trace/](../results/v4_trace/), [diagnosis.json](../results/v4_trace/diagnosis.json).
+
+**Đợt tìm kiếm đã thực hiện:** đồng thời 3 tham số, 8 tổ hợp của `HEATING_AIRFLOW_SCALE ∈ {0.40, 0.65}`, `FULL_DEMAND_K ∈ {1.25, 2.75}`, `COOLING_SUPPLY_K ∈ {289, 291}`. V4 `(0.5, 2, 290)` giữ làm đối chứng từ cache. `FULL_DEMAND_K` tác động cả damper, reheat và nhu cầu nước; phải đánh giá cả comfort/energy/carbon, không xem là chỉ chỉnh quạt. Đây là miền thử có cơ sở vật lý, chưa phải bộ tham số tối ưu.
+
+Sàng lọc 720 bước trên hai case, tối đa hai ứng viên tốt chạy 2.016 bước/case; ưu tiên ứng viên giảm mean loss và không làm từng case xấu hơn V4 quá 1%, đồng thời xem riêng comfort. Giới hạn development 45 phút, tối đa hai rollout đồng thời; hết ngân sách thì dừng sau rollout đang chạy, không tự mở rộng. Chỉ một ứng viên qua cổng mới tới validation building 7; không chỉnh theo validation, giữ building 5/8. Quy định chi tiết: [parameter_search_plan.json](../results/v4_trace/parameter_search_plan.json). Prefix ngắn chỉ loại ứng viên kém, không đủ kết luận thắng.
+
+### Kết quả tìm kiếm — 28/11
+
+Thêm một class `TransferPolicyV5Tuned` trong [file V5](../smart_buildings/baselines/transfer_policy_v5.py), mặc định khớp V4; cấu hình được nạp qua `--policy-config` của [screen_policy.py](../screen_policy.py) và ghi vào manifest/hash. File mới duy nhất là [search_v5_parameters.py](../search_v5_parameters.py), tự chạy 8 tổ hợp rồi tối đa hai bản xác nhận dài; không thêm class cho từng tổ hợp hoặc sửa V1–V4/notebook. Đã qua **37 test**, gồm mặc định tương đương V4, tác động tham số và chặn cấu hình sai.
+
+Đã hoàn tất 16 lượt sàng lọc 720 bước và 4 lượt xác nhận 2.016 bước. Hai bản tốt nhất vòng ngắn là 03/04; chỉ khác nhiệt độ gió lạnh 289/291 K. Timestamp, occupancy, thời tiết và physics/config được kiểm tra tương thích cache V4. Bảng dưới là **mean loss trên 2.016 bước, thấp hơn tốt hơn**:
+
+| Bản | Fairbanks | Phoenix | Trung bình / so V4 |
+| --- | ---: | ---: | ---: |
+| V4 đối chứng | 0,128948 | 0,054506 | 0,091727 / mốc |
+| Tổ hợp 03 | 0,112348 | 0,043066 | 0,077707 / **−15,28%** |
+| Tổ hợp 04 | 0,112348 | 0,050937 | 0,081642 / −10,99% |
+
+**Chọn 03 để validation**, với cấu hình cố định [candidate_03.json](../results/v5_parameter_search/configs/candidate_03.json): gió sưởi `0.4`, đạt yêu cầu tối đa ở độ lệch `2.75 K`, gió lạnh `289 K`. Đây vẫn là luật V4 được chỉnh phối hợp, không ghép các nhánh lịch/recovery đã thất bại. Trên development, phản hồi nhẹ hơn và gió sưởi thấp hơn giúp giảm loss năng lượng/carbon; chưa suy ra hiệu quả trên tòa nhà mới.
+
+Đánh đổi cần nhớ: Fairbanks tổng loss giảm **12,87%**, nhưng comfort loss **tăng 9,39%**; energy/carbon giảm 27,18%/23,67%. Phoenix tổng giảm **20,99%**, cả comfort/energy/carbon đều giảm (7,47%/31,39%/34,08%). Không gọi đây là thắng mọi thành phần hoặc dự đoán điểm Kaggle.
+
+Một lượt Fairbanks bị `WinError 5` khi thay file tiến độ. Đã thêm retry có giới hạn cho ghi JSON, kiểm tra khóa tạm thời/lỗi kéo dài; chỉ chạy lại lượt lỗi vào `retry_01`, tái dùng toàn bộ lượt hoàn tất. Log cũ và provenance sửa runner được giữ. `--resume` tái dùng các lượt hoàn tất, chạy lại phần chưa hoàn tất vào đường dẫn mới; thay đổi policy/physics/config/plan sẽ bị chặn. Khi sửa riêng runner, phải có audit hash trước/sau.
+
+Đầu ra cần xem: [search_summary.json](../results/v5_parameter_search/search_summary.json) (quyết định và đường dẫn từng lượt), [screen_ranking.json](../results/v5_parameter_search/screen_ranking.json) (đủ 8 tổ hợp), [audit.json](../results/v5_parameter_search/audit.json) (20 lượt hoàn tất, hash V1–V4/notebook giữ nguyên). Chạy bằng `.venv/Scripts/python.exe search_v5_parameters.py --output-dir results/<thu_muc_moi>`; xem `search_status.json`, chi tiết bước trong log từng case. Các lượt đã kết thúc, không còn mô phỏng của đợt này chạy ngầm.
+
+### Validation building 7 — hoàn tất 28/11
+
+Giữ nguyên cấu hình 03 `(0.4, 2.75, 289 K)`, chạy hai case **2.016 bước**, khoảng 148 giây/lượt khi chạy đồng thời; đối chứng V4 tái dùng. Chỉ mở validation cho bản đã được chọn qua `--selection-record` trong [screen_policy.py](../screen_policy.py): kiểm tra cấu hình/hash, mã policy và kết quả development hoàn tất. Kiểm tra đã qua: chấp nhận bản chọn; chặn đổi tham số, horizon hoặc hash. Không sửa policy, không thêm file nguồn và không tìm tham số trên validation.
+
+| Case | Mean loss V4 | Mean loss ứng viên 03 | So V4 |
+| --- | ---: | ---: | ---: |
+| Fairbanks 7 | 0,031080 | 0,021665 | **−30,29%** |
+| Phoenix 3 | 0,020962 | 0,019717 | **−5,94%** |
+| Trung bình | 0,026021 | 0,020691 | **−20,48%** |
+
+**Qua gate đã ghi trước khi xem kết quả:** mean loss giảm và không case nào xấu hơn 1%. Fairbanks comfort/energy/carbon loss giảm 10,58%/66,39%/45,92%. Phoenix comfort loss **tăng 7,07%**, energy/carbon giảm 24,76%/28,17%; không phải thắng mọi thành phần. Timestamp, occupancy, thời tiết khớp đối chứng; toàn bộ hash manifest giữ nguyên trong các lượt. Action local khoảng 1,51–1,57 ms/lần, chưa chứng nhận runtime Kaggle.
+
+Chi tiết: [validation_summary.json](../results/v5_tuned_validation_building7/validation_summary.json), [comparison.csv](../results/v5_tuned_validation_building7/comparison.csv); quy tắc trước phép đo ở [protocol.json](../results/v5_tuned_validation_building7/protocol.json). Building 7 đã từng đánh giá V3/V4, nên đây là kiểm tra một ứng viên V5 cố định trên nhóm validation, không phải final holdout chưa từng dùng. Giữ building 5/8. Hai lượt đã kết thúc.
+
+### Xác nhận building 4 — hoàn tất 28/11
+
+Giữ nguyên cấu hình 03 và chạy hai case 2.016 bước, tái dùng V4. Runner chỉ mở `confirmation` khi `--selection-record` khớp bản chọn và `--validation-record` xác nhận đã qua building 7. Đã kiểm tra chặn validation thất bại, khác ứng viên, chưa hoàn tất hoặc khác tham số. Không sửa policy hoặc thêm file nguồn.
+
+| Case | Mean loss V4 | Mean loss V5 | So V4 |
+| --- | ---: | ---: | ---: |
+| Fairbanks 4 | 0,013110 | 0,011105 | **−15,30%** |
+| Phoenix 8 (building 4) | 0,009818 | 0,009365 | **−4,62%** |
+| Trung bình | 0,011464 | 0,010235 | **−10,72%** |
+
+**Qua gate, giữ cấu hình 03 để đóng gói.** Fairbanks giảm comfort/energy/carbon loss 4,18%/34,44%/35,09%. Phoenix comfort loss **tăng 7,23%**, energy/carbon giảm 23,20%/35,11%; vẫn có đánh đổi. Số lần chuyển trạng thái AHU giảm trên cả hai case. Gộp bốn case validation/xác nhận building 7/4, mean loss giảm **17,50%** so V4; không phải ước lượng điểm Kaggle.
+
+Hai lượt hoàn tất khoảng 693 giây/lượt khi chạy đồng thời; action khoảng 5,15–5,16 ms. Đây là đo local, cần benchmark Bang-Bang cùng điều kiện trước khi kết luận giới hạn runtime. Timestamp/occupancy/thời tiết khớp cache, hash manifest và nguồn V1–V4/notebook V4 giữ nguyên. Building 4/7 đã được dùng cho các phiên bản trước; chưa mở final holdout building 5/8.
+
+Kết quả đầy đủ: [confirmation_summary.json](../results/v5_tuned_confirmation_building4/confirmation_summary.json), [comparison.csv](../results/v5_tuned_confirmation_building4/comparison.csv); gate ghi trước phép đo trong [protocol.json](../results/v5_tuned_confirmation_building4/protocol.json). Các lượt đã kết thúc, không còn mô phỏng của đợt này chạy ngầm.
+
+**Bước tiếp theo là bước cuối chuẩn bị notebook V5:** bổ sung xuất V5 vào công cụ đóng gói hiện có, nhúng đúng cấu hình 03, kiểm tra action tương đương bản local, offline/interface và runtime so Bang-Bang. Chỉ sau khi qua các kiểm tra mới giao notebook để nộp. Hiện **chưa đóng gói/nộp V5**; V4 vẫn là bản nộp hiện tại.

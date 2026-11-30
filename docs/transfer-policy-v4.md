@@ -2,6 +2,8 @@
 
 Ngày bắt đầu: 27/11/2026. V4 là ứng viên thử nghiệm kế thừa V3; chưa thay bản nộp V3. Theo yêu cầu rút ngắn thời gian, gộp các thay đổi cùng nhóm AHU thay vì đo từng thay đổi riêng ngay từ đầu.
 
+Cập nhật 28/11: người dùng báo đã nộp V4, điểm Kaggle **0,03478** (V3: 0,04664; V2: 0,05635). Chưa trực tiếp đối chiếu submission/version; các đoạn bên dưới ghi lại quá trình thử và kiểm tra local trước khi nộp. Giữ bản chỉ áp suất làm đối chứng cho V5.
+
 ## Vấn đề và thay đổi
 
 V3 bật AHU khi bất kỳ zone nào vừa lệch khỏi dải comfort. Nhu cầu nhỏ dao động quanh ngưỡng có thể gây bật/tắt liên tục. V3 giảm cửa gió khi sưởi nhưng áp suất gió vẫn theo độ lệch nhiệt như V2. V4 thử ba thay đổi:

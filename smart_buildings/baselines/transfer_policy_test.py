@@ -10,6 +10,7 @@ from smart_buildings.baselines.transfer_policy_v5 import (
     TransferPolicyV5, TransferPolicyV5NoMargin, TransferPolicyV5EcoRecovery, TransferPolicyV5RecoveryOnly,
     TransferPolicyV5CoolingFlow,
     TransferPolicyV5HeatPriority,
+    TransferPolicyV5Tuned,
 )
 from smart_buildings.baselines.transfer_policy_v4 import (
     TransferPolicyV4, TransferPolicyV4StabilityOnly, TransferPolicyV4PressureOnly,
@@ -17,6 +18,36 @@ from smart_buildings.baselines.transfer_policy_v4 import (
 
 
 class TransferPolicyTest(unittest.TestCase):
+    def test_tuned_defaults_preserve_v4_for_thermal_and_mixed_demands(self):
+        for first, second in ((295, 296), (290, 295), (300, 295), (292, 299)):
+            obs = np.array([(first - 295) / 5, 294, 297, (second - 295) / 5, 294, 297])
+            for field in ("continuous_action", "discrete_action"):
+                np.testing.assert_array_equal(
+                    TransferPolicyV5Tuned(self.metadata, None).get_action(obs)[field],
+                    TransferPolicyV4PressureOnly(self.metadata, None).get_action(obs)[field])
+
+    def test_tuned_parameters_change_physical_outputs_without_mutating_v4(self):
+        parameters = {"HEATING_AIRFLOW_SCALE": .65, "FULL_DEMAND_K": 1.25,
+                      "COOLING_SUPPLY_K": 291.}
+        policy = TransferPolicyV5Tuned(self.metadata, None, parameters)
+        obs = np.array([-.4, 294, 297, .8, 294, 297])  # 293 K heating, 299 K cooling.
+        result = policy.get_action(obs)["continuous_action"]
+        self.assertAlmostEqual(float(result[8]), 2 * .65 / 1.25 - 1, places=6)
+        self.assertAlmostEqual(float(result[5]), 2 / 1.25 - 1, places=6)
+        self.assertAlmostEqual(float(result[4]), -.4, places=6)
+        self.assertEqual(TransferPolicyV4PressureOnly.FULL_DEMAND_K, 2.)
+        self.assertEqual(TransferPolicyV4PressureOnly.HEATING_AIRFLOW_SCALE, .5)
+        self.assertEqual(TransferPolicyV4PressureOnly.COOLING_SUPPLY_K, 290.)
+        parameters["FULL_DEMAND_K"] = 9
+        self.assertEqual(policy.FULL_DEMAND_K, 1.25)
+
+    def test_tuned_rejects_invalid_or_misspelled_parameters(self):
+        for params in ({"typo": 1}, {"FULL_DEMAND_K": 0}, {"FULL_DEMAND_K": float("nan")},
+                       {"FULL_DEMAND_K": True}, {"HEATING_AIRFLOW_SCALE": 1.1},
+                       {"COOLING_SUPPLY_K": 310}):
+            with self.subTest(parameters=params), self.assertRaises(ValueError):
+                TransferPolicyV5Tuned(self.metadata, None, params)
+
     def setUp(self):
         # Deliberately scrambled action indices catch accidental fixed offsets.
         ranges = {

@@ -1,4 +1,4 @@
-"""Trace unchanged V2 at its actual coil/solver boundary on development data.
+"""Trace an unchanged reference policy at its coil/solver boundary on development data.
 
 python trace_heating.py --steps 720 --max-wall-seconds 300
 All reward/occupancy reads are passive intercepts of existing calls.
@@ -29,6 +29,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--scenario", default="building_train_1/fairbanks_1")
     parser.add_argument("--steps", type=int, default=720)
+    parser.add_argument("--policy", choices=("transfer", "transfer_v4_pressure"), default="transfer")
+    parser.add_argument("--reference-results", type=Path, default=ROOT / "results/full_v1_v2")
     parser.add_argument("--max-wall-seconds", type=float, default=300)
     parser.add_argument("--output-dir", type=Path, default=ROOT / "results/heating_trace")
     args = parser.parse_args()
@@ -45,7 +47,21 @@ def main():
     policy_file = ROOT / "smart_buildings/baselines/transfer_policy.py"
     policy_hash = sha(policy_file)
     config = ROOT / "smart_buildings/training_scenarios" / args.scenario / "config.gin"
-    reference_path = ROOT / "results/full_v1_v2" / args.scenario / "transfer/timeseries.csv"
+    reference_dir = args.reference_results.resolve() / args.scenario / args.policy
+    reference_path = reference_dir / "timeseries.csv"
+    guarded = {config, policy_file, Path(__file__).resolve(),
+               ROOT / "smart_buildings/evaluate.py"}
+    if args.policy == "transfer_v4_pressure":
+        manifest = json.loads((reference_dir / "manifest.json").read_text())
+        for relative, expected_hash in manifest["source_hashes"].items():
+            relative_path = Path(relative.replace("\\", "/"))
+            if ("smart_control" in relative_path.parts or
+                    relative_path.name in ("transfer_policy.py", "transfer_policy_v3.py", "transfer_policy_v4.py")):
+                source = ROOT / relative_path
+                if sha(source) != expected_hash:
+                    raise ValueError(f"Reference source mismatch: {relative}")
+                guarded.add(source)
+    source_hashes = {str(p.relative_to(ROOT)): sha(p) for p in guarded}
     reference = pd.read_csv(reference_path, nrows=args.steps)
     if len(reference) != args.steps:
         raise ValueError("Reference rollout is too short")
@@ -56,7 +72,7 @@ def main():
     hvac = sim._hvac
     tracker = ev.SimulationTracker(env, capture_snapshots=False)
     meta = ev.create_building_meta_data(env, config.parent)
-    policy = ev.POLICY_MAP["transfer"](meta, env.action_spec())
+    policy = ev.POLICY_MAP[args.policy](meta, env.action_spec())
     latest, coils, captured = {}, {}, []
     original_reward = env.get_reward_info_and_response
 
@@ -159,16 +175,19 @@ def main():
                     print(f"Trace {step + 1}/{args.steps}; reference matches", flush=True)
                 if terminated or truncated:
                     break
-        ev.save_data(tracker, out, "transfer")
+        ev.save_data(tracker, out, args.policy)
         table = pd.read_csv(trace_path)
         occupied = table.reward_zone_occupancy > 0
         cold = table.zone_temp_k < table.heating_setpoint_k
         chosen = table.loc[occupied & cold]
-        summary = {"scenario": args.scenario, "policy": "unchanged V2", "steps": len(tracker.rewards),
+        hot = table.loc[occupied & (table.zone_temp_k > table.cooling_setpoint_k)]
+        summary = {"scenario": args.scenario, "policy": args.policy, "steps": len(tracker.rewards),
             "requested_steps": args.steps, "budget_exceeded": budget_exceeded,
             "wall_seconds": time.perf_counter() - started,
             "occupied_building_steps": int(sum(x > 0 for x in tracker.occupancy)),
             "cold_occupied_zone_samples": len(chosen),
+            "hot_occupied_zone_samples": len(hot),
+            "source_hashes": source_hashes,
             "max_reference_difference": max_diff,
             "policy_sha256": policy_hash, "trace_script_sha256": sha(Path(__file__)),
             "reference_sha256": sha(reference_path),
@@ -190,7 +209,16 @@ def main():
                 "cold_occupied_water_below_target_2k_fraction": float((chosen.water_target_k - chosen.water_in_k > 2).mean()),
                 "cold_occupied_mean_pressure_pa": float(chosen.ahu_pressure_pa.mean()),
                 "cold_occupied_mean_pump_bar": float(chosen.pump_pressure_bar.mean())})
-        assert sha(policy_file) == policy_hash
+        if not hot.empty:
+            summary.update({
+                "hot_occupied_mean_air_in_c": float(hot.coil_air_in_k.mean() - 273.15),
+                "hot_occupied_mean_airflow_m3_s": float(hot.airflow_m3_s.mean()),
+                "hot_occupied_mean_heat_w": float(hot.net_heat_at_sensed_temp_w.mean()),
+                "hot_occupied_positive_heat_fraction": float((hot.net_heat_at_sensed_temp_w > 0).mean()),
+                "hot_occupied_airflow_capped_fraction": float((hot.airflow_allocation_ratio < 0.999).mean()),
+                "hot_occupied_damper_full_fraction": float((hot.damper_actual >= 0.999).mean())})
+        for relative, expected_hash in source_hashes.items():
+            assert sha(ROOT / relative) == expected_hash, f"Source changed during trace: {relative}"
         write_json(out / "summary.json", summary)
         write_json(out / "status.json", {"status": "complete" if len(tracker.rewards) == args.steps else "partial",
             "steps": len(tracker.rewards), "expected_steps": args.steps,

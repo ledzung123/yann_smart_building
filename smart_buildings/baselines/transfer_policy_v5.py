@@ -5,6 +5,30 @@ import numpy as np
 from smart_buildings.baselines.transfer_policy_v4 import TransferPolicyV4, TransferPolicyV4PressureOnly
 
 
+class TransferPolicyV5Tuned(TransferPolicyV4PressureOnly):
+    """Unchanged V4 rules with three explicit, instance-local physical parameters."""
+
+    name = "transfer_v5_tuned"
+    PARAMETER_LIMITS = {
+        "HEATING_AIRFLOW_SCALE": (0.1, 1.0),
+        "FULL_DEMAND_K": (0.1, 10.0),
+        "COOLING_SUPPLY_K": (285.0, 295.0),
+    }
+
+    def __init__(self, building_meta_data, action_spec, parameters=None):
+        parameters = {} if parameters is None else dict(parameters)
+        unknown = set(parameters) - self.PARAMETER_LIMITS.keys()
+        if unknown:
+            raise ValueError(f"Unknown control parameters: {sorted(unknown)}")
+        for name, value in parameters.items():
+            low, high = self.PARAMETER_LIMITS[name]
+            if (isinstance(value, bool) or not isinstance(value, (int, float)) or
+                    not np.isfinite(value) or not low <= value <= high):
+                raise ValueError(f"{name} must be finite and inside [{low}, {high}]")
+            setattr(self, name, float(value))
+        super().__init__(building_meta_data, action_spec)
+
+
 class TransferPolicyV5(TransferPolicyV4PressureOnly):
     """Stateless grouped experiment; no inferred occupancy or scenario IDs."""
 
