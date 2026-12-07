@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "title": "Transfer policy report evidence suite",
+  "created_local_date": "2026-12-05",
+  "results_dir": "results/report_suite",
+  "policy_module": "smart_buildings/baselines/transfer_policy.py",
+  "random_seed": 20261205,
+  "baseline_method": "thermal_interval_tuned",
+  "stages": {
+    "A": {
+      "purpose": "Development-stage comparison; not a pure ablation",
+      "steps": 864,
+      "methods": [
+        "rule_v2",
+        "pressure_v4",
+        "adaptive_mpc",
+        "thermal_interval_tuned",
+        "state_cooling",
+        "dual_hysteresis",
+        "hourly_heatlearn",
+        "joint_economizer"
+      ],
+      "scenarios": [
+        {
+          "case": "building_train_1/fairbanks_1",
+          "role": "cold"
+        },
+        {
+          "case": "building_train_1/phoenix_5",
+          "role": "hot_dry"
+        },
+        {
+          "case": "building_train_2/denver_8",
+          "role": "intermediate_conditions"
+        },
+        {
+          "case": "building_train_2/singapore_1",
+          "role": "hot_humid"
+        }
+      ]
+    },
+    "B": {
+      "purpose": "Extended check on additional buildings; not a completely unseen validation set",
+      "steps": 2016,
+      "methods": [
+        "thermal_interval_tuned",
+        "hourly_heatlearn",
+        "joint_economizer"
+      ],
+      "scenarios": [
+        {
+          "case": "building_train_4/fairbanks_4",
+          "role": "extended_check_historical_exposure"
+        },
+        {
+          "case": "building_train_4/phoenix_8",
+          "role": "extended_check_historical_exposure"
+        },
+        {
+          "case": "building_train_7/fairbanks_7",
+          "role": "extended_check_historical_exposure"
+        },
+        {
+          "case": "building_train_7/phoenix_3",
+          "role": "extended_check_historical_exposure"
+        }
+      ]
+    }
+  },
+  "benchmark_run_ids": [
+    "A__thermal_interval_tuned__building_train_1__fairbanks_1",
+    "A__joint_economizer__building_train_1__fairbanks_1",
+    "A__thermal_interval_tuned__building_train_1__phoenix_5",
+    "A__joint_economizer__building_train_1__phoenix_5"
+  ],
+  "start_timestamp_policy": "Use the timestamp already stored in each scenario config.gin; never override it.",
+  "randomness_policy": "Record the fixed Python/NumPy run seed and the stochastic-convection and occupancy seeds; do not alter scenario or simulator settings.",
+  "output_dir_template": "results/report_suite/runs/{run_id}/attempt-{attempt:03d}",
+  "expected_total_runs": 44,
+  "expected_total_steps": 51840
+}

@@ -1,0 +1,465 @@
+{
+    "utc":  "2026-12-07T06:46:54.310205+00:00",
+    "delete":  [
+                   {
+                       "path":  "results/full_v1_v2",
+                       "files":  135,
+                       "bytes":  24922326
+                   },
+                   {
+                       "path":  "experiments/analyze_final_evidence.py",
+                       "files":  1,
+                       "bytes":  9550
+                   },
+                   {
+                       "path":  "results/v5_tuned_confirmation_building4",
+                       "files":  12,
+                       "bytes":  483563
+                   },
+                   {
+                       "path":  "results/v4_ablation_pressure",
+                       "files":  13,
+                       "bytes":  633936
+                   },
+                   {
+                       "path":  "results/adaptive_mpc",
+                       "files":  84,
+                       "bytes":  2576560
+                   },
+                   {
+                       "path":  "results/v5_tuned_validation_building7",
+                       "files":  12,
+                       "bytes":  560790
+                   },
+                   {
+                       "path":  "results/policy_v2_7days",
+                       "files":  18,
+                       "bytes":  1762334
+                   },
+                   {
+                       "path":  "results/v3_validation_building7",
+                       "files":  19,
+                       "bytes":  1068249
+                   },
+                   {
+                       "path":  "experiments/build_ml_report.py",
+                       "files":  1,
+                       "bytes":  7037
+                   },
+                   {
+                       "path":  "results/v3_confirmation_building4_retry",
+                       "files":  19,
+                       "bytes":  924539
+                   },
+                   {
+                       "path":  "results/v4_pressure_confirmation_building4",
+                       "files":  11,
+                       "bytes":  466697
+                   },
+                   {
+                       "path":  "experiments/run_strengthening.py",
+                       "files":  1,
+                       "bytes":  21274
+                   },
+                   {
+                       "path":  "results/step3_validation",
+                       "files":  20,
+                       "bytes":  204592
+                   },
+                   {
+                       "path":  "results/cleanup_smoke_final",
+                       "files":  3,
+                       "bytes":  1369
+                   },
+                   {
+                       "path":  "results/v5_parameter_search",
+                       "files":  179,
+                       "bytes":  3252558
+                   },
+                   {
+                       "path":  "experiments/strengthening_plan.json",
+                       "files":  1,
+                       "bytes":  3200
+                   },
+                   {
+                       "path":  "results/report_strengthening",
+                       "files":  300,
+                       "bytes":  502644869
+                   },
+                   {
+                       "path":  "results/v4_pressure_validation_building7",
+                       "files":  11,
+                       "bytes":  539859
+                   },
+                   {
+                       "path":  "experiments/analyze_strengthening.py",
+                       "files":  1,
+                       "bytes":  14170
+                   },
+                   {
+                       "path":  "results/v4_trace",
+                       "files":  16,
+                       "bytes":  21548702
+                   },
+                   {
+                       "path":  "experiments/test_strengthening.py",
+                       "files":  1,
+                       "bytes":  4798
+                   },
+                   {
+                       "path":  "results/report_remaining_complete/preflight",
+                       "files":  127,
+                       "bytes":  911728
+                   },
+                   {
+                       "path":  "results/paper_v1r/step7_validation_building7",
+                       "files":  11,
+                       "bytes":  654544
+                   },
+                   {
+                       "path":  "results/paper_v1r/step5_occupancy_checked",
+                       "files":  12,
+                       "bytes":  254428
+                   },
+                   {
+                       "path":  "results/report_strengthening_corrected/derived",
+                       "files":  3,
+                       "bytes":  4377310
+                   },
+                   {
+                       "path":  "results/paper_v1r/step2_foundation",
+                       "files":  1,
+                       "bytes":  1690
+                   },
+                   {
+                       "path":  "results/paper_v1r/step6_building2",
+                       "files":  11,
+                       "bytes":  258207
+                   },
+                   {
+                       "path":  "results/paper_v1r/tuned_loss_diagnosis",
+                       "files":  1,
+                       "bytes":  11952
+                   },
+                   {
+                       "path":  "results/paper_v1r/hysteresis_dual",
+                       "files":  8,
+                       "bytes":  262302
+                   },
+                   {
+                       "path":  "results/paper_v1r/hysteresis_exit_diagnosis",
+                       "files":  5,
+                       "bytes":  109864
+                   },
+                   {
+                       "path":  "results/paper_v1r/hysteresis_later_heat",
+                       "files":  8,
+                       "bytes":  262480
+                   },
+                   {
+                       "path":  "results/paper_v1r/step3_control_core",
+                       "files":  1,
+                       "bytes":  2265
+                   },
+                   {
+                       "path":  "results/paper_v1r/step5_long",
+                       "files":  11,
+                       "bytes":  649139
+                   },
+                   {
+                       "path":  "results/paper_v1r/plant_audit",
+                       "files":  1,
+                       "bytes":  13861
+                   },
+                   {
+                       "path":  "results/paper_v1r/step4_screen",
+                       "files":  11,
+                       "bytes":  258964
+                   },
+                   {
+                       "path":  "results/paper_v1r/adaptive_margin_development",
+                       "files":  25,
+                       "bytes":  547286
+                   },
+                   {
+                       "path":  "results/paper_v1r/tuned_forecast_calibration",
+                       "files":  5,
+                       "bytes":  113389
+                   },
+                   {
+                       "path":  "results/paper_v1r/flow_mix_pilot",
+                       "files":  12,
+                       "bytes":  365438
+                   },
+                   {
+                       "path":  "results/paper_v1r/state_cooling",
+                       "files":  9,
+                       "bytes":  336662
+                   },
+                   {
+                       "path":  "results/paper_v1r/hourly_heat_feedback",
+                       "files":  7,
+                       "bytes":  243273
+                   },
+                   {
+                       "path":  "results/paper_v1r/v1y_on_parameter_search",
+                       "files":  20,
+                       "bytes":  743597
+                   },
+                   {
+                       "path":  "results/paper_v1r/adaptive_preheat",
+                       "files":  9,
+                       "bytes":  223889
+                   },
+                   {
+                       "path":  "results/paper_v1r/hysteresis_floor",
+                       "files":  8,
+                       "bytes":  262708
+                   },
+                   {
+                       "path":  "results/paper_v1r/dual_margin",
+                       "files":  7,
+                       "bytes":  224781
+                   },
+                   {
+                       "path":  "results/report_strengthening_corrected/runs/T2__joint_economizer__adaptive_preheat_off__building_train_1__fairbanks_1__occ17321__n864__correction-20261206/attempt-001",
+                       "files":  9,
+                       "bytes":  7501884
+                   },
+                   {
+                       "path":  "results/report_strengthening_corrected/runs/T2__joint_economizer__adaptive_preheat_off__building_train_2__singapore_1__occ17321__n864__correction-20261206/attempt-001",
+                       "files":  9,
+                       "bytes":  15865446
+                   },
+                   {
+                       "path":  "results/report_strengthening_corrected/runs/T2__joint_economizer__latch_off__building_train_2__singapore_1__occ17321__n864__correction-20261206/attempt-001",
+                       "files":  9,
+                       "bytes":  20808195
+                   },
+                   {
+                       "path":  "results/report_strengthening_corrected/runs/T2__joint_economizer__hourly_off__building_train_1__fairbanks_1__occ17321__n864__correction-20261206/attempt-001",
+                       "files":  9,
+                       "bytes":  9641495
+                   },
+                   {
+                       "path":  "results/report_strengthening_corrected/runs/T2__joint_economizer__default__building_train_1__fairbanks_1__occ17321__n864__correction-20261206/attempt-001",
+                       "files":  9,
+                       "bytes":  7503858
+                   },
+                   {
+                       "path":  "results/report_strengthening_corrected/runs/T2__joint_economizer__default__building_train_2__singapore_1__occ17321__n864__correction-20261206/attempt-001",
+                       "files":  9,
+                       "bytes":  15865299
+                   },
+                   {
+                       "path":  "results/report_strengthening_corrected/runs/T2__joint_economizer__adaptive_preheat_off__building_train_1__phoenix_5__occ17321__n864__correction-20261206/attempt-001",
+                       "files":  9,
+                       "bytes":  7513462
+                   },
+                   {
+                       "path":  "results/report_strengthening_corrected/runs/T2__joint_economizer__default__building_train_2__denver_8__occ17321__n864__correction-20261206/attempt-001",
+                       "files":  9,
+                       "bytes":  16517564
+                   },
+                   {
+                       "path":  "results/report_strengthening_corrected/runs/T2__joint_economizer__adaptive_preheat_off__building_train_1__phoenix_5__occ17321__n864__correction-20261206/attempt-002",
+                       "files":  9,
+                       "bytes":  6835353
+                   },
+                   {
+                       "path":  "results/report_strengthening_corrected/runs/T2__joint_economizer__adaptive_preheat_off__building_train_2__denver_8__occ17321__n864__correction-20261206/attempt-002",
+                       "files":  9,
+                       "bytes":  14852160
+                   },
+                   {
+                       "path":  "results/report_strengthening_corrected/runs/T2__joint_economizer__cooling_adaptation_off__building_train_2__singapore_1__occ17321__n864__correction-20261206/attempt-001",
+                       "files":  9,
+                       "bytes":  20714124
+                   },
+                   {
+                       "path":  "results/report_strengthening_corrected/runs/T2__joint_economizer__latch_off__building_train_1__fairbanks_1__occ17321__n864__correction-20261206/attempt-001",
+                       "files":  9,
+                       "bytes":  9723508
+                   },
+                   {
+                       "path":  "results/report_strengthening_corrected/runs/T2__joint_economizer__heating_adaptation_off__building_train_2__singapore_1__occ17321__n864__correction-20261206/attempt-002",
+                       "files":  9,
+                       "bytes":  19305841
+                   },
+                   {
+                       "path":  "results/report_strengthening_corrected/runs/T2__joint_economizer__hourly_off__building_train_2__denver_8__occ17321__n864__correction-20261206/attempt-001",
+                       "files":  9,
+                       "bytes":  21171582
+                   },
+                   {
+                       "path":  "results/report_strengthening_corrected/runs/T2__joint_economizer__hourly_off__building_train_2__singapore_1__occ17321__n864__correction-20261206/attempt-001",
+                       "files":  9,
+                       "bytes":  20455918
+                   },
+                   {
+                       "path":  "results/report_strengthening_corrected/runs/T2__joint_economizer__cooling_adaptation_off__building_train_1__fairbanks_1__occ17321__n864__correction-20261206/attempt-001",
+                       "files":  9,
+                       "bytes":  9729213
+                   },
+                   {
+                       "path":  "results/report_strengthening_corrected/runs/T2__joint_economizer__default__building_train_1__phoenix_5__occ17321__n864__correction-20261206/attempt-001",
+                       "files":  9,
+                       "bytes":  7513322
+                   },
+                   {
+                       "path":  "results/report_strengthening_corrected/runs/T2__joint_economizer__adaptive_preheat_off__building_train_2__denver_8__occ17321__n864__correction-20261206/attempt-001",
+                       "files":  9,
+                       "bytes":  16517949
+                   },
+                   {
+                       "path":  "results/report_strengthening_corrected/runs/T2__joint_economizer__cooling_adaptation_off__building_train_1__phoenix_5__occ17321__n864__correction-20261206/attempt-001",
+                       "files":  9,
+                       "bytes":  9744874
+                   },
+                   {
+                       "path":  "results/report_strengthening_corrected/runs/T2__joint_economizer__latch_off__building_train_2__denver_8__occ17321__n864__correction-20261206/attempt-001",
+                       "files":  9,
+                       "bytes":  21494502
+                   },
+                   {
+                       "path":  "results/report_strengthening_corrected/runs/T2__joint_economizer__adaptive_preheat_off__building_train_1__fairbanks_1__occ17321__n864__correction-20261206/attempt-002",
+                       "files":  9,
+                       "bytes":  6827139
+                   },
+                   {
+                       "path":  "results/report_strengthening_corrected/runs/T2__joint_economizer__latch_off__building_train_1__phoenix_5__occ17321__n864__correction-20261206/attempt-001",
+                       "files":  9,
+                       "bytes":  9752246
+                   },
+                   {
+                       "path":  "results/report_strengthening_corrected/runs/T2__joint_economizer__cooling_adaptation_off__building_train_2__denver_8__occ17321__n864__correction-20261206/attempt-001",
+                       "files":  9,
+                       "bytes":  21358719
+                   },
+                   {
+                       "path":  "results/report_strengthening_corrected/runs/T2__joint_economizer__heating_adaptation_off__building_train_1__fairbanks_1__occ17321__n864__correction-20261206/attempt-001",
+                       "files":  9,
+                       "bytes":  9726973
+                   },
+                   {
+                       "path":  "results/report_strengthening_corrected/runs/T2__joint_economizer__adaptive_preheat_off__building_train_2__singapore_1__occ17321__n864__correction-20261206/attempt-002",
+                       "files":  9,
+                       "bytes":  14416936
+                   },
+                   {
+                       "path":  "results/report_strengthening_corrected/runs/T2__joint_economizer__heating_adaptation_off__building_train_1__phoenix_5__occ17321__n864__correction-20261206/attempt-001",
+                       "files":  9,
+                       "bytes":  9745438
+                   },
+                   {
+                       "path":  "results/report_strengthening_corrected/runs/T2__joint_economizer__heating_adaptation_off__building_train_2__denver_8__occ17321__n864__correction-20261206/attempt-001",
+                       "files":  9,
+                       "bytes":  21468473
+                   },
+                   {
+                       "path":  "results/report_strengthening_corrected/runs/T2__joint_economizer__hourly_off__building_train_1__phoenix_5__occ17321__n864__correction-20261206/attempt-001",
+                       "files":  9,
+                       "bytes":  9617473
+                   }
+               ],
+    "keep_result_roots":  [
+                              "descriptive_names",
+                              "direct_python",
+                              "paper_v1r",
+                              "policy_consolidation",
+                              "report_extension",
+                              "report_final_evidence",
+                              "report_remaining_complete",
+                              "report_strengthening_corrected",
+                              "report_suite",
+                              "submitted_notebooks"
+                          ],
+    "raw_compression":  "Retained raw CSVs in runs become lossless ZIP + verified manifest. Tables/figures/source remain.",
+    "applied":  true,
+    "before_result_bytes":  4380110499,
+    "after_result_bytes":  607324621,
+    "saved_result_bytes":  3772785878,
+    "archives":  [
+                     {
+                         "folder":  "report_extension",
+                         "files":  72,
+                         "original_bytes":  210158503,
+                         "archive_bytes":  17359781,
+                         "sha256":  "a91e6e4dae95032ac09e93dc5a79cfd9ebf403d3daf4c0030dfa14bd2d3fbfaf"
+                     },
+                     {
+                         "folder":  "report_final_evidence",
+                         "files":  33,
+                         "original_bytes":  1345672909,
+                         "archive_bytes":  340969376,
+                         "sha256":  "0914a092c1594f12da4f66023442961bd40a2940f5babafcdd23c300e378773f"
+                     },
+                     {
+                         "folder":  "report_remaining_complete",
+                         "files":  144,
+                         "original_bytes":  936728575,
+                         "archive_bytes":  87796051,
+                         "sha256":  "d65a24bfbbc8ca4ee908f9a4e99a50f455815fd680f6b48070e37fa81bbeaf87"
+                     },
+                     {
+                         "folder":  "report_strengthening_corrected",
+                         "files":  96,
+                         "original_bytes":  338029306,
+                         "archive_bytes":  30789865,
+                         "sha256":  "32caa708bd097c2e4238d2fa72180cbc4beec36b08f595e21cf5483759be4d0c"
+                     },
+                     {
+                         "folder":  "report_suite",
+                         "files":  88,
+                         "original_bytes":  506461879,
+                         "archive_bytes":  42111747,
+                         "sha256":  "7881f4d0495f2087e09501025a39f1ccb8fe65219c2bcc800d5553cb58452e12"
+                     }
+                 ],
+    "experiments_strict_prune":  {
+                                     "utc":  "2026-12-07T07:11:46.7357417Z",
+                                     "deleted":  [
+                                                     {
+                                                         "path":  "experiments/consolidate_policies.py",
+                                                         "bytes":  13106,
+                                                         "reason":  "Not part of report result generation or analysis dependency chain"
+                                                     },
+                                                     {
+                                                         "path":  "experiments/verify_consolidated.py",
+                                                         "bytes":  3669,
+                                                         "reason":  "Not part of report result generation or analysis dependency chain"
+                                                     },
+                                                     {
+                                                         "path":  "experiments/plot_final_report.py",
+                                                         "bytes":  3212,
+                                                         "reason":  "Not part of report result generation or analysis dependency chain"
+                                                     },
+                                                     {
+                                                         "path":  "experiments/maintain_evidence.py",
+                                                         "bytes":  8240,
+                                                         "reason":  "Not part of report result generation or analysis dependency chain"
+                                                     },
+                                                     {
+                                                         "path":  "experiments/test_final_evidence.py",
+                                                         "bytes":  2190,
+                                                         "reason":  "Not part of report result generation or analysis dependency chain"
+                                                     },
+                                                     {
+                                                         "path":  "experiments/test_remaining_evidence.py",
+                                                         "bytes":  1766,
+                                                         "reason":  "Not part of report result generation or analysis dependency chain"
+                                                     },
+                                                     {
+                                                         "path":  "experiments/test_report_extension.py",
+                                                         "bytes":  12165,
+                                                         "reason":  "Not part of report result generation or analysis dependency chain"
+                                                     },
+                                                     {
+                                                         "path":  "experiments/test_report_suite.py",
+                                                         "bytes":  10492,
+                                                         "reason":  "Not part of report result generation or analysis dependency chain"
+                                                     }
+                                                 ],
+                                     "scope":  "Keep result runners, analyzers and required dependencies only"
+                                 }
+}

@@ -15,9 +15,12 @@ The competition runs on Kaggle. For the rules, the leaderboard, the submission
 template and how to enter, see the competition page:
 **<https://www.kaggle.com/competitions/neurips-2026-smart-buildings/>**
 
-## Team documentation
+## Team methods
 
-Vietnamese guide: [TransferPolicy V1 and V2: design, results, limitations, and reproduction](docs/transfer-policy-v1-v2.md).
+All15 submitted controllers and2 retained failed controls are normal Python class/function definitions in [transfer_policy.py](smart_buildings/baselines/transfer_policy.py).
+[Methods and selection guide](docs/methods.md). [Original notebooks and logged results](docs/submitted-notebooks.md).
+
+[Report evidence and raw-data restore guide](docs/evidence-index.md). Large report raw traces are stored losslessly in verified archives; summary tables and figures remain directly accessible.
 
 ## Task
 
