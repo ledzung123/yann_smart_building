@@ -18,9 +18,6 @@ env/
 # Notebooks
 .ipynb_checkpoints/
 
-# Local-only documentation and submission notebooks.
-/docs/
-/submission/
 
 # Simulator scratch output (report evidence under /results is tracked).
 smart_buildings/results/
