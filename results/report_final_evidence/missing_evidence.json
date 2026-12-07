@@ -1,0 +1,25 @@
+{
+  "stages_not_run": [
+    "COOL",
+    "HEAT",
+    "LATCH",
+    "HOURLY",
+    "PREHEAT",
+    "FLOW",
+    "EARLY"
+  ],
+  "not_executed": {
+    "COOL": "Awaiting tier 2 authorization",
+    "HEAT": "Awaiting tier 3 authorization",
+    "LATCH": "Awaiting tier 3 authorization",
+    "HOURLY": "Awaiting tier 2 authorization",
+    "PREHEAT": "Awaiting tier 3 authorization",
+    "FLOW": "Awaiting tier 3 authorization",
+    "EARLY": "Eight old-cache jobs reused; rule_v3 and cache audit pending further scope"
+  },
+  "prediction_limitations": [
+    "Common trace is conditioned on the joint-economizer feature trajectory.",
+    "Zone-fit replay rows are not independent timestep samples.",
+    "No confidence interval is claimed."
+  ]
+}

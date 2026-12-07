@@ -1,0 +1,5 @@
+comparison,mean_relative,n,occupancy_streams_differ,sample_std,scenario
+online_vs_frozen,-3.9889515016927426,3,True,0.47664595994741377,building_train_1/fairbanks_1
+final_vs_tuned,-2.0741116766103684,3,True,0.12281953969780357,building_train_1/fairbanks_1
+online_vs_frozen,-2.149774322026058,3,True,0.04152662129879239,building_train_2/singapore_1
+final_vs_tuned,-0.8055322077307155,3,True,0.01959086578555443,building_train_2/singapore_1

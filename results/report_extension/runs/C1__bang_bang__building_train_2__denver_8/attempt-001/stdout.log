@@ -1,0 +1,13 @@
+C1__bang_bang__building_train_2__denver_8: 72/864
+C1__bang_bang__building_train_2__denver_8: 144/864
+C1__bang_bang__building_train_2__denver_8: 216/864
+C1__bang_bang__building_train_2__denver_8: 288/864
+C1__bang_bang__building_train_2__denver_8: 360/864
+C1__bang_bang__building_train_2__denver_8: 432/864
+C1__bang_bang__building_train_2__denver_8: 504/864
+C1__bang_bang__building_train_2__denver_8: 576/864
+C1__bang_bang__building_train_2__denver_8: 648/864
+C1__bang_bang__building_train_2__denver_8: 720/864
+C1__bang_bang__building_train_2__denver_8: 792/864
+C1__bang_bang__building_train_2__denver_8: 864/864
+{"status": "complete", "run_id": "C1__bang_bang__building_train_2__denver_8", "stage": "C1", "method": "bang_bang", "variant": null, "scenario": "building_train_2/denver_8", "steps": 864, "requested_steps": 864, "total_reward": -161.911021951586, "mean_reward": -0.187397016147669, "loss": 0.187397016147669, "comfort_loss": 0.09709479767415263, "energy_loss": 0.04248780186322554, "carbon_loss": 0.04781441613040106, "first_timestamp": "2023-11-05 06:05:00", "last_timestamp": "2023-11-08 06:00:00", "default_start_timestamp": "2023-11-05 06:00", "actual_start_timestamp": "2023-11-05 06:00:00", "end_reason": "requested_steps_reached", "runtime_seconds": {"environment_creation": 12.022869299995364, "metadata_creation": 0.0391310999984853, "policy_initialization": 0.0004194000066490844, "policy_inference_total": 0.2824060998536879, "policy_inference_raw_with_diagnostic_instrumentation": 0.0, "env_step_total": 131.5604814999533, "policy_monitor_instrumentation": 0.0, "joint_counterfactual_diagnostic": 0.0, "whole_run": 145.8226530999964, "environment_close": 9.099996532313526e-06}, "reward_decomposition_validated": true, "protocol_sha256": "fc53fad8c083e7a8915b7685d47e858cdc3137cb3df65375987516c89ea734cb", "suite_id": "14eebe2f76f458ee7fe56679bc74ec4517f8898fd4c3f7f040417379128aafc5", "kaggle_score": null, "joint_mapper_totals": null}

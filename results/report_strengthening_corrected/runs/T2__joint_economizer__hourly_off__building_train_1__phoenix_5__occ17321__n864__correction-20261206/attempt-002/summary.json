@@ -1,0 +1,38 @@
+{
+  "status": "complete",
+  "method": "joint_economizer",
+  "variant": "hourly_off",
+  "scenario": "building_train_1/phoenix_5",
+  "steps": 864,
+  "requested_steps": 864,
+  "total_reward": -9.92673743163685,
+  "mean_reward": -0.011489279434764873,
+  "loss": 0.011489279434764873,
+  "comfort_loss": 0.00014866638001996424,
+  "energy_loss": 0.009143147154534525,
+  "carbon_loss": 0.002197465923264054,
+  "first_timestamp": "2023-07-16 06:05:00",
+  "last_timestamp": "2023-07-19 06:00:00",
+  "end_reason": "requested_steps_reached",
+  "process_seed": 20261205,
+  "requested_occupancy_seed": 17321,
+  "effective_occupancy_seed": 17321,
+  "effective_convection_seed": 5,
+  "runtime_seconds": {
+    "environment_creation": 14.537130799988518,
+    "policy_initialization": 0.0005896000075154006,
+    "policy_inference_total": 38.21792380011175,
+    "env_step_total": 144.48492699992494,
+    "whole_run": 199.79357300000265
+  },
+  "mechanism": {
+    "variant": "hourly_off",
+    "eligibility": 7703,
+    "changed_zone_steps": 0,
+    "changed_action_steps": 0,
+    "shadow_correction_steps": 0,
+    "monitor_lifetime_seconds": 184.97213460000057
+  },
+  "reward_decomposition_validated": true,
+  "trace_timing_audited": false
+}

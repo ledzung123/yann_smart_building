@@ -1,0 +1,11 @@
+loss,method,scenario,start_step,steps
+0.03900173607246596,joint_economizer,building_train_1/fairbanks_1,1,2016
+0.06320502537032337,joint_economizer,building_train_1/fairbanks_1,2017,2016
+0.043307450548711914,joint_economizer,building_train_1/fairbanks_1,4033,2016
+0.03244763080945429,joint_economizer,building_train_1/fairbanks_1,6049,2016
+0.03605305012643435,joint_economizer,building_train_1/fairbanks_1,8065,576
+0.039440731822752345,thermal_interval_tuned,building_train_1/fairbanks_1,1,2016
+0.06384256125213345,thermal_interval_tuned,building_train_1/fairbanks_1,2017,2016
+0.04385631229692196,thermal_interval_tuned,building_train_1/fairbanks_1,4033,2016
+0.03288238264461157,thermal_interval_tuned,building_train_1/fairbanks_1,6049,2016
+0.03681221739354138,thermal_interval_tuned,building_train_1/fairbanks_1,8065,576

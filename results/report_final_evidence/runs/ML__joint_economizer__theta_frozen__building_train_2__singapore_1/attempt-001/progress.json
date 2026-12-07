@@ -1,0 +1,12 @@
+{
+  "method": "joint_economizer",
+  "variant": "theta_frozen",
+  "scenario": "building_train_2/singapore_1",
+  "status": "complete",
+  "completed_steps": 2016,
+  "requested_steps": 2016,
+  "elapsed_seconds": 637.7441834000056,
+  "last_update": "2026-12-06T04:57:55.093211+00:00",
+  "phase": "finished",
+  "end_reason": "requested_steps_reached"
+}

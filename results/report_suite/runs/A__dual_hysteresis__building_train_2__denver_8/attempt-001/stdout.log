@@ -1,0 +1,13 @@
+dual_hysteresis building_train_2/denver_8: 72/864
+dual_hysteresis building_train_2/denver_8: 144/864
+dual_hysteresis building_train_2/denver_8: 216/864
+dual_hysteresis building_train_2/denver_8: 288/864
+dual_hysteresis building_train_2/denver_8: 360/864
+dual_hysteresis building_train_2/denver_8: 432/864
+dual_hysteresis building_train_2/denver_8: 504/864
+dual_hysteresis building_train_2/denver_8: 576/864
+dual_hysteresis building_train_2/denver_8: 648/864
+dual_hysteresis building_train_2/denver_8: 720/864
+dual_hysteresis building_train_2/denver_8: 792/864
+dual_hysteresis building_train_2/denver_8: 864/864
+{"status": "complete", "method": "dual_hysteresis", "scenario": "building_train_2/denver_8", "steps": 864, "requested_steps": 864, "total_reward": -5.338112610424998, "mean_reward": -0.006178371076880785, "loss": 0.006178371076880785, "comfort_loss": 0.0005547346282178794, "energy_loss": 0.0015899270494998926, "carbon_loss": 0.004033709416102333, "first_timestamp": "2023-11-05 06:05:00", "last_timestamp": "2023-11-08 06:00:00", "default_start_timestamp": "2023-11-05 06:00", "actual_start_timestamp": "2023-11-05 06:00:00", "end_reason": "requested_steps_reached", "runtime_seconds": {"environment_creation": 13.338275400004932, "policy_initialization": 0.009343899990199134, "policy_inference_total": 13.379760799798532, "rollout_total": 141.9075586998224, "whole_run": 170.51622189999034}, "reward_decomposition_validated": true, "protocol_sha256": "a7467433b17e9e95afc10285c2bf0ad682fd4d7b02fabdbfe2b5dcb18c866d2a", "kaggle_score": null}

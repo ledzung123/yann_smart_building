@@ -1,0 +1,70 @@
+{
+  "status": "retain_for_full_evaluation",
+  "selected": {
+    "id": "lhs_3",
+    "params": {
+      "risk_multiplier": 1.414,
+      "ema": 0.186,
+      "surplus_target": 0.086,
+      "correction_cap": 0.138
+    },
+    "metrics": {
+      "loss": 0.009288737633697666,
+      "comfort": 0.000493813247203434,
+      "energy": 0.0119788817708771,
+      "carbon": 0.03298336676299288,
+      "scored_steps": 288,
+      "start": "2023-03-13 06:05:00",
+      "end": "2023-03-14 06:00:00",
+      "steps": 576,
+      "source_sha256": "c0a3819e766e059b82a77c3091274f1507baa80d42b7fb7b1139757ed380b55a",
+      "feedback_zone_steps": 896,
+      "policy_seconds": 16.557510900001944,
+      "wall_seconds": 137.4245323999994
+    },
+    "comparison": {
+      "relative_loss": -0.004379922860982877,
+      "relative_comfort": 0.0056104535129153366
+    }
+  },
+  "checks": {
+    "hot": {
+      "relative_loss": 1.5543122344752192e-15,
+      "relative_comfort": 1.2212453270876722e-14
+    },
+    "second_atlanta_date": {
+      "relative_loss": -0.0039623124824188505,
+      "relative_comfort": 0.001422540412627571,
+      "parent": {
+        "loss": 0.008535660726920469,
+        "comfort": 0.000715093932045521,
+        "energy": 0.01097877983566933,
+        "carbon": 0.029554242082970934,
+        "scored_steps": 288,
+        "start": "2023-03-15 06:05:00",
+        "end": "2023-03-16 06:00:00",
+        "steps": 576,
+        "source_sha256": "5f88203f3b94a722b27a51a658ab98d91820b5837fe3a187138f5d226be85ebb",
+        "feedback_zone_steps": 762,
+        "policy_seconds": 12.192572400006611,
+        "wall_seconds": 131.4100983999997
+      },
+      "candidate": {
+        "loss": 0.008501839771876499,
+        "comfort": 0.0007161111820626805,
+        "energy": 0.010932118323984873,
+        "carbon": 0.029428747025728324,
+        "scored_steps": 288,
+        "start": "2023-03-15 06:05:00",
+        "end": "2023-03-16 06:00:00",
+        "steps": 576,
+        "source_sha256": "c0a3819e766e059b82a77c3091274f1507baa80d42b7fb7b1139757ed380b55a",
+        "feedback_zone_steps": 876,
+        "policy_seconds": 12.049726300007023,
+        "wall_seconds": 129.02804959999958
+      }
+    }
+  },
+  "notebook_created": true,
+  "notebook": "D:\\smart-building\\starter-kit\\submission\\hourly_parameter_search\\transfer_hourly_parameter_search.ipynb"
+}

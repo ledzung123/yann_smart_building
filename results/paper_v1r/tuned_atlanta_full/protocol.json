@@ -1,0 +1,16 @@
+{
+  "case": "building_train_1/atlanta_2",
+  "controller_cell_sha256": "3811d5209b72a41b3d02326982ca5466db53f7ea533313a579708b02f98d80b8",
+  "parent_notebook_sha256": "b59fb6486cbd159fcb2afa37d1219c35780f012b44386f03e0d17d850880c3d7",
+  "config_sha256": "08533748557ba141464d86a8877823b5ea82616f2bfe60cb454dd46e4c3351a5",
+  "changes_to_policy": false,
+  "stop": "Natural episode termination, cap 9001 steps or 7200 wall seconds.",
+  "progress_interval": 144,
+  "trace_checkpoint_interval": 864,
+  "checkpoint_limit": "Metrics and traces survive interruption; simulation state is not resumable.",
+  "notebook_output_reference": {
+    "total_reward": -24.616949539806228,
+    "steps": 8641
+  },
+  "timeline": "Commands at k; current prediction targets sensor k+1; issued one-step prediction targets sensor k+2."
+}

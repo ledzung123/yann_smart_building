@@ -1,0 +1,52 @@
+{
+  "mode": "state",
+  "reports": [
+    {
+      "mode": "state",
+      "case": "fairbanks_1",
+      "steps": 720,
+      "baseline_loss": 0.020084193590971813,
+      "loss": 0.02008375889616016,
+      "relative_change": -2.164362784518037e-05,
+      "comfort": 0.0005051435129846343,
+      "baseline_comfort": 0.0005051435129846322,
+      "energy": 0.027760003170765737,
+      "carbon": 0.07114336090065383,
+      "changed_zone_steps": 136,
+      "first_intervention": 640,
+      "pre_intervention_matches": true,
+      "wall_seconds": 143.0141724999994,
+      "extension_sha256": "efef3b363f1ebb098f9a047e337ce39e987804582c9ddb7106e42fc4e5031a5d"
+    },
+    {
+      "mode": "state",
+      "case": "phoenix_5",
+      "steps": 720,
+      "baseline_loss": 0.013270230977766693,
+      "loss": 0.013190000914007922,
+      "relative_change": -0.006045867919947323,
+      "comfort": 0.0002933022890980889,
+      "baseline_comfort": 0.00029248175861892883,
+      "energy": 0.052452781423805085,
+      "carbon": 0.012617316466195109,
+      "changed_zone_steps": 5026,
+      "first_intervention": 324,
+      "pre_intervention_matches": true,
+      "wall_seconds": 124.22088390000863,
+      "extension_sha256": "efef3b363f1ebb098f9a047e337ce39e987804582c9ddb7106e42fc4e5031a5d"
+    }
+  ],
+  "notebook_sha256": "5e612c2671a13ae0825b7fa399aed3a1e82364bf0fe9d7bfd0d08b697fa8f27a",
+  "parent_controller_sha256": "3811d5209b72a41b3d02326982ca5466db53f7ea533313a579708b02f98d80b8",
+  "checks": [
+    "Exact tested extension",
+    "All cells compile",
+    "Original gateway retained",
+    "Packaged controller+adapter: 288 cached Atlanta actions exactly match baseline",
+    "Pending label clocks valid",
+    "Invalid occupancy rejected",
+    "Outputs cleared"
+  ],
+  "kaggle_transport_tested": false,
+  "target_atlanta_verified": false
+}

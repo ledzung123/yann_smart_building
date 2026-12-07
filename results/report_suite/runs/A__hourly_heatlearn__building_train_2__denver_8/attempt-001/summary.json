@@ -1,0 +1,28 @@
+{
+  "status": "complete",
+  "method": "hourly_heatlearn",
+  "scenario": "building_train_2/denver_8",
+  "steps": 864,
+  "requested_steps": 864,
+  "total_reward": -5.3201138377516894,
+  "mean_reward": -0.006157539164064456,
+  "loss": 0.006157539164064456,
+  "comfort_loss": 0.0005548512348367586,
+  "energy_loss": 0.0015838881080526156,
+  "carbon_loss": 0.00401879982945736,
+  "first_timestamp": "2023-11-05 06:05:00",
+  "last_timestamp": "2023-11-08 06:00:00",
+  "default_start_timestamp": "2023-11-05 06:00",
+  "actual_start_timestamp": "2023-11-05 06:00:00",
+  "end_reason": "requested_steps_reached",
+  "runtime_seconds": {
+    "environment_creation": 14.082109599999967,
+    "policy_initialization": 0.013229600008344278,
+    "policy_inference_total": 13.444107400093344,
+    "rollout_total": 139.93092470009287,
+    "whole_run": 169.37570469999628
+  },
+  "reward_decomposition_validated": true,
+  "protocol_sha256": "b596220301837ac28d89e16e570937deb5b3603959ed32ebdd93e0ac076ebf76",
+  "kaggle_score": null
+}

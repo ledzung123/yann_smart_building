@@ -1,0 +1,57 @@
+{
+  "schema": "strengthening-corrected-v1",
+  "revision": "correction-20261206",
+  "status": "executable_after_preflight",
+  "seed": 20261205,
+  "occupancy_seed": 17321,
+  "output_root": "results/report_strengthening_corrected",
+  "steps": 864,
+  "scenarios": [
+    "building_train_1/fairbanks_1",
+    "building_train_1/phoenix_5",
+    "building_train_2/denver_8",
+    "building_train_2/singapore_1"
+  ],
+  "variants": [
+    "default",
+    "hourly_off",
+    "latch_off",
+    "adaptive_preheat_off",
+    "cooling_adaptation_off",
+    "heating_adaptation_off"
+  ],
+  "method": "joint_economizer",
+  "logical_jobs": 24,
+  "logical_steps": 20736,
+  "tolerance": {
+    "reward_absolute": 1e-6,
+    "mean_loss_absolute": 1e-10,
+    "action_absolute": 1e-6
+  },
+  "variant_manifest": {
+    "default": {
+      "patch_target": "none",
+      "behavior": "unmodified joint_economizer"
+    },
+    "hourly_off": {
+      "patch_target": "DualRiskPolicy dual_prepare after entry/risk before lo_kw",
+      "behavior": "retain hourly learning and queue; force applied hourly correction to zero"
+    },
+    "latch_off": {
+      "patch_target": "cooling/heating latch ready calculation",
+      "behavior": "ready_t=entry_t AND safe_t"
+    },
+    "adaptive_preheat_off": {
+      "patch_target": "AdaptivePreheatPolicy.optimal_start",
+      "behavior": "when trigger active set 0.752*heating_capacity"
+    },
+    "cooling_adaptation_off": {
+      "patch_target": "StateCoolingPolicy cooling margin",
+      "behavior": "use fixed 0.21 cooling margin and recompute hi_kw"
+    },
+    "heating_adaptation_off": {
+      "patch_target": "DualRiskPolicy heating target",
+      "behavior": "use fixed 0.23 heating target while retaining hourly correction"
+    }
+  }
+}

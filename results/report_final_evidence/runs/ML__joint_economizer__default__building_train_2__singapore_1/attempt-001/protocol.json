@@ -1,0 +1,48 @@
+{
+  "schema": "final-evidence-v1",
+  "run_id": "ML__joint_economizer__default__building_train_2__singapore_1",
+  "stage": "ML",
+  "method": "joint_economizer",
+  "variant": "default",
+  "scenario": "building_train_2/singapore_1",
+  "steps": 2016,
+  "random_seed": 20261205,
+  "start_timestamp_policy": "Use the timestamp already stored in each scenario config.gin; never override it.",
+  "config": "smart_buildings/training_scenarios/building_train_2/singapore_1/config.gin",
+  "config_dependencies": [
+    {
+      "path": "smart_buildings/training_scenarios/building_train_2/singapore_1/config.gin",
+      "sha256": "a89f131416ddeffd8c001fc83a01737cef516df5a8c79294aad58f9c1f8f3200"
+    },
+    {
+      "path": "smart_buildings/training_scenarios/building_train_2/singapore_1/floor_plan.npy",
+      "sha256": "c5ad1d2e5add3675587481a45533de0b46ef51cf50f0230b483baea377786d3e"
+    },
+    {
+      "path": "smart_buildings/weather/csv/singapore.csv",
+      "sha256": "8bd8a168ee194d70215c2969b90383692bae6ee19bec5da2ca605a71ef382a92"
+    },
+    {
+      "path": "smart_buildings/training_scenarios/building_train_2/singapore_1/zone_map.npy",
+      "sha256": "888a5cb6077bc048e1460565b33b25b7cc959aec30899930271845833b37f1c8"
+    }
+  ],
+  "source_sha256": {
+    "smart_buildings/baselines/transfer_policy.py": "363294b082b8ff87cdc377d725abe239988477761bd27790ecff90cbe9ac3176",
+    "smart_buildings/evaluate.py": "bbeac7f6e0dcb7c7861a51a297c7bb079d8714e35bc628f1f88a31241334e3f0",
+    "smart_buildings/smart_control/environment/hybrid_action_environment.py": "6b3bd1ea424efa76b732e97c71a58f11897f867e21bdb8914438c9aed7288796",
+    "smart_buildings/smart_control/reward/setpoint_energy_carbon_regret.py": "2233bc8a645cd7d8c7e124d2654cff2642fce5741551a164fab1d3f06057072b",
+    "smart_buildings/smart_control/simulator/stochastic_convection_simulator.py": "69753916cc62de3d0e5a360d42928443fd4d32297ecb266fd655649beac6eb45",
+    "smart_buildings/smart_control/utils/scenario_generator.py": "db19359c50879156ff48761c0925460f01a1c42e1cc329d4ef401563dc96c128",
+    "experiments/evaluate_final_evidence.py": "60c5c2e9b2791b1c670f48b7b40c2a340799bb5b9fee2f1b25776d8de1b6ad05",
+    "experiments/evidence_variants.py": "258df0dd8499dda675bdf67fe8a96d26b4ff731d50aa03341b7c67eb5d839370"
+  },
+  "environment": {
+    "python": "3.12.16 (main, Nov 24 2026, 16:59:49) [MSC v.1944 64 bit (AMD64)]",
+    "implementation": "CPython",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "host": "DESKTOP-434FLFA"
+  },
+  "protocol_sha256": "d339cba5b70dd670dc325b4656e0c6cd73258294fcc812d24c56a7a078ebef4d"
+}

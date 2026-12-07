@@ -1,0 +1,12 @@
+{
+  "method": "thermal_interval_tuned",
+  "scenario": "building_train_7/fairbanks_7",
+  "status": "complete",
+  "completed_steps": 2016,
+  "requested_steps": 2016,
+  "elapsed_seconds": 389.5262798999902,
+  "last_update": "2026-12-05T07:47:12.071753+00:00",
+  "phase": "finished",
+  "end_reason": "requested_steps_reached",
+  "last_reward_timestamp": "2023-09-17 06:00:00"
+}

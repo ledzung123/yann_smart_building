@@ -1,0 +1,37 @@
+{
+  "complete": true,
+  "runs": [
+    {
+      "scenario": "building_train_1/fairbanks_1",
+      "previous": "D:\\smart-building\\starter-kit\\results\\report_strengthening_corrected\\runs\\T2__joint_economizer__adaptive_preheat_off__building_train_1__fairbanks_1__occ17321__n864__correction-20261206\\attempt-002",
+      "attempt": "D:\\smart-building\\starter-kit\\results\\report_strengthening_corrected\\runs\\T2__joint_economizer__adaptive_preheat_off__building_train_1__fairbanks_1__occ17321__n864__correction-20261206\\attempt-003",
+      "loss": 0.018484228175162116,
+      "loss_difference": 0.0,
+      "control_parity": true
+    },
+    {
+      "scenario": "building_train_1/phoenix_5",
+      "previous": "D:\\smart-building\\starter-kit\\results\\report_strengthening_corrected\\runs\\T2__joint_economizer__adaptive_preheat_off__building_train_1__phoenix_5__occ17321__n864__correction-20261206\\attempt-002",
+      "attempt": "D:\\smart-building\\starter-kit\\results\\report_strengthening_corrected\\runs\\T2__joint_economizer__adaptive_preheat_off__building_train_1__phoenix_5__occ17321__n864__correction-20261206\\attempt-003",
+      "loss": 0.011489279434764873,
+      "loss_difference": 0.0,
+      "control_parity": true
+    },
+    {
+      "scenario": "building_train_2/denver_8",
+      "previous": "D:\\smart-building\\starter-kit\\results\\report_strengthening_corrected\\runs\\T2__joint_economizer__adaptive_preheat_off__building_train_2__denver_8__occ17321__n864__correction-20261206\\attempt-002",
+      "attempt": "D:\\smart-building\\starter-kit\\results\\report_strengthening_corrected\\runs\\T2__joint_economizer__adaptive_preheat_off__building_train_2__denver_8__occ17321__n864__correction-20261206\\attempt-003",
+      "loss": 0.006103600239035332,
+      "loss_difference": 0.0,
+      "control_parity": true
+    },
+    {
+      "scenario": "building_train_2/singapore_1",
+      "previous": "D:\\smart-building\\starter-kit\\results\\report_strengthening_corrected\\runs\\T2__joint_economizer__adaptive_preheat_off__building_train_2__singapore_1__occ17321__n864__correction-20261206\\attempt-002",
+      "attempt": "D:\\smart-building\\starter-kit\\results\\report_strengthening_corrected\\runs\\T2__joint_economizer__adaptive_preheat_off__building_train_2__singapore_1__occ17321__n864__correction-20261206\\attempt-003",
+      "loss": 0.004005714247514148,
+      "loss_difference": 0.0,
+      "control_parity": true
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "status": "complete",
+  "method": "pid_water",
+  "variant": "default",
+  "scenario": "building_train_5/fairbanks_5",
+  "steps": 2016,
+  "requested_steps": 2016,
+  "total_reward": -27.83842106760855,
+  "mean_reward": -0.013808740608932812,
+  "loss": 0.013808740608932812,
+  "comfort_loss": 0.011754266781324626,
+  "energy_loss": 0.0016655705880689097,
+  "carbon_loss": 0.00038890322467984045,
+  "first_timestamp": "2023-06-18 06:05:00",
+  "last_timestamp": "2023-06-25 06:00:00",
+  "end_reason": "requested_steps_reached",
+  "process_seed": 20261205,
+  "requested_occupancy_seed": 17321,
+  "effective_occupancy_seed": 17321,
+  "effective_convection_seed": 5,
+  "runtime_seconds": {
+    "environment_creation": 24.43738299999677,
+    "policy_initialization": 0.0022682999988319352,
+    "policy_inference_total": 3.80336280001211,
+    "env_step_total": 601.9070946994325,
+    "whole_run": 641.3810692999978
+  },
+  "mechanism": {},
+  "reward_decomposition_validated": true,
+  "trace_timing_audited": false
+}

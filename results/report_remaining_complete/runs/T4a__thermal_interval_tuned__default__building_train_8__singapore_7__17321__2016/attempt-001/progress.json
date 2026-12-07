@@ -1,0 +1,12 @@
+{
+  "method": "thermal_interval_tuned",
+  "variant": "default",
+  "scenario": "building_train_8/singapore_7",
+  "status": "complete",
+  "completed_steps": 2016,
+  "requested_steps": 2016,
+  "elapsed_seconds": 316.2254288999975,
+  "last_update": "2026-12-07T03:28:24.388171+00:00",
+  "phase": "finished",
+  "end_reason": "requested_steps_reached"
+}

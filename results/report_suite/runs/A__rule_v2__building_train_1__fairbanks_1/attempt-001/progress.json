@@ -1,0 +1,12 @@
+{
+  "method": "rule_v2",
+  "scenario": "building_train_1/fairbanks_1",
+  "status": "complete",
+  "completed_steps": 864,
+  "requested_steps": 864,
+  "elapsed_seconds": 93.13829849999456,
+  "last_update": "2026-12-05T05:15:16.708768+00:00",
+  "phase": "finished",
+  "end_reason": "requested_steps_reached",
+  "last_reward_timestamp": "2023-01-04 06:00:00"
+}

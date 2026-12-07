@@ -1,0 +1,14 @@
+{
+  "status": "complete",
+  "steps": 2,
+  "total_reward": -0.029185788705945015,
+  "mean_reward": -0.014592894352972507,
+  "comfort": -0.0,
+  "energy": 0.0191408209502697,
+  "carbon": 0.05382365174591541,
+  "policy_seconds": 0.08282830000825925,
+  "wall_seconds": 3.326526400000148,
+  "first_timestamp": "2023-03-05 06:05:00",
+  "last_timestamp": "2023-03-05 06:10:00",
+  "kaggle_score": null
+}

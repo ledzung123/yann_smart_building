@@ -1,0 +1,30 @@
+{
+  "status": "complete",
+  "method": "pid",
+  "variant": "default",
+  "scenario": "building_train_2/singapore_1",
+  "steps": 2016,
+  "requested_steps": 2016,
+  "total_reward": -46.733013889810465,
+  "mean_reward": -0.023181058477088526,
+  "loss": 0.023181058477088526,
+  "comfort_loss": 0.016039724767764222,
+  "energy_loss": 0.0057380180782534195,
+  "carbon_loss": 0.0014033156640863489,
+  "first_timestamp": "2023-02-05 06:05:00",
+  "last_timestamp": "2023-02-12 06:00:00",
+  "default_start_timestamp": "2023-02-05 06:00",
+  "actual_start_timestamp": "2023-02-05 06:00:00",
+  "end_reason": "requested_steps_reached",
+  "runtime_seconds": {
+    "environment_creation": 12.14532589999726,
+    "policy_initialization": 0.0005725000009988435,
+    "policy_inference_total": 1.3498262001376133,
+    "rollout_total": 319.7593835997104,
+    "whole_run": 337.8053771999985,
+    "learning_instrumentation": 0.0
+  },
+  "learning_trace": null,
+  "reward_decomposition_validated": true,
+  "kaggle_score": null
+}

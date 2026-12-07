@@ -1,0 +1,3 @@
+stage,method,scenario,default_variant,other_variant,default_loss,variant_loss,loss_delta_variant_minus_default,relative_change_percent,comfort_delta,energy_delta,carbon_delta
+ML,joint_economizer,building_train_1/fairbanks_1,default,theta_frozen,0.03900173607246592,0.04105609156777204,0.0020543554953061233,5.267343718979833,0.0021816167441716587,-3.9324562697271026e-05,-8.793662206106612e-05
+ML,joint_economizer,building_train_2/singapore_1,default,theta_frozen,0.004316622177969144,0.004373861560705115,5.7239382735971116e-05,1.3260225328059816,2.021162399014779e-05,3.0235836911308902e-05,6.791918819963822e-06

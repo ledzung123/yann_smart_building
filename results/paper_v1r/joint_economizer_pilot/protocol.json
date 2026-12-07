@@ -1,0 +1,12 @@
+{
+  "parent_sha256": "059a22c65d93198ff969b5c121027f120e933420b0cb90e25988d751943ae266",
+  "change": "Same5SATs, extra fixed recirculation0/0.35/0.7; preserve baseline unless lower model cost and no larger per-zone interval violation. Recompute global pump/valves.",
+  "gate": "One configuration: March20 all576 steps first (cooling/economizer window), >=0.1% lower loss required. If passed March13 all864 steps may not regress; otherwise stop. No tuning.",
+  "checks": [
+    "Parent and simulator hashes match caches",
+    "Finite plans",
+    "No worse model interval violations",
+    "Heating-only plans unchanged"
+  ],
+  "limits": "Cost proxy screen is not measured gain; same Atlanta building, not independent generalization."
+}

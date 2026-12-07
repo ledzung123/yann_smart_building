@@ -1,0 +1,171 @@
+{
+  "format": "zip-deflate",
+  "verified": true,
+  "files": [
+    {
+      "path": "learning_trace.csv",
+      "bytes": 332,
+      "sha256": "3034f3ea7aa10c0f1d81233c609b1e55cdbc7becfaf1796784067134d3570515"
+    },
+    {
+      "path": "runs/BASE7__all_off__default__building_train_1__fairbanks_1/attempt-001/diagnostics.csv",
+      "bytes": 13293583,
+      "sha256": "65bb6f7b2882b9a7c0d30b7e7ea246c438b2c1c25466c0d5572d6e3d91f11e2f"
+    },
+    {
+      "path": "runs/BASE7__all_off__default__building_train_1__fairbanks_1/attempt-001/reward_components.csv",
+      "bytes": 294658,
+      "sha256": "53cf26845448dec0f3857c094cc4a9182c54eca610063b3be01da9b89d0c7cd0"
+    },
+    {
+      "path": "runs/BASE7__all_off__default__building_train_2__singapore_1/attempt-001/diagnostics.csv",
+      "bytes": 28473116,
+      "sha256": "5d146a4b5aaac307191368cf6a932d7187440386f10245d970163fdc82c0c591"
+    },
+    {
+      "path": "runs/BASE7__all_off__default__building_train_2__singapore_1/attempt-001/reward_components.csv",
+      "bytes": 216840,
+      "sha256": "cd0a23bcb1156733b922ea5907865c04b97e95e8a5f5876f97af9abf9ff667b7"
+    },
+    {
+      "path": "runs/BASE7__bang_bang__default__building_train_1__fairbanks_1/attempt-001/diagnostics.csv",
+      "bytes": 13195088,
+      "sha256": "5f097c35aa116bd82e274a7a30406467619c4e8b2c1e9394b4f981f223b81a5a"
+    },
+    {
+      "path": "runs/BASE7__bang_bang__default__building_train_1__fairbanks_1/attempt-001/reward_components.csv",
+      "bytes": 382874,
+      "sha256": "445537d7dde706fd58eaf493db2e2f83eeee2e890f055dec2da309275aed9a1e"
+    },
+    {
+      "path": "runs/BASE7__bang_bang__default__building_train_2__singapore_1/attempt-001/diagnostics.csv",
+      "bytes": 28346360,
+      "sha256": "19770c112ef3bf1c766a21cbd47c11f6734d8e961220883a733797c3593ab182"
+    },
+    {
+      "path": "runs/BASE7__bang_bang__default__building_train_2__singapore_1/attempt-001/reward_components.csv",
+      "bytes": 345015,
+      "sha256": "82a73b8ac3aee3a7603e0afe87623079f15598c8315ff737562fa5585f45c99a"
+    },
+    {
+      "path": "runs/BASE7__fixed_setpoint__default__building_train_1__fairbanks_1/attempt-001/diagnostics.csv",
+      "bytes": 13648747,
+      "sha256": "784d24e56f048bcfbb0dbd18ef1cc974ca35607c0fb22b918a71367ae8be2b1a"
+    },
+    {
+      "path": "runs/BASE7__fixed_setpoint__default__building_train_1__fairbanks_1/attempt-001/reward_components.csv",
+      "bytes": 447057,
+      "sha256": "465539c501afe42c14caf10c3652fb7c0efb4d057ad0b04dd4e06ca43ef385ca"
+    },
+    {
+      "path": "runs/BASE7__fixed_setpoint__default__building_train_2__singapore_1/attempt-001/diagnostics.csv",
+      "bytes": 30019993,
+      "sha256": "d49bfb36a87b709db3706e03e1ff19f626a47537260857aa8df35f72fbc13459"
+    },
+    {
+      "path": "runs/BASE7__fixed_setpoint__default__building_train_2__singapore_1/attempt-001/reward_components.csv",
+      "bytes": 437995,
+      "sha256": "d6458211470ebe0ba328d5cd6ca7f6ab57c298095a4d8f34a18940f249f00180"
+    },
+    {
+      "path": "runs/BASE7__pid_water__default__building_train_1__fairbanks_1/attempt-001/diagnostics.csv",
+      "bytes": 13768343,
+      "sha256": "a819cb430ea1a1022f4f607f567d0e20995a17aa2832a7d3874044ae3e57ce29"
+    },
+    {
+      "path": "runs/BASE7__pid_water__default__building_train_1__fairbanks_1/attempt-001/reward_components.csv",
+      "bytes": 402279,
+      "sha256": "42007944f67caf375d3c3a3c5896c0fd7d9b75b447418673f3dab4a60bacacfe"
+    },
+    {
+      "path": "runs/BASE7__pid_water__default__building_train_2__singapore_1/attempt-001/diagnostics.csv",
+      "bytes": 29670923,
+      "sha256": "fea79331ddde3641d70d0c2f972aa98ebeb3db31ad39ba79915b6ab2c66ab0ca"
+    },
+    {
+      "path": "runs/BASE7__pid_water__default__building_train_2__singapore_1/attempt-001/reward_components.csv",
+      "bytes": 395218,
+      "sha256": "d127cb298a271d48cbe640190b25078d0541f795d716234196d4ce6c1daba84b"
+    },
+    {
+      "path": "runs/BASE7__pid__default__building_train_1__fairbanks_1/attempt-001/diagnostics.csv",
+      "bytes": 13516190,
+      "sha256": "e0d60208cfcbaf5981764fc75f3c7abc5d2d995bdc17ceac96a3063fac211f69"
+    },
+    {
+      "path": "runs/BASE7__pid__default__building_train_1__fairbanks_1/attempt-001/reward_components.csv",
+      "bytes": 379450,
+      "sha256": "f9a0781555d18e837e936878142b3d98fd7b6b61f9c0c0efb7f9c2bbb728e88c"
+    },
+    {
+      "path": "runs/BASE7__pid__default__building_train_2__singapore_1/attempt-001/diagnostics.csv",
+      "bytes": 29669444,
+      "sha256": "fa50a5927ccd2edda03ac817b9a67684f6bf00bdaf623b65fdb3c1390cedd0fa"
+    },
+    {
+      "path": "runs/BASE7__pid__default__building_train_2__singapore_1/attempt-001/reward_components.csv",
+      "bytes": 395231,
+      "sha256": "af2243f171f8c25c9642191d39388d224c1929c669f24fdb10acdc0f61b647b6"
+    },
+    {
+      "path": "runs/ML__joint_economizer__default__building_train_1__fairbanks_1/attempt-001/diagnostics.csv",
+      "bytes": 14141146,
+      "sha256": "3c06611061596d6de941c9c9d29404fd37ace8be6ef08775a989755e2e309dee"
+    },
+    {
+      "path": "runs/ML__joint_economizer__default__building_train_1__fairbanks_1/attempt-001/learning_trace.csv",
+      "bytes": 167851588,
+      "sha256": "7f5b7b7cb2596e1ba6b254d9d2fd2d3c2f9492618313b94bef1820163b675b30"
+    },
+    {
+      "path": "runs/ML__joint_economizer__default__building_train_1__fairbanks_1/attempt-001/reward_components.csv",
+      "bytes": 460096,
+      "sha256": "f471c40ce111f87b2f36b3035302533649f91413c2343fd35700b915e4aa6963"
+    },
+    {
+      "path": "runs/ML__joint_economizer__default__building_train_2__singapore_1/attempt-001/diagnostics.csv",
+      "bytes": 29827390,
+      "sha256": "5b6eaa01959f8c8f24dd5d493c9b1196a8b9acee5285fbfb1cb4674eb334102a"
+    },
+    {
+      "path": "runs/ML__joint_economizer__default__building_train_2__singapore_1/attempt-001/learning_trace.csv",
+      "bytes": 367864913,
+      "sha256": "1b2d8537300a8116102cd8af1b7183cb8dcd4ff7774d04de5011e9e7fd0b45e6"
+    },
+    {
+      "path": "runs/ML__joint_economizer__default__building_train_2__singapore_1/attempt-001/reward_components.csv",
+      "bytes": 462487,
+      "sha256": "1ebd2ac27e7de8fe0cdf7ebb9921078001b510fd523fdbd4c0e2534b9f9fcd59"
+    },
+    {
+      "path": "runs/ML__joint_economizer__theta_frozen__building_train_1__fairbanks_1/attempt-001/diagnostics.csv",
+      "bytes": 14136845,
+      "sha256": "fb8ebf96249e8d941bf7fc42c7525b8d7169190e77ed2ea7449ac5ae4d20cf48"
+    },
+    {
+      "path": "runs/ML__joint_economizer__theta_frozen__building_train_1__fairbanks_1/attempt-001/learning_trace.csv",
+      "bytes": 157843855,
+      "sha256": "339b8d1c03d3f9e191d4d0b40ad58106c9d7157caed0ae9a7cdf77c7df817917"
+    },
+    {
+      "path": "runs/ML__joint_economizer__theta_frozen__building_train_1__fairbanks_1/attempt-001/reward_components.csv",
+      "bytes": 463447,
+      "sha256": "a33b6342668e6beff4431333bcd7cfdde45b2cd643b0b8a5f1a97a7b42c6cf00"
+    },
+    {
+      "path": "runs/ML__joint_economizer__theta_frozen__building_train_2__singapore_1/attempt-001/diagnostics.csv",
+      "bytes": 29829947,
+      "sha256": "5ecf682a3e494da5b6b37910c3bfa2971bc8199b1773c39900cbc312a9ae8303"
+    },
+    {
+      "path": "runs/ML__joint_economizer__theta_frozen__building_train_2__singapore_1/attempt-001/learning_trace.csv",
+      "bytes": 345021445,
+      "sha256": "2e5e184f61d3b36444958f94a41c715a17699ef1f0a43e415509792bab5ef7cf"
+    },
+    {
+      "path": "runs/ML__joint_economizer__theta_frozen__building_train_2__singapore_1/attempt-001/reward_components.csv",
+      "bytes": 471014,
+      "sha256": "e4a4e26e859426b9fdef40c1d56115c9c59663e0f7d91c5bc536ef9d63802db2"
+    }
+  ]
+}

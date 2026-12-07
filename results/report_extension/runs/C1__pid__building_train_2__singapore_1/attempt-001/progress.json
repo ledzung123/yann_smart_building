@@ -1,0 +1,13 @@
+{
+  "method": "pid",
+  "variant": null,
+  "scenario": "building_train_2/singapore_1",
+  "status": "complete",
+  "completed_steps": 864,
+  "requested_steps": 864,
+  "elapsed_seconds": 144.85550160000275,
+  "last_update": "2026-12-05T10:26:07.159236+00:00",
+  "phase": "finished",
+  "end_reason": "requested_steps_reached",
+  "last_reward_timestamp": "2023-02-08 06:00:00"
+}

@@ -1,0 +1,12 @@
+{
+  "started": [
+    "train_hand_trial",
+    "train_lhs_1",
+    "train_lhs_2",
+    "train_lhs_3",
+    "train_lhs_4",
+    "hot_best",
+    "validation_parent",
+    "validation_best"
+  ]
+}

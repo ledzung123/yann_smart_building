@@ -1,0 +1,18 @@
+{
+  "completed_in_this_session": [],
+  "completed_runs": 44,
+  "completed_steps": 51840,
+  "current_orchestrator_sha256": "43723d18ab20852857947fb8c6abf53ef8302db7a211c8508ca4df9798bc9aca",
+  "expected_runs": 44,
+  "expected_steps": 51840,
+  "failed_run": null,
+  "frozen_orchestrator_sha256": "ed3c66f7ad289d17f03c46eaa847bfbc2fa9a28e6e2554c918ebb32cf30c7c3c",
+  "orchestrator_change_scope": "Resume matching and pending-job batching only; policy, evaluator, simulator, scenario, dependency, and package fingerprints remain frozen.",
+  "orchestrator_changed_since_freeze": true,
+  "resume_protocol_note": "The worker's raw protocol hash is verified first; only the wording of start_timestamp_policy is normalized to the frozen plan before comparing the suite signature.",
+  "selected_stage_run_count": 0,
+  "simulator_state_resume_supported": false,
+  "status": "complete",
+  "stop_requested_after_current_run": false,
+  "updated_at": "2026-12-05T08:29:28.311410+00:00"
+}

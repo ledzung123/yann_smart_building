@@ -1,0 +1,12 @@
+{
+  "method": "joint_economizer",
+  "variant": "theta_frozen",
+  "scenario": "building_train_1/fairbanks_1",
+  "status": "complete",
+  "completed_steps": 2016,
+  "requested_steps": 2016,
+  "elapsed_seconds": 244.27636680000433,
+  "last_update": "2026-12-06T04:38:48.783666+00:00",
+  "phase": "finished",
+  "end_reason": "requested_steps_reached"
+}

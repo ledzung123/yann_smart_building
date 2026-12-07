@@ -1,0 +1,12 @@
+{
+  "method": "joint_economizer",
+  "scenario": "building_train_2/denver_8",
+  "status": "complete",
+  "completed_steps": 864,
+  "requested_steps": 864,
+  "elapsed_seconds": 185.72460099999444,
+  "last_update": "2026-12-05T05:59:43.364669+00:00",
+  "phase": "finished",
+  "end_reason": "requested_steps_reached",
+  "last_reward_timestamp": "2023-11-08 06:00:00"
+}

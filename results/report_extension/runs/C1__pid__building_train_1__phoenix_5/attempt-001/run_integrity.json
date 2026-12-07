@@ -1,0 +1,12 @@
+{
+  "artifact_sha256": {
+    "protocol.json": "ef5050d209f23570e7759e51c65f34abd6b67abeaa6a5e5a05ee98d967092989",
+    "progress.json": "4f203cf9ac6d0a0d9b36344de9ed22790f6f12e1df67f7c0fba108b42709c841",
+    "summary.json": "4e679345b8545853e85d2a1cf7300b37090f1486ae19bd52ce791796accc539b",
+    "reward_components.csv": "62ad316e6d8fae9513f23eb83aa881c01a8f121777a205be1ce50e4e21524a4a",
+    "diagnostics.csv": "a2218869241cffd72eba7c643c405e2059836eafdd1faf46936959e7857173ed",
+    "joint_mapper_diagnostics.csv": "c3352b21b47a9e4829cc2b95cc54a689b83aaf4e7139e92e9c08e3d30fcaa67c",
+    "stdout.log": "4ef2e14193ec00441cb83479c398b7208a866f62ff465ca920799411b51434c3",
+    "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

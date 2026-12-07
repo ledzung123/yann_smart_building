@@ -1,0 +1,13 @@
+C1__fixed_setpoint__building_train_1__fairbanks_1: 72/864
+C1__fixed_setpoint__building_train_1__fairbanks_1: 144/864
+C1__fixed_setpoint__building_train_1__fairbanks_1: 216/864
+C1__fixed_setpoint__building_train_1__fairbanks_1: 288/864
+C1__fixed_setpoint__building_train_1__fairbanks_1: 360/864
+C1__fixed_setpoint__building_train_1__fairbanks_1: 432/864
+C1__fixed_setpoint__building_train_1__fairbanks_1: 504/864
+C1__fixed_setpoint__building_train_1__fairbanks_1: 576/864
+C1__fixed_setpoint__building_train_1__fairbanks_1: 648/864
+C1__fixed_setpoint__building_train_1__fairbanks_1: 720/864
+C1__fixed_setpoint__building_train_1__fairbanks_1: 792/864
+C1__fixed_setpoint__building_train_1__fairbanks_1: 864/864
+{"status": "complete", "run_id": "C1__fixed_setpoint__building_train_1__fairbanks_1", "stage": "C1", "method": "fixed_setpoint", "variant": null, "scenario": "building_train_1/fairbanks_1", "steps": 864, "requested_steps": 864, "total_reward": -53.834202077938244, "mean_reward": -0.06230810425687297, "loss": 0.06230810425687297, "comfort_loss": 0.011520571916157173, "energy_loss": 0.017350740896384827, "carbon_loss": 0.033436791571485026, "first_timestamp": "2023-01-01 06:05:00", "last_timestamp": "2023-01-04 06:00:00", "default_start_timestamp": "2023-01-01 06:00", "actual_start_timestamp": "2023-01-01 06:00:00", "end_reason": "requested_steps_reached", "runtime_seconds": {"environment_creation": 8.459706599998754, "metadata_creation": 0.013124299992341548, "policy_initialization": 0.00038529999437741935, "policy_inference_total": 0.32325989978562575, "policy_inference_raw_with_diagnostic_instrumentation": 0.0, "env_step_total": 75.09909500009962, "policy_monitor_instrumentation": 0.0, "joint_counterfactual_diagnostic": 0.0, "whole_run": 85.16415820000111, "environment_close": 6.100002792663872e-06}, "reward_decomposition_validated": true, "protocol_sha256": "f0708796d2ea16fd1d8efd78eb69586ddf5a902daf8570aa0a91a1b763b0abd4", "suite_id": "14eebe2f76f458ee7fe56679bc74ec4517f8898fd4c3f7f040417379128aafc5", "kaggle_score": null, "joint_mapper_totals": null}

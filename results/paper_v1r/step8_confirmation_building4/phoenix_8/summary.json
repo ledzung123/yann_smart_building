@@ -1,0 +1,30 @@
+{
+  "status": "complete",
+  "case": "building_train_4/phoenix_8",
+  "steps": 2016,
+  "stage": "confirmation",
+  "mode": "paper_v1r",
+  "baseline": {
+    "mean_loss": 0.003956781390462248,
+    "comfort": 0.0016464694094899127,
+    "energy": 0.01158523116916352,
+    "carbon": 0.003259267509646512
+  },
+  "candidate": {
+    "mean_loss": 0.0013701916893895695,
+    "comfort": 6.009723360226157e-08,
+    "energy": 0.005047327766832827,
+    "carbon": 0.0018034503857831754
+  },
+  "relative_loss_change": -0.653710540417423,
+  "mean_policy_ms": 35.43294543669617,
+  "p95_policy_ms": 110.18227499153,
+  "wall_seconds": 742.8924218999746,
+  "policy_stats": {
+    "optimal_start_steps": 0,
+    "flush_ahu_steps": 227,
+    "evening_trim_steps": 10
+  },
+  "occupancy_normalization_constant": 0.0,
+  "protocol_sha256": "6f54c66a538519ecc15adea1e7d1f32d33056cef6ead79bada16740a1ba8427f"
+}

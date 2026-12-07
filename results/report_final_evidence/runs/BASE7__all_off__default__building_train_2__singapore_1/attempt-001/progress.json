@@ -1,0 +1,12 @@
+{
+  "method": "all_off",
+  "variant": "default",
+  "scenario": "building_train_2/singapore_1",
+  "status": "complete",
+  "completed_steps": 2016,
+  "requested_steps": 2016,
+  "elapsed_seconds": 332.87781299999915,
+  "last_update": "2026-12-06T06:02:32.230913+00:00",
+  "phase": "finished",
+  "end_reason": "requested_steps_reached"
+}

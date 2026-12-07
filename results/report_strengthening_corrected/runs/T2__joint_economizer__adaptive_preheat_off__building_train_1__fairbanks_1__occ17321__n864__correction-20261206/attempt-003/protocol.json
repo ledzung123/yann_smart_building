@@ -1,0 +1,57 @@
+{
+  "schema": "strengthening-corrected-v1",
+  "revision": "correction-20261206",
+  "run_id": "T2__joint_economizer__adaptive_preheat_off__building_train_1__fairbanks_1__occ17321__n864__correction-20261206",
+  "stage": "T2",
+  "method": "joint_economizer",
+  "variant": "adaptive_preheat_off",
+  "scenario": "building_train_1/fairbanks_1",
+  "config": "smart_buildings/training_scenarios/building_train_1/fairbanks_1/config.gin",
+  "config_dependencies": [
+    {
+      "path": "smart_buildings/training_scenarios/building_train_1/fairbanks_1/config.gin",
+      "sha256": "81f3fbcd5657e7afe2eb098a340334c667a77c1aa188b158a64ec9fb9d36d9d3"
+    },
+    {
+      "path": "smart_buildings/training_scenarios/building_train_1/fairbanks_1/floor_plan.npy",
+      "sha256": "ca7b71a758dc30e61f8034260106b0bb18965302427693249bde2bba376d01b3"
+    },
+    {
+      "path": "smart_buildings/weather/csv/fairbanks.csv",
+      "sha256": "6afb9c6c2aabc35734e9399982699c4aa6e2db9a509fd8a274014cff84ec9d46"
+    },
+    {
+      "path": "smart_buildings/training_scenarios/building_train_1/fairbanks_1/zone_map.npy",
+      "sha256": "985efc96044283a32c80af32580d4c3f0669eb279a4c8250bfc30b57cd6ec7e3"
+    }
+  ],
+  "steps": 864,
+  "process_seed": 20261205,
+  "requested_occupancy_seed": 17321,
+  "effective_occupancy_seed": 17321,
+  "effective_convection_seed": null,
+  "start_timestamp_policy": "Use timestamp stored in config.gin.",
+  "source_sha256": {
+    "smart_buildings/baselines/transfer_policy.py": "363294b082b8ff87cdc377d725abe239988477761bd27790ecff90cbe9ac3176",
+    "smart_buildings/evaluate.py": "bbeac7f6e0dcb7c7861a51a297c7bb079d8714e35bc628f1f88a31241334e3f0",
+    "smart_buildings/smart_control/environment/hybrid_action_environment.py": "6b3bd1ea424efa76b732e97c71a58f11897f867e21bdb8914438c9aed7288796",
+    "smart_buildings/smart_control/reward/setpoint_energy_carbon_regret.py": "2233bc8a645cd7d8c7e124d2654cff2642fce5741551a164fab1d3f06057072b",
+    "smart_buildings/smart_control/simulator/randomized_arrival_departure_occupancy.py": "a93f561e283ce562752a27075810a1bf12ee242e1e7d0c11b99c885bea461312",
+    "smart_buildings/smart_control/simulator/stochastic_convection_simulator.py": "69753916cc62de3d0e5a360d42928443fd4d32297ecb266fd655649beac6eb45",
+    "smart_buildings/smart_control/utils/scenario_generator.py": "db19359c50879156ff48761c0925460f01a1c42e1cc329d4ef401563dc96c128",
+    "experiments/evaluate_strengthening.py": "dde5a4edf4f92cb2886443b408185c748a279587a4793211b318316325179077",
+    "experiments/strengthening_variants.py": "a48cc81de16907e8edadf8ee2bc207d9aaf47c98472a580eb1d5a9f4bafeedf7",
+    "experiments/strengthening_corrected_plan.json": "4b5c3d6e0f2a8eb3552805f74f4fca5825fca3776c3f6f0c33ae47a2e487b68c"
+  },
+  "variant_manifest": {
+    "patch_target": "AdaptivePreheatPolicy.optimal_start",
+    "behavior": "when trigger active set 0.752*heating_capacity"
+  },
+  "tolerance": {
+    "reward_absolute": 1e-06,
+    "mean_loss_absolute": 1e-10,
+    "action_absolute": 1e-06
+  },
+  "followup": "preheat trigger/request logging; no control formula change",
+  "protocol_sha256": "a3e139ea3b2761556ac41f603815e46dc636d2b6fe1c782609bba09ec36186de"
+}

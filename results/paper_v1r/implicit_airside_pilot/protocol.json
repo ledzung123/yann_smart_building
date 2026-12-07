@@ -1,0 +1,6 @@
+{
+  "parent_sha256": "059a22c65d93198ff969b5c121027f120e933420b0cb90e25988d751943ae266",
+  "change": "Implicit delayed fitting/lag prediction plus2 mapping correction passes, fallback uncorrected mapping if predicted temperature shift exceeds0.5K. Existing schedule/margins unchanged.",
+  "gate": "March13 all864 steps: require >=0.1% lower loss; otherwise stop. If passed, March20 all576 steps must not regress. One configuration.",
+  "limitation": "Low-order model approximation, not simulator grid/ROM; two correction passes are not a convergence guarantee."
+}

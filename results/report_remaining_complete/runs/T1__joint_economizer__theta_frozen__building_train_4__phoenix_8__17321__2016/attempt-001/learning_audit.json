@@ -1,0 +1,9 @@
+{
+  "theta_frozen": true,
+  "fit_calls": 2014,
+  "processed_zone_transitions": 108756,
+  "covariance_changed_zone_transitions": 108756,
+  "theta_max_move": 0.0,
+  "covariance_disturbance_counts_retained": true,
+  "trace_timing_audited": false
+}

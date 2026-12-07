@@ -1,0 +1,31 @@
+{
+  "status": "stop",
+  "reports": [
+    {
+      "variant": "implicit",
+      "parent": {
+        "loss": 0.005569453448902888,
+        "comfort": 0.00041086703334962984,
+        "energy": 0.0072945333330506675,
+        "carbon": 0.019320132819673156,
+        "scored_steps": 864,
+        "start": "2023-03-13 06:05:00",
+        "end": "2023-03-16 06:00:00"
+      },
+      "candidate": {
+        "loss": 0.005595357251860588,
+        "comfort": 0.00045558578617980555,
+        "energy": 0.007293401272397238,
+        "carbon": 0.01931662764022972,
+        "scored_steps": 864,
+        "start": "2023-03-13 06:05:00",
+        "end": "2023-03-16 06:00:00"
+      },
+      "relative_loss": 0.004651049370527183,
+      "preheat_decisions": 2,
+      "flush_ahu_steps": 0,
+      "wall_seconds": 111.17913030000273
+    }
+  ],
+  "notebook_created": false
+}

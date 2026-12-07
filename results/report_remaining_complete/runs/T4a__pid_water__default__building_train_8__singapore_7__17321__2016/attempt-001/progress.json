@@ -1,0 +1,12 @@
+{
+  "method": "pid_water",
+  "variant": "default",
+  "scenario": "building_train_8/singapore_7",
+  "status": "complete",
+  "completed_steps": 2016,
+  "requested_steps": 2016,
+  "elapsed_seconds": 349.91707809999934,
+  "last_update": "2026-12-07T03:38:50.065497+00:00",
+  "phase": "finished",
+  "end_reason": "requested_steps_reached"
+}

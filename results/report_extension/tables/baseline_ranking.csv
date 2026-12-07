@@ -1,0 +1,25 @@
+scenario,method,role,loss,rank_among_four_official_baselines,ranking_note
+building_train_1/fairbanks_1,bang_bang,official_starter_baseline,0.12829883220277866,3.0,Lower loss ranks better; all_off excluded from official-baseline rank.
+building_train_1/fairbanks_1,fixed_setpoint,official_starter_baseline,0.06230810425687297,2.0,Lower loss ranks better; all_off excluded from official-baseline rank.
+building_train_1/fairbanks_1,pid,official_starter_baseline,0.050764296457162815,1.0,Lower loss ranks better; all_off excluded from official-baseline rank.
+building_train_1/fairbanks_1,pid_water,official_starter_baseline,0.14812674563270573,4.0,Lower loss ranks better; all_off excluded from official-baseline rank.
+building_train_1/fairbanks_1,all_off,runnable_reference_not_official_baseline,0.19058550107810232,,Lower loss ranks better; all_off excluded from official-baseline rank.
+building_train_1/phoenix_5,bang_bang,official_starter_baseline,0.25463468187781807,4.0,Lower loss ranks better; all_off excluded from official-baseline rank.
+building_train_1/phoenix_5,fixed_setpoint,official_starter_baseline,0.09061985639143838,1.0,Lower loss ranks better; all_off excluded from official-baseline rank.
+building_train_1/phoenix_5,pid,official_starter_baseline,0.13052826279346375,3.0,Lower loss ranks better; all_off excluded from official-baseline rank.
+building_train_1/phoenix_5,pid_water,official_starter_baseline,0.09890211086019042,2.0,Lower loss ranks better; all_off excluded from official-baseline rank.
+building_train_1/phoenix_5,all_off,runnable_reference_not_official_baseline,0.34974580049445786,,Lower loss ranks better; all_off excluded from official-baseline rank.
+building_train_2/denver_8,bang_bang,official_starter_baseline,0.187397016147669,4.0,Lower loss ranks better; all_off excluded from official-baseline rank.
+building_train_2/denver_8,fixed_setpoint,official_starter_baseline,0.09316176949114716,3.0,Lower loss ranks better; all_off excluded from official-baseline rank.
+building_train_2/denver_8,pid,official_starter_baseline,0.07592259598755778,2.0,Lower loss ranks better; all_off excluded from official-baseline rank.
+building_train_2/denver_8,pid_water,official_starter_baseline,0.05556933483159002,1.0,Lower loss ranks better; all_off excluded from official-baseline rank.
+building_train_2/denver_8,all_off,runnable_reference_not_official_baseline,0.17215295542997341,,Lower loss ranks better; all_off excluded from official-baseline rank.
+building_train_2/singapore_1,bang_bang,official_starter_baseline,0.2747515676299507,4.0,Lower loss ranks better; all_off excluded from official-baseline rank.
+building_train_2/singapore_1,fixed_setpoint,official_starter_baseline,0.020974528564861598,1.0,Lower loss ranks better; all_off excluded from official-baseline rank.
+building_train_2/singapore_1,pid,official_starter_baseline,0.021365058595637056,3.0,Lower loss ranks better; all_off excluded from official-baseline rank.
+building_train_2/singapore_1,pid_water,official_starter_baseline,0.021355950940620393,2.0,Lower loss ranks better; all_off excluded from official-baseline rank.
+building_train_2/singapore_1,all_off,runnable_reference_not_official_baseline,0.4087065253924165,,Lower loss ranks better; all_off excluded from official-baseline rank.
+ALL_A_SCENARIOS,bang_bang,official_starter_baseline,,3.75,Mean official-baseline loss rank across 4/4 scenarios.
+ALL_A_SCENARIOS,fixed_setpoint,official_starter_baseline,,1.75,Mean official-baseline loss rank across 4/4 scenarios.
+ALL_A_SCENARIOS,pid,official_starter_baseline,,2.25,Mean official-baseline loss rank across 4/4 scenarios.
+ALL_A_SCENARIOS,pid_water,official_starter_baseline,,2.25,Mean official-baseline loss rank across 4/4 scenarios.

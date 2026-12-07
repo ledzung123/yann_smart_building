@@ -1,0 +1,65 @@
+{
+  "sha256": "dea9cd2f5abb71ae55c0d7379dd736c4f7894945ed85080fd3873159ad6ecf54",
+  "parent_sha256": "c8d52b6f1f9d3394cfdd6fc71dd9ff87e6e347f4fc22722581e2d694c942d3c9",
+  "reports": [
+    {
+      "variant": "adaptive",
+      "parent": {
+        "loss": 0.005097383010883633,
+        "comfort": 0.0002511532892286684,
+        "energy": 0.0065976066507573115,
+        "carbon": 0.018135848524656824,
+        "scored_steps": 576,
+        "start": "2023-03-12 06:05:00",
+        "end": "2023-03-14 06:00:00"
+      },
+      "candidate": {
+        "loss": 0.005089533256700128,
+        "comfort": 0.0002527703357549803,
+        "energy": 0.006579218491727564,
+        "carbon": 0.01811013692349661,
+        "scored_steps": 576,
+        "start": "2023-03-12 06:05:00",
+        "end": "2023-03-14 06:00:00"
+      },
+      "relative_loss": -0.0015399576933388115,
+      "preheat_decisions": 1,
+      "flush_ahu_steps": 0,
+      "wall_seconds": 206.14490619999924
+    },
+    {
+      "variant": "adaptive",
+      "parent": {
+        "loss": 0.004996314458632346,
+        "comfort": 0.0005763373053571586,
+        "energy": 0.006393000514284064,
+        "carbon": 0.01685955982672259,
+        "scored_steps": 576,
+        "start": "2023-03-14 06:05:00",
+        "end": "2023-03-16 06:00:00"
+      },
+      "candidate": {
+        "loss": 0.004969776062921483,
+        "comfort": 0.0005787264011974318,
+        "energy": 0.00634493209190623,
+        "carbon": 0.016767769113559754,
+        "scored_steps": 576,
+        "start": "2023-03-14 06:05:00",
+        "end": "2023-03-16 06:00:00"
+      },
+      "relative_loss": -0.005311594362322647,
+      "preheat_decisions": 2,
+      "flush_ahu_steps": 0,
+      "wall_seconds": 123.85933049999949
+    }
+  ],
+  "checks": [
+    "Exact tested controller",
+    "Code cells compile",
+    "Gateway/bootstrap/launcher unchanged",
+    "Outputs cleared",
+    "Packaged adapter288 cached actions equal fixed0.752 parent"
+  ],
+  "full_atlanta_verified": false,
+  "kaggle_score": null
+}

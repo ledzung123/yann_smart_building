@@ -1,0 +1,11 @@
+{
+  "T2": "complete_with_measurement_scope",
+  "logical_jobs": 24,
+  "ablation_pairs": 20,
+  "additional_rollouts": 4,
+  "additional_steps": 3456,
+  "preheat_loss_unchanged": true,
+  "controlled_default_replay_observations": 288,
+  "T1": "six additional pairs retain unverified historical source provenance",
+  "word_report_changed": false
+}

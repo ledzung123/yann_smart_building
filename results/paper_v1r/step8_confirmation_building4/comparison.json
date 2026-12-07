@@ -1,0 +1,126 @@
+{
+  "status": "complete",
+  "scope": "Frozen 2016-step building4 confirmation; earlier-policy exposure disclosed, not a new independent final holdout or Kaggle estimate",
+  "gate_passed": true,
+  "candidate_unchanged_since_step5": true,
+  "source_hashes_match": true,
+  "frozen_mpc_and_notebook_unchanged": true,
+  "candidate_class": "PaperV1RPolicy",
+  "candidate_source_hashes": {
+    "smart_buildings/baselines/paper_v1r_model.py": "a86d336ed2325929206d4efa6f335fa98a699b0de5a14b5c74681ec6aa2067e3",
+    "smart_buildings/baselines/paper_v1r_control.py": "550ce193e6c74c9a27d1a71c35ea8cdc39ef17acccecc56498f628592552baed",
+    "smart_buildings/baselines/paper_v1r_policy.py": "36601b0bfbb95359e8b68564a85d5af9b2cef8c8f73821f5db07540e203d8c15"
+  },
+  "baseline_mean_loss": 0.004731381007097335,
+  "candidate_mean_loss": 0.0012832016327412555,
+  "relative_loss_change": -0.7287891990062982,
+  "all_components_improve_each_case": true,
+  "cases": [
+    {
+      "status": "complete",
+      "case": "building_train_4/fairbanks_4",
+      "steps": 2016,
+      "stage": "confirmation",
+      "mode": "paper_v1r",
+      "baseline": {
+        "mean_loss": 0.005505980623732422,
+        "comfort": 0.005003073895694039,
+        "energy": 0.007852432768426534,
+        "carbon": 0.00466824866867998
+      },
+      "candidate": {
+        "mean_loss": 0.0011962115760929413,
+        "comfort": 5.619623257261414e-06,
+        "energy": 0.0025349289245631163,
+        "carbon": 0.0034292700963868853
+      },
+      "relative_loss_change": -0.7827432281659489,
+      "mean_policy_ms": 33.844221924872336,
+      "p95_policy_ms": 95.48309999081539,
+      "wall_seconds": 742.7094527000154,
+      "policy_stats": {
+        "optimal_start_steps": 1,
+        "flush_ahu_steps": 0,
+        "evening_trim_steps": 10
+      },
+      "occupancy_normalization_constant": 0.0,
+      "protocol_sha256": "7400b28572d9770a7acb4cb825110a6728f295f8cd088810c678b45cd721647c"
+    },
+    {
+      "status": "complete",
+      "case": "building_train_4/phoenix_8",
+      "steps": 2016,
+      "stage": "confirmation",
+      "mode": "paper_v1r",
+      "baseline": {
+        "mean_loss": 0.003956781390462248,
+        "comfort": 0.0016464694094899127,
+        "energy": 0.01158523116916352,
+        "carbon": 0.003259267509646512
+      },
+      "candidate": {
+        "mean_loss": 0.0013701916893895695,
+        "comfort": 6.009723360226157e-08,
+        "energy": 0.005047327766832827,
+        "carbon": 0.0018034503857831754
+      },
+      "relative_loss_change": -0.653710540417423,
+      "mean_policy_ms": 35.43294543669617,
+      "p95_policy_ms": 110.18227499153,
+      "wall_seconds": 742.8924218999746,
+      "policy_stats": {
+        "optimal_start_steps": 0,
+        "flush_ahu_steps": 227,
+        "evening_trim_steps": 10
+      },
+      "occupancy_normalization_constant": 0.0,
+      "protocol_sha256": "6f54c66a538519ecc15adea1e7d1f32d33056cef6ead79bada16740a1ba8427f"
+    }
+  ],
+  "interface_and_flush_audit": {
+    "fairbanks_4": {
+      "zones": 54,
+      "ahus": 6,
+      "timestamp_and_occupancy_match": true,
+      "occupied_decisions": 785,
+      "flush_decisions": 0,
+      "flush_ahu_steps": 0,
+      "flush_only_unoccupied_in_published_window": true,
+      "occupancy_normalization_constant": 0.0
+    },
+    "phoenix_8": {
+      "zones": 54,
+      "ahus": 6,
+      "timestamp_and_occupancy_match": true,
+      "occupied_decisions": 640,
+      "flush_decisions": 85,
+      "flush_ahu_steps": 227,
+      "flush_only_unoccupied_in_published_window": true,
+      "occupancy_normalization_constant": 0.0
+    }
+  },
+  "combined_4case_2016step_local_summary": {
+    "cases": [
+      "building_train_7/fairbanks_7",
+      "building_train_7/phoenix_3",
+      "building_train_4/fairbanks_4",
+      "building_train_4/phoenix_8"
+    ],
+    "baseline_mean_loss": 0.008361861969734782,
+    "candidate_mean_loss": 0.003130691328042953,
+    "relative_loss_change": -0.6255987793897714,
+    "scope": "Equal-weight local validation/confirmation prefixes only; excludes different-length development runs"
+  },
+  "tests": {
+    "baseline_suite": 94,
+    "analysis_tool": 3,
+    "v1r_subset": 41
+  },
+  "decision": "proceed_to_runtime_offline_packaging",
+  "limitations": [
+    "Seven-day local prefixes, not full episodes or a new independent holdout",
+    "No new Kaggle score; local ratios are not a leaderboard forecast",
+    "Gateway occupancy contract and runtime/offline packaging checks remain"
+  ],
+  "next_step": "Final technical stage: verify runtime and actual gateway/offline contract, package the same frozen candidate without overwriting the old MPC submission."
+}

@@ -1,0 +1,13 @@
+C2__joint_on__building_train_1__phoenix_5: 72/864
+C2__joint_on__building_train_1__phoenix_5: 144/864
+C2__joint_on__building_train_1__phoenix_5: 216/864
+C2__joint_on__building_train_1__phoenix_5: 288/864
+C2__joint_on__building_train_1__phoenix_5: 360/864
+C2__joint_on__building_train_1__phoenix_5: 432/864
+C2__joint_on__building_train_1__phoenix_5: 504/864
+C2__joint_on__building_train_1__phoenix_5: 576/864
+C2__joint_on__building_train_1__phoenix_5: 648/864
+C2__joint_on__building_train_1__phoenix_5: 720/864
+C2__joint_on__building_train_1__phoenix_5: 792/864
+C2__joint_on__building_train_1__phoenix_5: 864/864
+{"status": "complete", "run_id": "C2__joint_on__building_train_1__phoenix_5", "stage": "C2", "method": "joint_economizer", "variant": "joint_on", "scenario": "building_train_1/phoenix_5", "steps": 864, "requested_steps": 864, "total_reward": -9.926737431636866, "mean_reward": -0.01148927943476489, "loss": 0.01148927943476489, "comfort_loss": 0.00014866638001996712, "energy_loss": 0.009143147154534535, "carbon_loss": 0.0021974659232640724, "first_timestamp": "2023-07-16 06:05:00", "last_timestamp": "2023-07-19 06:00:00", "default_start_timestamp": "2023-07-16 06:00", "actual_start_timestamp": "2023-07-16 06:00:00", "end_reason": "requested_steps_reached", "runtime_seconds": {"environment_creation": 9.072935200005304, "metadata_creation": 0.008444799997960217, "policy_initialization": 0.0002364000101806596, "policy_inference_total": 14.407036200034781, "policy_inference_raw_with_diagnostic_instrumentation": 14.494523499815841, "env_step_total": 74.71333339996636, "policy_monitor_instrumentation": 0.08748729978105985, "joint_counterfactual_diagnostic": 3.9205458001815714, "whole_run": 103.51107940000657, "environment_close": 9.800001862458885e-06}, "reward_decomposition_validated": true, "protocol_sha256": "24e3eeea97e34825c753c3c1b1bdbaed271acaf1ece061417040e0dfd789a582", "suite_id": "14eebe2f76f458ee7fe56679bc74ec4517f8898fd4c3f7f040417379128aafc5", "kaggle_score": null, "joint_mapper_totals": {"plant_mapper_calls": 864, "joint_map_calls": 864, "economizer_eligible_ahu_count": 1286, "joint_optimizer_ahu_candidates": 1286, "joint_candidate_evaluations": 19290, "joint_selected_ahu_count": 0, "joint_fallback_ahu_count": 1286, "joint_map_action_changed_continuous_dimensions": 0, "joint_map_action_changed_discrete_dimensions": 0, "joint_mapper_errors": 0, "mapper_logic_seconds": 6.883780900170677, "inference_instrumentation_seconds": 0.08748729978105985, "counterfactual_diagnostic_seconds": 3.9205458001815714}}

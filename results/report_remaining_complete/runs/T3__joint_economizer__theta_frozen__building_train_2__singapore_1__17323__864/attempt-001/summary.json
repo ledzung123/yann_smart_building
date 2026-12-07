@@ -1,0 +1,39 @@
+{
+  "status": "complete",
+  "method": "joint_economizer",
+  "variant": "theta_frozen",
+  "scenario": "building_train_2/singapore_1",
+  "steps": 864,
+  "requested_steps": 864,
+  "total_reward": -3.534483095620074,
+  "mean_reward": -0.004090836916226938,
+  "loss": 0.004090836916226938,
+  "comfort_loss": 3.0459335470012535e-05,
+  "energy_loss": 0.0032282876001376833,
+  "carbon_loss": 0.0008320899808091198,
+  "first_timestamp": "2023-02-05 06:05:00",
+  "last_timestamp": "2023-02-08 06:00:00",
+  "end_reason": "requested_steps_reached",
+  "process_seed": 20261205,
+  "requested_occupancy_seed": 17323,
+  "effective_occupancy_seed": 17323,
+  "effective_convection_seed": 5,
+  "runtime_seconds": {
+    "environment_creation": 21.775072299991734,
+    "policy_initialization": 0.002299899992067367,
+    "policy_inference_total": 89.36317960001179,
+    "env_step_total": 323.5697992000787,
+    "whole_run": 439.8379922000022
+  },
+  "mechanism": {
+    "theta_frozen": true,
+    "fit_calls": 862,
+    "processed_zone_transitions": 73259,
+    "covariance_changed_zone_transitions": 73259,
+    "theta_max_move": 0.0,
+    "covariance_disturbance_counts_retained": true,
+    "trace_timing_audited": false
+  },
+  "reward_decomposition_validated": true,
+  "trace_timing_audited": false
+}

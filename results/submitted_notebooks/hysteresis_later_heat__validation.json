@@ -1,0 +1,53 @@
+{
+  "reports": [
+    {
+      "case": "fairbanks_1",
+      "steps": 720,
+      "parent_loss": 0.019977039128692264,
+      "candidate_loss": 0.019939249789078732,
+      "relative_change": -0.0018916386642731098,
+      "parent_comfort": 0.0005051811890072895,
+      "comfort": 0.0005051811890072915,
+      "parent_energy": 0.027622638420244646,
+      "energy": 0.0275725751648982,
+      "parent_carbon": 0.07074701375127508,
+      "carbon": 0.07060813033442376,
+      "retained_zone_steps": 2128,
+      "latch_transitions": 118,
+      "cooling_zone_changes": 136,
+      "heating_zone_changes": 3109,
+      "warmup_rewards_match": true,
+      "wall_seconds": 100.36384000000544
+    },
+    {
+      "case": "phoenix_5",
+      "steps": 720,
+      "parent_loss": 0.013127717231888388,
+      "candidate_loss": 0.013127717231888407,
+      "relative_change": 1.5543122344752192e-15,
+      "parent_comfort": 0.0002965518067223117,
+      "comfort": 0.00029655180672231535,
+      "parent_energy": 0.05219299870841494,
+      "energy": 0.05219299870841496,
+      "parent_carbon": 0.012555932115719723,
+      "carbon": 0.01255593211571977,
+      "retained_zone_steps": 8816,
+      "latch_transitions": 426,
+      "cooling_zone_changes": 7015,
+      "heating_zone_changes": 0,
+      "warmup_rewards_match": true,
+      "wall_seconds": 99.55082010000478
+    }
+  ],
+  "sha256": "30bce606554a0b9d107ba5d3b75445fb9493e41d22576555e443118d0b772147",
+  "parent_sha256": "1177df2464e50ae27e0516d4f75788e564f8f11c8bbf9ecafc622a00c0e7a5f1",
+  "checks": [
+    "Exact trial source",
+    "All code cells compile",
+    "Original gateway/bootstrap/launcher unchanged",
+    "Packaged adapter+controller: 288 cached actions match baseline",
+    "Outputs cleared"
+  ],
+  "full_atlanta_verified": false,
+  "kaggle_score": null
+}

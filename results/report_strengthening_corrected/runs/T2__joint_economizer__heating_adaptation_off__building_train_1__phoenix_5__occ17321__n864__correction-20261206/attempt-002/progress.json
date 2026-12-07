@@ -1,0 +1,12 @@
+{
+  "method": "joint_economizer",
+  "variant": "heating_adaptation_off",
+  "scenario": "building_train_1/phoenix_5",
+  "status": "complete",
+  "completed_steps": 864,
+  "requested_steps": 864,
+  "elapsed_seconds": 144.44440680000116,
+  "last_update": "2026-12-06T16:29:17.419243+00:00",
+  "phase": "finished",
+  "end_reason": "requested_steps_reached"
+}

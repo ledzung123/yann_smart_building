@@ -1,0 +1,10 @@
+{
+  "steps": 2016,
+  "policy_stats": {
+    "optimal_start_steps": 0,
+    "flush_ahu_steps": 227,
+    "evening_trim_steps": 10
+  },
+  "mean_policy_ms": 35.43294543669617,
+  "wall_seconds": 742.8172746999771
+}

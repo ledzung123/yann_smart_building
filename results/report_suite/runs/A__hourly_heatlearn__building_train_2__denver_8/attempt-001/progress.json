@@ -1,0 +1,12 @@
+{
+  "method": "hourly_heatlearn",
+  "scenario": "building_train_2/denver_8",
+  "status": "complete",
+  "completed_steps": 864,
+  "requested_steps": 864,
+  "elapsed_seconds": 169.37672149999707,
+  "last_update": "2026-12-05T05:56:17.406756+00:00",
+  "phase": "finished",
+  "end_reason": "requested_steps_reached",
+  "last_reward_timestamp": "2023-11-08 06:00:00"
+}

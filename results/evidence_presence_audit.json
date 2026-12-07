@@ -1,0 +1,54 @@
+{
+  "passed": true,
+  "report_links_checked": 5,
+  "word_media_files": 6,
+  "suites": [
+    {
+      "suite": "report_suite",
+      "raw_files": 88,
+      "hashes_ok": 88,
+      "reward_files_checked": 44,
+      "steps_checked": 51840,
+      "tables": 7,
+      "figures": 3
+    },
+    {
+      "suite": "report_extension",
+      "raw_files": 72,
+      "hashes_ok": 72,
+      "reward_files_checked": 24,
+      "steps_checked": 20736,
+      "tables": 6,
+      "figures": 5
+    },
+    {
+      "suite": "report_final_evidence",
+      "raw_files": 33,
+      "hashes_ok": 33,
+      "reward_files_checked": 14,
+      "steps_checked": 28224,
+      "tables": 5,
+      "figures": 3
+    },
+    {
+      "suite": "report_strengthening_corrected",
+      "raw_files": 96,
+      "hashes_ok": 96,
+      "reward_files_checked": 24,
+      "steps_checked": 20736,
+      "tables": 4,
+      "figures": 1
+    },
+    {
+      "suite": "report_remaining_complete",
+      "raw_files": 144,
+      "hashes_ok": 144,
+      "reward_files_checked": 48,
+      "steps_checked": 89280,
+      "tables": 5,
+      "figures": 0
+    }
+  ],
+  "issues": [],
+  "scope": "Post-cleanup presence, SHA256 for all archived raw, reward means versus saved summaries; does not revalidate scientific claims or hidden leaderboard."
+}

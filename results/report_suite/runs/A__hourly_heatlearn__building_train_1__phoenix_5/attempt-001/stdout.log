@@ -1,0 +1,13 @@
+hourly_heatlearn building_train_1/phoenix_5: 72/864
+hourly_heatlearn building_train_1/phoenix_5: 144/864
+hourly_heatlearn building_train_1/phoenix_5: 216/864
+hourly_heatlearn building_train_1/phoenix_5: 288/864
+hourly_heatlearn building_train_1/phoenix_5: 360/864
+hourly_heatlearn building_train_1/phoenix_5: 432/864
+hourly_heatlearn building_train_1/phoenix_5: 504/864
+hourly_heatlearn building_train_1/phoenix_5: 576/864
+hourly_heatlearn building_train_1/phoenix_5: 648/864
+hourly_heatlearn building_train_1/phoenix_5: 720/864
+hourly_heatlearn building_train_1/phoenix_5: 792/864
+hourly_heatlearn building_train_1/phoenix_5: 864/864
+{"status": "complete", "method": "hourly_heatlearn", "scenario": "building_train_1/phoenix_5", "steps": 864, "requested_steps": 864, "total_reward": -9.92673743163685, "mean_reward": -0.011489279434764873, "loss": 0.011489279434764873, "comfort_loss": 0.00014866638001996424, "energy_loss": 0.009143147154534525, "carbon_loss": 0.002197465923264054, "first_timestamp": "2023-07-16 06:05:00", "last_timestamp": "2023-07-19 06:00:00", "default_start_timestamp": "2023-07-16 06:00", "actual_start_timestamp": "2023-07-16 06:00:00", "end_reason": "requested_steps_reached", "runtime_seconds": {"environment_creation": 10.117301399994176, "policy_initialization": 0.011874500007252209, "policy_inference_total": 9.640042699873447, "rollout_total": 80.79204379976727, "whole_run": 101.7858952999959}, "reward_decomposition_validated": true, "protocol_sha256": "b2c3c1d957890fcb3c32a50b72f684979ee93812fc09b8d62f63426a8ec16870", "kaggle_score": null}

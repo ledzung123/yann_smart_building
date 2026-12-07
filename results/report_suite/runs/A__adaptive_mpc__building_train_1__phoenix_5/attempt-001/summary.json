@@ -1,0 +1,28 @@
+{
+  "status": "complete",
+  "method": "adaptive_mpc",
+  "scenario": "building_train_1/phoenix_5",
+  "steps": 864,
+  "requested_steps": 864,
+  "total_reward": -14.869541412830548,
+  "mean_reward": -0.017210117375961283,
+  "loss": 0.017210117375961283,
+  "comfort_loss": 0.0008885976287053184,
+  "energy_loss": 0.0132917532725615,
+  "carbon_loss": 0.003029766440057611,
+  "first_timestamp": "2023-07-16 06:05:00",
+  "last_timestamp": "2023-07-19 06:00:00",
+  "default_start_timestamp": "2023-07-16 06:00",
+  "actual_start_timestamp": "2023-07-16 06:00:00",
+  "end_reason": "requested_steps_reached",
+  "runtime_seconds": {
+    "environment_creation": 10.431165100002545,
+    "policy_initialization": 0.012398299993947148,
+    "policy_inference_total": 10.92843819988775,
+    "rollout_total": 76.33674229960889,
+    "whole_run": 98.94237869999779
+  },
+  "reward_decomposition_validated": true,
+  "protocol_sha256": "9763fcf1576d32a15606953b644bea1ff02de2b79c756b45fef9ee0188d83665",
+  "kaggle_score": null
+}

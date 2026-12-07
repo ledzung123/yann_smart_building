@@ -1,0 +1,12 @@
+{
+  "method": "joint_economizer",
+  "scenario": "building_train_4/phoenix_8",
+  "status": "complete",
+  "completed_steps": 2016,
+  "requested_steps": 2016,
+  "elapsed_seconds": 929.5379054000077,
+  "last_update": "2026-12-05T07:40:21.672191+00:00",
+  "phase": "finished",
+  "end_reason": "requested_steps_reached",
+  "last_reward_timestamp": "2023-11-26 06:00:00"
+}

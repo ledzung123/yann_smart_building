@@ -1,0 +1,44 @@
+{
+  "reports": [
+    {
+      "case": "fairbanks_1",
+      "steps": 720,
+      "cooling_state_loss": 0.02008375889616011,
+      "dual_loss": 0.020042854965504377,
+      "relative_change": -0.002036667083448962,
+      "old_comfort": 0.0005051435129846322,
+      "comfort": 0.0005051435129846343,
+      "energy": 0.027711173472865388,
+      "carbon": 0.07098767104358153,
+      "heating_changes": 2635,
+      "first_heating_change": 612,
+      "pre_intervention_rewards_match": true,
+      "wall_seconds": 74.5783818999771
+    },
+    {
+      "case": "phoenix_5",
+      "steps": 720,
+      "cooling_state_loss": 0.0131900009140079,
+      "dual_loss": 0.013190000914007922,
+      "relative_change": 1.7763568394002505e-15,
+      "old_comfort": 0.00029330228909808575,
+      "comfort": 0.0002933022890980889,
+      "energy": 0.052452781423805085,
+      "carbon": 0.012617316466195109,
+      "heating_changes": 0,
+      "first_heating_change": null,
+      "pre_intervention_rewards_match": true,
+      "wall_seconds": 79.54819719993975
+    }
+  ],
+  "sha256": "6114fa06a133cfe51acaf04103b0c40b0575c39471022164ead1b83e035ad2c0",
+  "checks": [
+    "All cells compile",
+    "Exact tested extension",
+    "Gateway preserved",
+    "Packaged controller+adapter: 288 cached actions match",
+    "Outputs cleared"
+  ],
+  "target_atlanta_verified": false,
+  "kaggle_transport_tested": false
+}

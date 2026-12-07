@@ -1,0 +1,4 @@
+D:\smart-building\starter-kit\experiments\run_remaining_evidence.py:193: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  atomic(OUT/'runner_identity.json',{'pid':os.getpid(),'started_utc':datetime.utcnow().isoformat(),'python':sys.executable})
+D:\smart-building\starter-kit\experiments\run_remaining_evidence.py:206: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  atomic(OUT/'suite_status.json',{'status':'error' if error else 'running','complete_jobs':len(records),'total_jobs':48,'active_jobs':[run_id(j) for j in active.values()],'pending_jobs':len(pending),'elapsed_seconds':time.time()-started,'updated_utc':datetime.utcnow().isoformat(),'error':error})

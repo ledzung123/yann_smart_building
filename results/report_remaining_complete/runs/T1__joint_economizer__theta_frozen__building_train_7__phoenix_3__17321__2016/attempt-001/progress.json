@@ -1,0 +1,12 @@
+{
+  "method": "joint_economizer",
+  "variant": "theta_frozen",
+  "scenario": "building_train_7/phoenix_3",
+  "status": "complete",
+  "completed_steps": 2016,
+  "requested_steps": 2016,
+  "elapsed_seconds": 218.44917259999784,
+  "last_update": "2026-12-07T05:29:37.501949+00:00",
+  "phase": "finished",
+  "end_reason": "requested_steps_reached"
+}

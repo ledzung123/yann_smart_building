@@ -1,0 +1,94 @@
+{
+  "status": "complete",
+  "config": "smart_buildings\\training_scenarios\\building_train_2\\atlanta_3\\config.gin",
+  "reports": [
+    {
+      "method": "rule_v2",
+      "observations": 1,
+      "exact_actions": true
+    },
+    {
+      "method": "adaptive_rls",
+      "observations": 1,
+      "exact_actions": true
+    },
+    {
+      "method": "dual_hysteresis",
+      "observations": 1,
+      "exact_actions": true
+    },
+    {
+      "method": "thermal_interval_tuned",
+      "observations": 1,
+      "exact_actions": true
+    },
+    {
+      "method": "state_cooling",
+      "observations": 1,
+      "exact_actions": true
+    },
+    {
+      "method": "adaptive_mpc",
+      "observations": 1,
+      "exact_actions": true
+    },
+    {
+      "method": "thermal_interval",
+      "observations": 1,
+      "exact_actions": true
+    },
+    {
+      "method": "aware",
+      "observations": 1,
+      "exact_actions": true
+    },
+    {
+      "method": "dual_risk",
+      "observations": 1,
+      "exact_actions": true
+    },
+    {
+      "method": "joint_economizer",
+      "observations": 1,
+      "exact_actions": true
+    },
+    {
+      "method": "fine_sat_preheat",
+      "observations": 1,
+      "exact_actions": true
+    },
+    {
+      "method": "schedule_refined",
+      "observations": 1,
+      "exact_actions": true
+    },
+    {
+      "method": "pressure_v4",
+      "observations": 1,
+      "exact_actions": true
+    },
+    {
+      "method": "rule_v3",
+      "observations": 1,
+      "exact_actions": true
+    },
+    {
+      "method": "hourly_heatlearn",
+      "observations": 1,
+      "exact_actions": true
+    },
+    {
+      "method": "fail_startup_memory",
+      "observations": 1,
+      "exact_actions": true
+    },
+    {
+      "method": "fail_implicit_airside",
+      "observations": 1,
+      "exact_actions": true
+    }
+  ],
+  "observations": 703,
+  "continuous_actions": 199,
+  "new_simulator_steps": 0
+}

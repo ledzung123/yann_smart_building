@@ -1,0 +1,9 @@
+{
+  "id": "lhs_3",
+  "params": {
+    "risk_multiplier": 1.414,
+    "ema": 0.186,
+    "surplus_target": 0.086,
+    "correction_cap": 0.138
+  }
+}

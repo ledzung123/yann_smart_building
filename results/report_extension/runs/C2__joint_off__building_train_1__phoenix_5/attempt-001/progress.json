@@ -1,0 +1,13 @@
+{
+  "method": "joint_economizer",
+  "variant": "joint_off",
+  "scenario": "building_train_1/phoenix_5",
+  "status": "complete",
+  "completed_steps": 864,
+  "requested_steps": 864,
+  "elapsed_seconds": 99.1098165000003,
+  "last_update": "2026-12-05T10:40:36.599475+00:00",
+  "phase": "finished",
+  "end_reason": "requested_steps_reached",
+  "last_reward_timestamp": "2023-07-19 06:00:00"
+}

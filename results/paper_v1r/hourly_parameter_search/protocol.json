@@ -1,0 +1,56 @@
+{
+  "parent_sha256": "0acc3ecac2b628845db56f179e2e3a1e4172b80398bd520a0d349f0dc4b45cfd",
+  "seed": 20261204,
+  "candidates": [
+    {
+      "id": "hand_trial",
+      "params": {
+        "risk_multiplier": 1.8,
+        "ema": 0.15,
+        "surplus_target": 0.1,
+        "correction_cap": 0.14
+      }
+    },
+    {
+      "id": "lhs_1",
+      "params": {
+        "risk_multiplier": 1.575,
+        "ema": 0.122,
+        "surplus_target": 0.07,
+        "correction_cap": 0.191
+      }
+    },
+    {
+      "id": "lhs_2",
+      "params": {
+        "risk_multiplier": 1.952,
+        "ema": 0.21,
+        "surplus_target": 0.138,
+        "correction_cap": 0.098
+      }
+    },
+    {
+      "id": "lhs_3",
+      "params": {
+        "risk_multiplier": 1.414,
+        "ema": 0.186,
+        "surplus_target": 0.086,
+        "correction_cap": 0.138
+      }
+    },
+    {
+      "id": "lhs_4",
+      "params": {
+        "risk_multiplier": 1.881,
+        "ema": 0.152,
+        "surplus_target": 0.12,
+        "correction_cap": 0.159
+      }
+    }
+  ],
+  "training": "Atlanta restart March12 06:00, 576 steps, score final288; frozen parent cache reused.",
+  "validation": "Phoenix720 then Atlanta restart March14 06:00, score next day; no retuning or next-best substitution after validation.",
+  "gate": "Training gain >=0.1%, comfort increase <=5%; hot and second-date loss no worse than parent (>1e-8 relative rejects).",
+  "budget": "Five training candidates + one hot + fresh parent and candidate on second date = maximum8 rollouts; 300s each.",
+  "limitations": "Four-dimensional sparse joint search, not Bayesian/CMA-ES optimization or global optimum. Second date is same known building/weather, not independent building holdout."
+}

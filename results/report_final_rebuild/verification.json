@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "runs": 14,
+  "steps": 28224,
+  "raw_reward_checks": true,
+  "table_comparisons": {
+    "all_runs.csv": "match",
+    "baseline_ranking.csv": "match",
+    "paired_effects.csv": "match",
+    "prediction_common_trace.csv": "match",
+    "learning_curve.csv": "match"
+  },
+  "issues": [],
+  "scope": "Raw rewards, summary means and Tier-D tables; not a hidden-test or causal validity certificate.",
+  "prediction_replay_verified": true
+}

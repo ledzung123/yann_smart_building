@@ -1,0 +1,12 @@
+{
+  "method": "joint_economizer",
+  "variant": "default",
+  "scenario": "building_train_1/fairbanks_1",
+  "status": "complete",
+  "completed_steps": 864,
+  "requested_steps": 864,
+  "elapsed_seconds": 317.21767949999776,
+  "last_update": "2026-12-07T03:49:53.264506+00:00",
+  "phase": "finished",
+  "end_reason": "requested_steps_reached"
+}

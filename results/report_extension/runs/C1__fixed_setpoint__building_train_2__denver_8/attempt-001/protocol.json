@@ -1,0 +1,132 @@
+{
+  "run_id": "C1__fixed_setpoint__building_train_2__denver_8",
+  "stage": "C1",
+  "method": "fixed_setpoint",
+  "variant": null,
+  "scenario": "building_train_2/denver_8",
+  "role": "intermediate_conditions",
+  "steps": 864,
+  "random_seed": 20261205,
+  "config": "smart_buildings/training_scenarios/building_train_2/denver_8/config.gin",
+  "protocol_version": 1,
+  "suite_id": "14eebe2f76f458ee7fe56679bc74ec4517f8898fd4c3f7f040417379128aafc5",
+  "extension_plan_sha256": "a2b6c2bc3233eeab15e3f3c4870ca514fc682a33930634f372545f958198c655",
+  "policy_source": "smart_buildings/baselines/fixed_setpoint.py",
+  "method_sha256": "ba728b21a0724b7abed5cd6236cdb8d1f214d6dc70ef9ee28767639fcb0028df",
+  "baseline_manifest": {
+    "all_off": {
+      "role": "runnable_reference_not_official_baseline",
+      "source": "smart_buildings/baselines/all_off.py",
+      "sha256": "4d259207ec111c8d45190aec652ad4fe2bccfbadc28b68b8fab596a053a8bef1"
+    },
+    "bang_bang": {
+      "role": "official_starter_baseline",
+      "source": "smart_buildings/baselines/bang_bang.py",
+      "sha256": "fbad5b016a87544c57dea56a8ab321b33d52abd5e14f36c45e4eec042a1571e1"
+    },
+    "fixed_setpoint": {
+      "role": "official_starter_baseline",
+      "source": "smart_buildings/baselines/fixed_setpoint.py",
+      "sha256": "ba728b21a0724b7abed5cd6236cdb8d1f214d6dc70ef9ee28767639fcb0028df"
+    },
+    "pid": {
+      "role": "official_starter_baseline",
+      "source": "smart_buildings/baselines/pid.py",
+      "sha256": "0b938394e2afef0186775afb5dd8215369732fbe4af1f9829b8bc05a6166eeff"
+    },
+    "pid_water": {
+      "role": "official_starter_baseline",
+      "source": "smart_buildings/baselines/pid_plus.py",
+      "sha256": "327ae4b72867c77899aaabbec0308934cb7b174a9033f44fe3466dfec9642ed9"
+    }
+  },
+  "source_sha256": {
+    "experiments/evaluate_report_extension.py": "ccdf81cb1654d2416a6d31c475b388fea375a7e7434a605e6fc4bdb3693f2c75",
+    "experiments/evaluate_submitted.py": "5f5b06428afd7a6e89d5a5f82c2a916247623f416477797970d1c3b96612462d",
+    "experiments/report_ablation.py": "0bc72f4d5e971908b1cbf1433aa594aff22b1597f614b327d824a2e67fbf8d79",
+    "experiments/report_common.py": "3e3aabe327ca6dd2a5f5e4ebc7a9ae6143b9e4a1e0f510b2c0dcd18350e994f9",
+    "experiments/report_extension_plan.json": "a2b6c2bc3233eeab15e3f3c4870ca514fc682a33930634f372545f958198c655",
+    "experiments/run_report_extension.py": "f450c6c074235ac9f4904cbb4fb2170425bf149a469c2555d0582b69435b6c3c",
+    "smart_buildings/baselines/all_off.py": "4d259207ec111c8d45190aec652ad4fe2bccfbadc28b68b8fab596a053a8bef1",
+    "smart_buildings/baselines/bang_bang.py": "fbad5b016a87544c57dea56a8ab321b33d52abd5e14f36c45e4eec042a1571e1",
+    "smart_buildings/baselines/fixed_setpoint.py": "ba728b21a0724b7abed5cd6236cdb8d1f214d6dc70ef9ee28767639fcb0028df",
+    "smart_buildings/baselines/pid.py": "0b938394e2afef0186775afb5dd8215369732fbe4af1f9829b8bc05a6166eeff",
+    "smart_buildings/baselines/pid_plus.py": "327ae4b72867c77899aaabbec0308934cb7b174a9033f44fe3466dfec9642ed9",
+    "smart_buildings/baselines/transfer_policy.py": "363294b082b8ff87cdc377d725abe239988477761bd27790ecff90cbe9ac3176",
+    "smart_buildings/evaluate.py": "bbeac7f6e0dcb7c7861a51a297c7bb079d8714e35bc628f1f88a31241334e3f0",
+    "smart_buildings/smart_control/environment/environment.py": "ebda2845328bf8e94f62f516d32a83b00edb20a8d3d60e926471be01a6e82f25",
+    "smart_buildings/smart_control/environment/hybrid_action_environment.py": "6b3bd1ea424efa76b732e97c71a58f11897f867e21bdb8914438c9aed7288796",
+    "smart_buildings/smart_control/reward/base_setpoint_energy_carbon_reward.py": "3e456a1c36de4525a1e19e4ef3dc3713c1f965a1fe33048d73c06379b47d81ff",
+    "smart_buildings/smart_control/reward/setpoint_energy_carbon_regret.py": "2233bc8a645cd7d8c7e124d2654cff2642fce5741551a164fab1d3f06057072b",
+    "smart_buildings/smart_control/simulator/randomized_arrival_departure_occupancy.py": "a93f561e283ce562752a27075810a1bf12ee242e1e7d0c11b99c885bea461312",
+    "smart_buildings/smart_control/simulator/stochastic_convection_simulator.py": "69753916cc62de3d0e5a360d42928443fd4d32297ecb266fd655649beac6eb45",
+    "smart_buildings/smart_control/utils/scenario_generator.py": "db19359c50879156ff48761c0925460f01a1c42e1cc329d4ef401563dc96c128"
+  },
+  "config_dependencies": [
+    {
+      "path": "smart_buildings/training_scenarios/building_train_2/denver_8/config.gin",
+      "sha256": "d5ccca10bcd203468393017e839a4fc9570b7297fbad6b55dc3a0d94663d3d04"
+    },
+    {
+      "path": "smart_buildings/training_scenarios/building_train_2/denver_8/floor_plan.npy",
+      "sha256": "c5ad1d2e5add3675587481a45533de0b46ef51cf50f0230b483baea377786d3e"
+    },
+    {
+      "path": "smart_buildings/weather/csv/denver.csv",
+      "sha256": "07cfd7c330d2121b6c91c863d5d62236e42834c2f0cd7443c5d7ec10093b3b86"
+    },
+    {
+      "path": "smart_buildings/training_scenarios/building_train_2/denver_8/zone_map.npy",
+      "sha256": "888a5cb6077bc048e1460565b33b25b7cc959aec30899930271845833b37f1c8"
+    }
+  ],
+  "default_start_timestamp": "2023-11-05 06:00",
+  "expected_first_reward_timestamp": "2023-11-05 06:05:00",
+  "expected_last_reward_timestamp": "2023-11-08 06:00:00",
+  "random_seeds": {
+    "python_and_numpy_process_seed": 20261205,
+    "stochastic_convection_seed": 5,
+    "occupancy_seed": 17321,
+    "occupancy_seed_source": "RandomizedArrivalDepartureOccupancy constructor default"
+  },
+  "environment": {
+    "python": "3.12.16 (main, Nov 24 2026, 16:59:49) [MSC v.1944 64 bit (AMD64)]",
+    "implementation": "CPython",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "machine": "AMD64",
+    "host": "DESKTOP-434FLFA",
+    "packages": {
+      "gin-config": "0.5.0",
+      "gymnasium": "1.2.0",
+      "matplotlib": "3.10.0",
+      "numpy": "2.0.2",
+      "pandas": "2.3.3",
+      "protobuf": "5.29.5",
+      "scipy": "1.16.3"
+    },
+    "source_sha256": {
+      "experiments/evaluate_report_extension.py": "ccdf81cb1654d2416a6d31c475b388fea375a7e7434a605e6fc4bdb3693f2c75",
+      "experiments/evaluate_submitted.py": "5f5b06428afd7a6e89d5a5f82c2a916247623f416477797970d1c3b96612462d",
+      "experiments/report_ablation.py": "0bc72f4d5e971908b1cbf1433aa594aff22b1597f614b327d824a2e67fbf8d79",
+      "experiments/report_common.py": "3e3aabe327ca6dd2a5f5e4ebc7a9ae6143b9e4a1e0f510b2c0dcd18350e994f9",
+      "experiments/report_extension_plan.json": "a2b6c2bc3233eeab15e3f3c4870ca514fc682a33930634f372545f958198c655",
+      "experiments/run_report_extension.py": "f450c6c074235ac9f4904cbb4fb2170425bf149a469c2555d0582b69435b6c3c",
+      "smart_buildings/baselines/all_off.py": "4d259207ec111c8d45190aec652ad4fe2bccfbadc28b68b8fab596a053a8bef1",
+      "smart_buildings/baselines/bang_bang.py": "fbad5b016a87544c57dea56a8ab321b33d52abd5e14f36c45e4eec042a1571e1",
+      "smart_buildings/baselines/fixed_setpoint.py": "ba728b21a0724b7abed5cd6236cdb8d1f214d6dc70ef9ee28767639fcb0028df",
+      "smart_buildings/baselines/pid.py": "0b938394e2afef0186775afb5dd8215369732fbe4af1f9829b8bc05a6166eeff",
+      "smart_buildings/baselines/pid_plus.py": "327ae4b72867c77899aaabbec0308934cb7b174a9033f44fe3466dfec9642ed9",
+      "smart_buildings/baselines/transfer_policy.py": "363294b082b8ff87cdc377d725abe239988477761bd27790ecff90cbe9ac3176",
+      "smart_buildings/evaluate.py": "bbeac7f6e0dcb7c7861a51a297c7bb079d8714e35bc628f1f88a31241334e3f0",
+      "smart_buildings/smart_control/environment/environment.py": "ebda2845328bf8e94f62f516d32a83b00edb20a8d3d60e926471be01a6e82f25",
+      "smart_buildings/smart_control/environment/hybrid_action_environment.py": "6b3bd1ea424efa76b732e97c71a58f11897f867e21bdb8914438c9aed7288796",
+      "smart_buildings/smart_control/reward/base_setpoint_energy_carbon_reward.py": "3e456a1c36de4525a1e19e4ef3dc3713c1f965a1fe33048d73c06379b47d81ff",
+      "smart_buildings/smart_control/reward/setpoint_energy_carbon_regret.py": "2233bc8a645cd7d8c7e124d2654cff2642fce5741551a164fab1d3f06057072b",
+      "smart_buildings/smart_control/simulator/randomized_arrival_departure_occupancy.py": "a93f561e283ce562752a27075810a1bf12ee242e1e7d0c11b99c885bea461312",
+      "smart_buildings/smart_control/simulator/stochastic_convection_simulator.py": "69753916cc62de3d0e5a360d42928443fd4d32297ecb266fd655649beac6eb45",
+      "smart_buildings/smart_control/utils/scenario_generator.py": "db19359c50879156ff48761c0925460f01a1c42e1cc329d4ef401563dc96c128"
+    }
+  },
+  "resume_semantics": "A complete compatible rollout may be reused; interrupted simulator state is never resumed.",
+  "protocol_sha256": "ebc6974e6029bcbfbbf88e8fcccdd24925c17b5b5ba34c1e60cc2a30dbd1c861"
+}

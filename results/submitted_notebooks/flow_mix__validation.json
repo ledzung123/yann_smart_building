@@ -1,0 +1,66 @@
+{
+  "parent_sha256": "dea9cd2f5abb71ae55c0d7379dd736c4f7894945ed85080fd3873159ad6ecf54",
+  "sha256": "059a22c65d93198ff969b5c121027f120e933420b0cb90e25988d751943ae266",
+  "controller_sha256": "c84ca444d422cb05d4a66a476379610539a0dcd2ed89a72f7009865e0bf03108",
+  "reports": [
+    {
+      "variant": "flow",
+      "parent": {
+        "loss": 0.005575533410272415,
+        "comfort": 0.000414239528599526,
+        "energy": 0.007300548170759457,
+        "carbon": 0.0193344003030991,
+        "scored_steps": 864,
+        "start": "2023-03-13 06:05:00",
+        "end": "2023-03-16 06:00:00"
+      },
+      "candidate": {
+        "loss": 0.005569453448902938,
+        "comfort": 0.00041086703334963163,
+        "energy": 0.007294533333050721,
+        "carbon": 0.019320132819673205,
+        "scored_steps": 864,
+        "start": "2023-03-13 06:05:00",
+        "end": "2023-03-16 06:00:00"
+      },
+      "relative_loss": -0.0010904716951879445,
+      "preheat_decisions": 2,
+      "flush_ahu_steps": 0,
+      "wall_seconds": 138.11439010000322
+    },
+    {
+      "variant": "flow",
+      "parent": {
+        "loss": 0.0026496717727771094,
+        "comfort": 9.605867770939578e-06,
+        "energy": 0.009960300165984185,
+        "carbon": 0.003259241105347884,
+        "scored_steps": 576,
+        "start": "2023-03-20 06:05:00",
+        "end": "2023-03-22 06:00:00"
+      },
+      "candidate": {
+        "loss": 0.002645008147548348,
+        "comfort": 1.0321281757954795e-05,
+        "energy": 0.009939698649532147,
+        "carbon": 0.0032543782130131957,
+        "scored_steps": 576,
+        "start": "2023-03-20 06:05:00",
+        "end": "2023-03-22 06:00:00"
+      },
+      "relative_loss": -0.001760076578795844,
+      "preheat_decisions": 0,
+      "flush_ahu_steps": 142,
+      "wall_seconds": 108.60431690000041
+    }
+  ],
+  "checks": [
+    "Exact tested controller",
+    "All code cells compile",
+    "Bootstrap/adapter/launcher unchanged",
+    "Outputs cleared"
+  ],
+  "full_month_verified": false,
+  "kaggle_score": null,
+  "kaggle_simulator_version_verified": false
+}

@@ -1,0 +1,8 @@
+[policy] v1r+ | fine_search = True | sat_step = 1.0 | jit = True
+[policy] steps = 2880 | stats = {'optimal_start_steps': 3, 'flush_ahu_steps': 15, 'evening_trim_steps': 14, 'jit_steps': 0} | refined = 229
+[policy] steps = 5760 | stats = {'optimal_start_steps': 6, 'flush_ahu_steps': 88, 'evening_trim_steps': 30, 'jit_steps': 0} | refined = 597
+[policy] steps = 8640 | stats = {'optimal_start_steps': 6, 'flush_ahu_steps': 480, 'evening_trim_steps': 42, 'jit_steps': 0} | refined = 1188
+Episode finished! Total reward: {'agent_0': -24.583236242557177}
+[gateway] building_train_1/atlanta_2: mean reward=-0.0028 over 8641 steps in 748s
+[gateway] mean scenario reward total, for logs only: -0.0028
+

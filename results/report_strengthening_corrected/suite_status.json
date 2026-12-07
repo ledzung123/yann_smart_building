@@ -1,0 +1,10 @@
+{
+  "status": "complete",
+  "logical_complete": true,
+  "newly_executed": 24,
+  "reused": 0,
+  "logical_jobs": 24,
+  "logical_steps": 20736,
+  "pending_runs": [],
+  "timestamp": "2026-12-06T17:51:24.428643+00:00"
+}

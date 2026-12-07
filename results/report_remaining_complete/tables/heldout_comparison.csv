@@ -1,0 +1,3 @@
+best_starter,best_starter_loss,final_loss,relative_vs_best_starter,scenario
+pid_water,0.013808740608932812,0.0014184143405279093,-89.7281411774051,building_train_5/fairbanks_5
+fixed_setpoint,0.02585795938680272,0.005685245234965915,-78.01355803092673,building_train_8/singapore_7

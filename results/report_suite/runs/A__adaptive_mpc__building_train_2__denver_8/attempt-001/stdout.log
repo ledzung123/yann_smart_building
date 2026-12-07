@@ -1,0 +1,13 @@
+adaptive_mpc building_train_2/denver_8: 72/864
+adaptive_mpc building_train_2/denver_8: 144/864
+adaptive_mpc building_train_2/denver_8: 216/864
+adaptive_mpc building_train_2/denver_8: 288/864
+adaptive_mpc building_train_2/denver_8: 360/864
+adaptive_mpc building_train_2/denver_8: 432/864
+adaptive_mpc building_train_2/denver_8: 504/864
+adaptive_mpc building_train_2/denver_8: 576/864
+adaptive_mpc building_train_2/denver_8: 648/864
+adaptive_mpc building_train_2/denver_8: 720/864
+adaptive_mpc building_train_2/denver_8: 792/864
+adaptive_mpc building_train_2/denver_8: 864/864
+{"status": "complete", "method": "adaptive_mpc", "scenario": "building_train_2/denver_8", "steps": 864, "requested_steps": 864, "total_reward": -12.826936365679973, "mean_reward": -0.014845991163981451, "loss": 0.014845991163981451, "comfort_loss": 0.005966059256537728, "energy_loss": 0.003051888178552593, "carbon_loss": 0.005828043740130493, "first_timestamp": "2023-11-05 06:05:00", "last_timestamp": "2023-11-08 06:00:00", "default_start_timestamp": "2023-11-05 06:00", "actual_start_timestamp": "2023-11-05 06:00:00", "end_reason": "requested_steps_reached", "runtime_seconds": {"environment_creation": 15.983082300008391, "policy_initialization": 0.01383150000765454, "policy_inference_total": 18.040509499929613, "rollout_total": 145.0827022997546, "whole_run": 181.18945630000962}, "reward_decomposition_validated": true, "protocol_sha256": "c67d5e7938a25bf8c262329d9355ac335f05eb0835ab2aa4774772f2c1fbf1ce", "kaggle_score": null}

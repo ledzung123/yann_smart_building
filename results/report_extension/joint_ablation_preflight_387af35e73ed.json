@@ -1,0 +1,275 @@
+{
+  "status": "passed",
+  "suite_id": "14eebe2f76f458ee7fe56679bc74ec4517f8898fd4c3f7f040417379128aafc5",
+  "simulator_steps": 0,
+  "scenarios": [
+    {
+      "scenario": "building_train_1/fairbanks_1",
+      "config_sha256": "81f3fbcd5657e7afe2eb098a340334c667a77c1aa188b158a64ec9fb9d36d9d3",
+      "parity": {
+        "status": "passed",
+        "observation_count": 6,
+        "simulator_steps": 0,
+        "reward_calls": 0,
+        "uses_only_public_observation_sequence": true,
+        "instances_reset_by_reconstruction": true,
+        "max_action_absolute_difference": 0.0,
+        "candidate_provenance": {
+          "variant": "joint_on",
+          "joint_economizer_enabled": true,
+          "changed_instance_attribute": null,
+          "joint_class": "_build_joint_economizer.<locals>.JointEconomizerPlant",
+          "parent_class": "FlowMixPlant",
+          "parent_class_qualname": "_build_joint_economizer.<locals>.FlowMixPlant",
+          "active_mapper": "smart_buildings.baselines.transfer_policy._build_joint_economizer.<locals>.JointEconomizerPlant.map_intervals",
+          "retained_flowmix_group": "_build_joint_economizer.<locals>.FlowMixPlant._group"
+        },
+        "reference_provenance": {
+          "variant": "joint_on",
+          "joint_economizer_enabled": true,
+          "changed_instance_attribute": null,
+          "joint_class": "_build_joint_economizer.<locals>.JointEconomizerPlant",
+          "parent_class": "FlowMixPlant",
+          "parent_class_qualname": "_build_joint_economizer.<locals>.FlowMixPlant",
+          "active_mapper": "smart_buildings.baselines.transfer_policy._build_joint_economizer.<locals>.JointEconomizerPlant.map_intervals",
+          "retained_flowmix_group": "_build_joint_economizer.<locals>.FlowMixPlant._group"
+        }
+      },
+      "joint_on_provenance": {
+        "variant": "joint_on",
+        "joint_economizer_enabled": true,
+        "changed_instance_attribute": null,
+        "joint_class": "_build_joint_economizer.<locals>.JointEconomizerPlant",
+        "parent_class": "FlowMixPlant",
+        "parent_class_qualname": "_build_joint_economizer.<locals>.FlowMixPlant",
+        "active_mapper": "smart_buildings.baselines.transfer_policy._build_joint_economizer.<locals>.JointEconomizerPlant.map_intervals",
+        "retained_flowmix_group": "_build_joint_economizer.<locals>.FlowMixPlant._group"
+      },
+      "joint_off_provenance": {
+        "variant": "joint_off",
+        "joint_economizer_enabled": false,
+        "changed_instance_attribute": "map_intervals",
+        "joint_class": "_build_joint_economizer.<locals>.JointEconomizerPlant",
+        "parent_class": "FlowMixPlant",
+        "parent_class_qualname": "_build_joint_economizer.<locals>.FlowMixPlant",
+        "active_mapper": "smart_buildings.baselines.transfer_policy._build_joint_economizer.<locals>.AirWaterPlant.map_intervals",
+        "retained_flowmix_group": "_build_joint_economizer.<locals>.FlowMixPlant._group"
+      },
+      "changed_instance_attributes": [
+        "map_intervals"
+      ],
+      "environment_steps": 0,
+      "reward_calls": 0,
+      "monitor_preflight": {
+        "joint_on": {
+          "steps_checked": 6,
+          "monitor_totals": {
+            "plant_mapper_calls": 6,
+            "joint_map_calls": 6,
+            "economizer_eligible_ahu_count": 0,
+            "joint_optimizer_ahu_candidates": 0,
+            "joint_candidate_evaluations": 0,
+            "joint_selected_ahu_count": 0,
+            "joint_fallback_ahu_count": 0,
+            "joint_map_action_changed_continuous_dimensions": 0,
+            "joint_map_action_changed_discrete_dimensions": 0,
+            "joint_mapper_errors": 0,
+            "mapper_logic_seconds": 0.0008780000061960891,
+            "inference_instrumentation_seconds": 0.0005627000064123422,
+            "counterfactual_diagnostic_seconds": 0.012219300013384782
+          },
+          "selected_mapper": {
+            "variant": "joint_on",
+            "joint_economizer_enabled": true,
+            "changed_instance_attribute": null,
+            "joint_class": "_build_joint_economizer.<locals>.JointEconomizerPlant",
+            "parent_class": "FlowMixPlant",
+            "parent_class_qualname": "_build_joint_economizer.<locals>.FlowMixPlant",
+            "active_mapper": "smart_buildings.baselines.transfer_policy._build_joint_economizer.<locals>.JointEconomizerPlant.map_intervals",
+            "retained_flowmix_group": "_build_joint_economizer.<locals>.FlowMixPlant._group"
+          }
+        },
+        "joint_off": {
+          "steps_checked": 6,
+          "monitor_totals": {
+            "plant_mapper_calls": 6,
+            "joint_map_calls": 0,
+            "economizer_eligible_ahu_count": 0,
+            "joint_optimizer_ahu_candidates": 0,
+            "joint_candidate_evaluations": 0,
+            "joint_selected_ahu_count": 0,
+            "joint_fallback_ahu_count": 0,
+            "joint_map_action_changed_continuous_dimensions": 0,
+            "joint_map_action_changed_discrete_dimensions": 0,
+            "joint_mapper_errors": 0,
+            "mapper_logic_seconds": 0.000662900012684986,
+            "inference_instrumentation_seconds": 0.0005438999942271039,
+            "counterfactual_diagnostic_seconds": 0.0
+          },
+          "selected_mapper": {
+            "variant": "joint_off",
+            "joint_economizer_enabled": false,
+            "changed_instance_attribute": "map_intervals",
+            "joint_class": "_build_joint_economizer.<locals>.JointEconomizerPlant",
+            "parent_class": "FlowMixPlant",
+            "parent_class_qualname": "_build_joint_economizer.<locals>.FlowMixPlant",
+            "active_mapper": "smart_buildings.baselines.transfer_policy._build_joint_economizer.<locals>.AirWaterPlant.map_intervals",
+            "retained_flowmix_group": "_build_joint_economizer.<locals>.FlowMixPlant._group"
+          }
+        }
+      }
+    },
+    {
+      "scenario": "building_train_1/phoenix_5",
+      "config_sha256": "1c9d3e36b0cd5604995fa3a37281b59e653626d3b16638c27056f4d854d06283",
+      "parity": {
+        "status": "passed",
+        "observation_count": 6,
+        "simulator_steps": 0,
+        "reward_calls": 0,
+        "uses_only_public_observation_sequence": true,
+        "instances_reset_by_reconstruction": true,
+        "max_action_absolute_difference": 0.0,
+        "candidate_provenance": {
+          "variant": "joint_on",
+          "joint_economizer_enabled": true,
+          "changed_instance_attribute": null,
+          "joint_class": "_build_joint_economizer.<locals>.JointEconomizerPlant",
+          "parent_class": "FlowMixPlant",
+          "parent_class_qualname": "_build_joint_economizer.<locals>.FlowMixPlant",
+          "active_mapper": "smart_buildings.baselines.transfer_policy._build_joint_economizer.<locals>.JointEconomizerPlant.map_intervals",
+          "retained_flowmix_group": "_build_joint_economizer.<locals>.FlowMixPlant._group"
+        },
+        "reference_provenance": {
+          "variant": "joint_on",
+          "joint_economizer_enabled": true,
+          "changed_instance_attribute": null,
+          "joint_class": "_build_joint_economizer.<locals>.JointEconomizerPlant",
+          "parent_class": "FlowMixPlant",
+          "parent_class_qualname": "_build_joint_economizer.<locals>.FlowMixPlant",
+          "active_mapper": "smart_buildings.baselines.transfer_policy._build_joint_economizer.<locals>.JointEconomizerPlant.map_intervals",
+          "retained_flowmix_group": "_build_joint_economizer.<locals>.FlowMixPlant._group"
+        }
+      },
+      "joint_on_provenance": {
+        "variant": "joint_on",
+        "joint_economizer_enabled": true,
+        "changed_instance_attribute": null,
+        "joint_class": "_build_joint_economizer.<locals>.JointEconomizerPlant",
+        "parent_class": "FlowMixPlant",
+        "parent_class_qualname": "_build_joint_economizer.<locals>.FlowMixPlant",
+        "active_mapper": "smart_buildings.baselines.transfer_policy._build_joint_economizer.<locals>.JointEconomizerPlant.map_intervals",
+        "retained_flowmix_group": "_build_joint_economizer.<locals>.FlowMixPlant._group"
+      },
+      "joint_off_provenance": {
+        "variant": "joint_off",
+        "joint_economizer_enabled": false,
+        "changed_instance_attribute": "map_intervals",
+        "joint_class": "_build_joint_economizer.<locals>.JointEconomizerPlant",
+        "parent_class": "FlowMixPlant",
+        "parent_class_qualname": "_build_joint_economizer.<locals>.FlowMixPlant",
+        "active_mapper": "smart_buildings.baselines.transfer_policy._build_joint_economizer.<locals>.AirWaterPlant.map_intervals",
+        "retained_flowmix_group": "_build_joint_economizer.<locals>.FlowMixPlant._group"
+      },
+      "changed_instance_attributes": [
+        "map_intervals"
+      ],
+      "environment_steps": 0,
+      "reward_calls": 0,
+      "monitor_preflight": {
+        "joint_on": {
+          "steps_checked": 6,
+          "monitor_totals": {
+            "plant_mapper_calls": 6,
+            "joint_map_calls": 6,
+            "economizer_eligible_ahu_count": 0,
+            "joint_optimizer_ahu_candidates": 0,
+            "joint_candidate_evaluations": 0,
+            "joint_selected_ahu_count": 0,
+            "joint_fallback_ahu_count": 0,
+            "joint_map_action_changed_continuous_dimensions": 0,
+            "joint_map_action_changed_discrete_dimensions": 0,
+            "joint_mapper_errors": 0,
+            "mapper_logic_seconds": 0.0008152999944286421,
+            "inference_instrumentation_seconds": 0.00048070000775624067,
+            "counterfactual_diagnostic_seconds": 0.009527799978968687
+          },
+          "selected_mapper": {
+            "variant": "joint_on",
+            "joint_economizer_enabled": true,
+            "changed_instance_attribute": null,
+            "joint_class": "_build_joint_economizer.<locals>.JointEconomizerPlant",
+            "parent_class": "FlowMixPlant",
+            "parent_class_qualname": "_build_joint_economizer.<locals>.FlowMixPlant",
+            "active_mapper": "smart_buildings.baselines.transfer_policy._build_joint_economizer.<locals>.JointEconomizerPlant.map_intervals",
+            "retained_flowmix_group": "_build_joint_economizer.<locals>.FlowMixPlant._group"
+          }
+        },
+        "joint_off": {
+          "steps_checked": 6,
+          "monitor_totals": {
+            "plant_mapper_calls": 6,
+            "joint_map_calls": 0,
+            "economizer_eligible_ahu_count": 0,
+            "joint_optimizer_ahu_candidates": 0,
+            "joint_candidate_evaluations": 0,
+            "joint_selected_ahu_count": 0,
+            "joint_fallback_ahu_count": 0,
+            "joint_map_action_changed_continuous_dimensions": 0,
+            "joint_map_action_changed_discrete_dimensions": 0,
+            "joint_mapper_errors": 0,
+            "mapper_logic_seconds": 0.0005307999963406473,
+            "inference_instrumentation_seconds": 0.0004287000047042966,
+            "counterfactual_diagnostic_seconds": 0.0
+          },
+          "selected_mapper": {
+            "variant": "joint_off",
+            "joint_economizer_enabled": false,
+            "changed_instance_attribute": "map_intervals",
+            "joint_class": "_build_joint_economizer.<locals>.JointEconomizerPlant",
+            "parent_class": "FlowMixPlant",
+            "parent_class_qualname": "_build_joint_economizer.<locals>.FlowMixPlant",
+            "active_mapper": "smart_buildings.baselines.transfer_policy._build_joint_economizer.<locals>.AirWaterPlant.map_intervals",
+            "retained_flowmix_group": "_build_joint_economizer.<locals>.FlowMixPlant._group"
+          }
+        }
+      }
+    }
+  ],
+  "baseline_registry": {
+    "status": "passed",
+    "scenario": "building_train_1/fairbanks_1",
+    "methods": {
+      "bang_bang": {
+        "class": "smart_buildings.baselines.bang_bang.BangBangPolicy",
+        "registered_name": "bang_bang",
+        "role": "official_starter_baseline"
+      },
+      "fixed_setpoint": {
+        "class": "smart_buildings.baselines.fixed_setpoint.FixedSetpointPolicy",
+        "registered_name": "fixed_setpoint",
+        "role": "official_starter_baseline"
+      },
+      "pid": {
+        "class": "smart_buildings.baselines.pid.PIDPolicy",
+        "registered_name": "pid",
+        "role": "official_starter_baseline"
+      },
+      "pid_water": {
+        "class": "smart_buildings.baselines.pid_plus.PIDWaterResetPolicy",
+        "registered_name": "pid_water",
+        "role": "official_starter_baseline"
+      },
+      "all_off": {
+        "class": "smart_buildings.baselines.all_off.AllOffPolicy",
+        "registered_name": "all_off",
+        "role": "runnable_reference_not_official_baseline"
+      }
+    },
+    "environment_steps": 0,
+    "policy_actions": 0,
+    "reward_calls": 0
+  },
+  "extension_plan_sha256": "a2b6c2bc3233eeab15e3f3c4870ca514fc682a33930634f372545f958198c655",
+  "environment_sha256": "387af35e73edaa56ad76288ffe842d07188bcd0ca51d4e4d03a3366eb9892588"
+}

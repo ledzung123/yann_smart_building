@@ -1,0 +1,13 @@
+{
+  "method": "bang_bang",
+  "variant": null,
+  "scenario": "building_train_1/phoenix_5",
+  "status": "complete",
+  "completed_steps": 864,
+  "requested_steps": 864,
+  "elapsed_seconds": 85.61935570000787,
+  "last_update": "2026-12-05T09:57:44.583108+00:00",
+  "phase": "finished",
+  "end_reason": "requested_steps_reached",
+  "last_reward_timestamp": "2023-07-19 06:00:00"
+}

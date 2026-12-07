@@ -1,0 +1,21 @@
+scenario,variant,config_assets_match,summary_seed_time_match,physics_source_match,note
+building_train_1/fairbanks_1,hourly_off,True,True,True,Experiment logging revision differs for four preheat followups; reward parity independently checked.
+building_train_1/fairbanks_1,latch_off,True,True,True,Experiment logging revision differs for four preheat followups; reward parity independently checked.
+building_train_1/fairbanks_1,adaptive_preheat_off,True,True,True,Experiment logging revision differs for four preheat followups; reward parity independently checked.
+building_train_1/fairbanks_1,cooling_adaptation_off,True,True,True,Experiment logging revision differs for four preheat followups; reward parity independently checked.
+building_train_1/fairbanks_1,heating_adaptation_off,True,True,True,Experiment logging revision differs for four preheat followups; reward parity independently checked.
+building_train_1/phoenix_5,hourly_off,True,True,True,Experiment logging revision differs for four preheat followups; reward parity independently checked.
+building_train_1/phoenix_5,latch_off,True,True,True,Experiment logging revision differs for four preheat followups; reward parity independently checked.
+building_train_1/phoenix_5,adaptive_preheat_off,True,True,True,Experiment logging revision differs for four preheat followups; reward parity independently checked.
+building_train_1/phoenix_5,cooling_adaptation_off,True,True,True,Experiment logging revision differs for four preheat followups; reward parity independently checked.
+building_train_1/phoenix_5,heating_adaptation_off,True,True,True,Experiment logging revision differs for four preheat followups; reward parity independently checked.
+building_train_2/denver_8,hourly_off,True,True,True,Experiment logging revision differs for four preheat followups; reward parity independently checked.
+building_train_2/denver_8,latch_off,True,True,True,Experiment logging revision differs for four preheat followups; reward parity independently checked.
+building_train_2/denver_8,adaptive_preheat_off,True,True,True,Experiment logging revision differs for four preheat followups; reward parity independently checked.
+building_train_2/denver_8,cooling_adaptation_off,True,True,True,Experiment logging revision differs for four preheat followups; reward parity independently checked.
+building_train_2/denver_8,heating_adaptation_off,True,True,True,Experiment logging revision differs for four preheat followups; reward parity independently checked.
+building_train_2/singapore_1,hourly_off,True,True,True,Experiment logging revision differs for four preheat followups; reward parity independently checked.
+building_train_2/singapore_1,latch_off,True,True,True,Experiment logging revision differs for four preheat followups; reward parity independently checked.
+building_train_2/singapore_1,adaptive_preheat_off,True,True,True,Experiment logging revision differs for four preheat followups; reward parity independently checked.
+building_train_2/singapore_1,cooling_adaptation_off,True,True,True,Experiment logging revision differs for four preheat followups; reward parity independently checked.
+building_train_2/singapore_1,heating_adaptation_off,True,True,True,Experiment logging revision differs for four preheat followups; reward parity independently checked.

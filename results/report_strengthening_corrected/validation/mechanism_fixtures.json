@@ -1,0 +1,140 @@
+{
+  "passed": true,
+  "rollout_steps": 0,
+  "fixtures": [
+    {
+      "scenario": "building_train_1/fairbanks_1",
+      "variant": "default",
+      "context_max_difference": {
+        "lo_kw": 0.0,
+        "hi_kw": 0.0,
+        "current": 0.0,
+        "planning_mass": 0.0
+      },
+      "margin_max_difference": 0.0,
+      "hourly_samples_preserved": true,
+      "inactive_context_max_difference": 0.0,
+      "controlled_replay_count": 144,
+      "max_continuous_action_difference": 0.0
+    },
+    {
+      "scenario": "building_train_1/fairbanks_1",
+      "variant": "hourly_off",
+      "context_max_difference": {
+        "lo_kw": 0.22010567154379668,
+        "hi_kw": 0.0,
+        "current": 0.0,
+        "planning_mass": 0.0
+      },
+      "margin_max_difference": 0.044840000000000005,
+      "hourly_samples_preserved": true,
+      "inactive_context_max_difference": 0.0
+    },
+    {
+      "scenario": "building_train_1/fairbanks_1",
+      "variant": "latch_off",
+      "context_max_difference": {
+        "lo_kw": 0.736303539954717,
+        "hi_kw": 0.0,
+        "current": 0.0,
+        "planning_mass": 0.0
+      },
+      "margin_max_difference": 0.15000000000000002,
+      "hourly_samples_preserved": false,
+      "inactive_context_max_difference": 0.0
+    },
+    {
+      "scenario": "building_train_1/fairbanks_1",
+      "variant": "cooling_adaptation_off",
+      "context_max_difference": {
+        "lo_kw": 0.0,
+        "hi_kw": 0.0,
+        "current": 0.0,
+        "planning_mass": 0.0
+      },
+      "margin_max_difference": 0.13,
+      "hourly_samples_preserved": true,
+      "inactive_context_max_difference": 0.0
+    },
+    {
+      "scenario": "building_train_1/fairbanks_1",
+      "variant": "heating_adaptation_off",
+      "context_max_difference": {
+        "lo_kw": 0.3570692268937301,
+        "hi_kw": 0.0,
+        "current": 0.0,
+        "planning_mass": 0.0
+      },
+      "margin_max_difference": 0.10516,
+      "hourly_samples_preserved": true,
+      "inactive_context_max_difference": 0.0
+    },
+    {
+      "scenario": "building_train_2/singapore_1",
+      "variant": "default",
+      "context_max_difference": {
+        "lo_kw": 0.0,
+        "hi_kw": 0.0,
+        "current": 0.0,
+        "planning_mass": 0.0
+      },
+      "margin_max_difference": 0.0,
+      "hourly_samples_preserved": true,
+      "inactive_context_max_difference": 0.0,
+      "controlled_replay_count": 144,
+      "max_continuous_action_difference": 0.0
+    },
+    {
+      "scenario": "building_train_2/singapore_1",
+      "variant": "hourly_off",
+      "context_max_difference": {
+        "lo_kw": 0.0,
+        "hi_kw": 0.0,
+        "current": 0.0,
+        "planning_mass": 0.0
+      },
+      "margin_max_difference": 0.044840000000000005,
+      "hourly_samples_preserved": true,
+      "inactive_context_max_difference": 0.0
+    },
+    {
+      "scenario": "building_train_2/singapore_1",
+      "variant": "latch_off",
+      "context_max_difference": {
+        "lo_kw": 0.0,
+        "hi_kw": 0.0,
+        "current": 0.0,
+        "planning_mass": 0.0
+      },
+      "margin_max_difference": 0.15000000000000002,
+      "hourly_samples_preserved": false,
+      "inactive_context_max_difference": 0.0
+    },
+    {
+      "scenario": "building_train_2/singapore_1",
+      "variant": "cooling_adaptation_off",
+      "context_max_difference": {
+        "lo_kw": 0.0,
+        "hi_kw": 0.0,
+        "current": 0.0,
+        "planning_mass": 0.0
+      },
+      "margin_max_difference": 0.13,
+      "hourly_samples_preserved": true,
+      "inactive_context_max_difference": 0.0
+    },
+    {
+      "scenario": "building_train_2/singapore_1",
+      "variant": "heating_adaptation_off",
+      "context_max_difference": {
+        "lo_kw": 0.0,
+        "hi_kw": 0.0,
+        "current": 0.0,
+        "planning_mass": 0.0
+      },
+      "margin_max_difference": 0.011999999999999997,
+      "hourly_samples_preserved": true,
+      "inactive_context_max_difference": 0.0
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "method": "joint_economizer",
+  "variant": "adaptive_preheat_off",
+  "scenario": "building_train_2/denver_8",
+  "status": "complete",
+  "completed_steps": 864,
+  "requested_steps": 864,
+  "elapsed_seconds": 605.3861161999957,
+  "last_update": "2026-12-06T17:45:48.433796+00:00",
+  "phase": "finished",
+  "end_reason": "requested_steps_reached"
+}

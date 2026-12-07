@@ -1,0 +1,13 @@
+state_cooling building_train_2/denver_8: 72/864
+state_cooling building_train_2/denver_8: 144/864
+state_cooling building_train_2/denver_8: 216/864
+state_cooling building_train_2/denver_8: 288/864
+state_cooling building_train_2/denver_8: 360/864
+state_cooling building_train_2/denver_8: 432/864
+state_cooling building_train_2/denver_8: 504/864
+state_cooling building_train_2/denver_8: 576/864
+state_cooling building_train_2/denver_8: 648/864
+state_cooling building_train_2/denver_8: 720/864
+state_cooling building_train_2/denver_8: 792/864
+state_cooling building_train_2/denver_8: 864/864
+{"status": "complete", "method": "state_cooling", "scenario": "building_train_2/denver_8", "steps": 864, "requested_steps": 864, "total_reward": -5.360964045426939, "mean_reward": -0.00620481949702192, "loss": 0.00620481949702192, "comfort_loss": 0.0005537450069015088, "energy_loss": 0.0015971747746738622, "carbon_loss": 0.004053899710399675, "first_timestamp": "2023-11-05 06:05:00", "last_timestamp": "2023-11-08 06:00:00", "default_start_timestamp": "2023-11-05 06:00", "actual_start_timestamp": "2023-11-05 06:00:00", "end_reason": "requested_steps_reached", "runtime_seconds": {"environment_creation": 12.726549599989085, "policy_initialization": 0.009515300000202842, "policy_inference_total": 13.012044000075548, "rollout_total": 138.82343509981, "whole_run": 166.40743269999803}, "reward_decomposition_validated": true, "protocol_sha256": "b36c354b55b4c3671808a87c85ff8a0aadb651baae2973d6d707c98d3706de6e", "kaggle_score": null}
