@@ -1,0 +1,57 @@
+{
+  "data_audit_passed": true,
+  "results": [
+    {
+      "arm": "native",
+      "default": {
+        "steps": 8641,
+        "loss": 0.00269685849760004,
+        "comfort": 2.6286801220631307e-06,
+        "energy": 0.0012711059667115472,
+        "carbon": 0.0014231238507664294,
+        "total_reward": -23.3035542901016
+      },
+      "tuned": {
+        "steps": 8641,
+        "loss": 0.002608902949035083,
+        "comfort": 2.1078818149567348e-05,
+        "energy": 0.0012159908744850457,
+        "carbon": 0.0013718332564004701,
+        "total_reward": -22.543530383843972
+      },
+      "default_loss_change_vs_tuned_percent": 3.37136146047472,
+      "relative_components_percent": {
+        "comfort": -87.52928127463785,
+        "energy": 4.532525151542921,
+        "carbon": 3.738835906379734
+      }
+    },
+    {
+      "arm": "native_flow",
+      "default": {
+        "steps": 8641,
+        "loss": 0.002694124741812842,
+        "comfort": 2.269773916327151e-06,
+        "energy": 0.0012697021176249954,
+        "carbon": 0.0014221528502715193,
+        "total_reward": -23.279931898006907
+      },
+      "tuned": {
+        "steps": 8641,
+        "loss": 0.0025899386184885073,
+        "comfort": 4.7067578761472834e-06,
+        "energy": 0.0012137319481852619,
+        "carbon": 0.0013714999124270983,
+        "total_reward": -22.379659610551244
+      },
+      "default_loss_change_vs_tuned_percent": 4.022725580467146,
+      "relative_components_percent": {
+        "comfort": -51.776276238261175,
+        "energy": 4.61141107172951,
+        "carbon": 3.6932512634858528
+      }
+    }
+  ],
+  "default_hybrid_vs_default_native_percent": -0.10136815815997569,
+  "scope": "Full Atlanta episode, one seed; inherited versus default constants, not a reproduction of the original CMA-ES search or a public leaderboard claim"
+}

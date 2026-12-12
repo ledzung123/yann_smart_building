@@ -1,0 +1,105 @@
+{
+  "verified": true,
+  "files": [
+    {
+      "path": "runs/C1__all_off__building_train_1__fairbanks_1/attempt-001/reward_components.csv",
+      "sha256": "896736fe2e2c44e2657683bcf5e044f63445c6f79480e3f03f8ca1defabafb7c",
+      "bytes": 80163
+    },
+    {
+      "path": "runs/C1__all_off__building_train_1__phoenix_5/attempt-001/reward_components.csv",
+      "sha256": "7eca4f5dc259fd9536715e3a5417be0e44a1d9738932b40a27219b49d769d05f",
+      "bytes": 91921
+    },
+    {
+      "path": "runs/C1__all_off__building_train_2__denver_8/attempt-001/reward_components.csv",
+      "sha256": "510066aadeb5dacda3e410a3ac345467560304d3a1f234f32dd539b9688598f5",
+      "bytes": 92085
+    },
+    {
+      "path": "runs/C1__all_off__building_train_2__singapore_1/attempt-001/reward_components.csv",
+      "sha256": "13f97ac1948bf77be2902a389e224be8145491e670a1b4d57708aa94d9558dae",
+      "bytes": 91902
+    },
+    {
+      "path": "runs/C1__bang_bang__building_train_1__fairbanks_1/attempt-001/reward_components.csv",
+      "sha256": "a6327575f74fa5d826c2046a70a2025a41d99659b23a158b0574c4aa7b41b25f",
+      "bytes": 124330
+    },
+    {
+      "path": "runs/C1__bang_bang__building_train_1__phoenix_5/attempt-001/reward_components.csv",
+      "sha256": "fa4855e00555bf3ea20ee9301253aedfc07d52289cecddcbe05f566b7ebce867",
+      "bytes": 137295
+    },
+    {
+      "path": "runs/C1__bang_bang__building_train_2__denver_8/attempt-001/reward_components.csv",
+      "sha256": "59e9388d825058c76eeb2e002935b0590685bcaef3ffaa9cb94ddb20fc9823aa",
+      "bytes": 134233
+    },
+    {
+      "path": "runs/C1__bang_bang__building_train_2__singapore_1/attempt-001/reward_components.csv",
+      "sha256": "d9c16f90efdeab1c236813747b2dfc33c1a68535ba93246e93ae68c037f24448",
+      "bytes": 133130
+    },
+    {
+      "path": "runs/C1__fixed_setpoint__building_train_1__fairbanks_1/attempt-001/reward_components.csv",
+      "sha256": "c64f61c7f3cb0e2d32a52cf71d20ffb954312d880cf1f56d5cd95a2f8a89c330",
+      "bytes": 177256
+    },
+    {
+      "path": "runs/C1__fixed_setpoint__building_train_1__phoenix_5/attempt-001/reward_components.csv",
+      "sha256": "eb283d35b96b5148a4724e2d6b2787d99a95b07ea5fc8c9ede695ea11c894b70",
+      "bytes": 178900
+    },
+    {
+      "path": "runs/C1__fixed_setpoint__building_train_2__denver_8/attempt-001/reward_components.csv",
+      "sha256": "d721b0c2eec01274ea03eb25575bf83fbee8056a593914e47b737af98ee3bab6",
+      "bytes": 200680
+    },
+    {
+      "path": "runs/C1__fixed_setpoint__building_train_2__singapore_1/attempt-001/reward_components.csv",
+      "sha256": "3c30d3633589d86d7ac9df1b83487d1375c47a3febba38de5714e989d20ad3b6",
+      "bytes": 173400
+    },
+    {
+      "path": "runs/C1__pid_water__building_train_1__fairbanks_1/attempt-001/reward_components.csv",
+      "sha256": "ac1daa9dcdda1039b27ff8aa3974caafb46ed5598403f87e9797f29216bcbb55",
+      "bytes": 135967
+    },
+    {
+      "path": "runs/C1__pid_water__building_train_1__phoenix_5/attempt-001/reward_components.csv",
+      "sha256": "4fe902e11753c2a6171e223c80e252922ded58069b85324a9d9b1c188e2f7f40",
+      "bytes": 168658
+    },
+    {
+      "path": "runs/C1__pid_water__building_train_2__denver_8/attempt-001/reward_components.csv",
+      "sha256": "73536175ed90b3f2295916cb3ad643cae4a68b81efe973b747427515e05bd101",
+      "bytes": 144326
+    },
+    {
+      "path": "runs/C1__pid_water__building_train_2__singapore_1/attempt-001/reward_components.csv",
+      "sha256": "614cc5528a6d33bcd85c5d3310cf434d1b318d7924fe0323304b522c67b35ccf",
+      "bytes": 147837
+    },
+    {
+      "path": "runs/C1__pid__building_train_1__fairbanks_1/attempt-001/reward_components.csv",
+      "sha256": "21e16f2b1b46b62ce570b48a7cfafde66ca75221ee95364ff8cac8defe5c8eeb",
+      "bytes": 123721
+    },
+    {
+      "path": "runs/C1__pid__building_train_1__phoenix_5/attempt-001/reward_components.csv",
+      "sha256": "62ad316e6d8fae9513f23eb83aa881c01a8f121777a205be1ce50e4e21524a4a",
+      "bytes": 171479
+    },
+    {
+      "path": "runs/C1__pid__building_train_2__denver_8/attempt-001/reward_components.csv",
+      "sha256": "0377e53018eb17566f90a03576b6835501e4e9c3527fe4a6b4d37ff69c5f6e10",
+      "bytes": 138993
+    },
+    {
+      "path": "runs/C1__pid__building_train_2__singapore_1/attempt-001/reward_components.csv",
+      "sha256": "8367dbda92ae29363c830434ef0929885f6c9c45552e35fd26f7b44b93f0b883",
+      "bytes": 147848
+    }
+  ]
+}

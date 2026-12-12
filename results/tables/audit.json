@@ -1,0 +1,8 @@
+{
+  "historical_runs_verified": 74,
+  "notebook_gateway_logs_verified": 5,
+  "demand_water_runs_verified": 3,
+  "raw_hashes_verified": true,
+  "reward_decomposition_verified": true,
+  "note": "Do not pool different scenarios, windows, seeds or stages; comparisons across versions are not single-mechanism ablations."
+}

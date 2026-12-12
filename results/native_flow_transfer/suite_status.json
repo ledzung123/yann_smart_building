@@ -1,0 +1,20 @@
+{
+  "finished": true,
+  "cases": [
+    "building_train_2/phoenix_6",
+    "building_train_2/fairbanks_2"
+  ],
+  "completed": [
+    {
+      "case": "building_train_2/fairbanks_2",
+      "returncode": 0
+    },
+    {
+      "case": "building_train_2/phoenix_6",
+      "returncode": 0
+    }
+  ],
+  "steps": 2016,
+  "workers": 2,
+  "success": true
+}

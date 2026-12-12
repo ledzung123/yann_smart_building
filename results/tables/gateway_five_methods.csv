@@ -1,0 +1,6 @@
+method,total_reward,steps,mean_reward,source,evidence_kind
+thermal_interval_tuned,-24.616949539806228,8641,-0.0028488542460139137,notebook691c4ac0e5 (1).ipynb,gateway_example_not_public_score
+dual_hysteresis,-24.263401308220637,8641,-0.0028079390473580183,notebook60e7bb8a4c.ipynb,gateway_example_not_public_score
+hourly_heatlearn,-24.05177072216611,8641,-0.0027834476012227882,smart-learning-heatlearn.ipynb,gateway_example_not_public_score
+joint_economizer,-23.762197200114315,8641,-0.002749936025936155,smart-buildings-flow-mix.ipynb,gateway_example_not_public_score
+demand,-22.82066054326242,8641,-0.0026409744871267703,smart-buildings-demand.ipynb,gateway_example_not_public_score

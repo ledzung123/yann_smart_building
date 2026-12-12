@@ -1,0 +1,68 @@
+{
+  "tasks": [
+    [
+      "building_train_1/fairbanks_1",
+      "hourly_on"
+    ],
+    [
+      "building_train_1/fairbanks_1",
+      "hourly_off"
+    ],
+    [
+      "building_train_2/denver_8",
+      "hourly_on"
+    ],
+    [
+      "building_train_2/denver_8",
+      "hourly_off"
+    ],
+    [
+      "building_train_1/phoenix_5",
+      "flow_mix"
+    ],
+    [
+      "building_train_1/phoenix_5",
+      "demand"
+    ],
+    [
+      "building_train_1/fairbanks_1",
+      "flow_mix"
+    ],
+    [
+      "building_train_1/fairbanks_1",
+      "demand"
+    ],
+    [
+      "building_train_1/fairbanks_1",
+      "theta_online"
+    ],
+    [
+      "building_train_1/fairbanks_1",
+      "theta_frozen"
+    ],
+    [
+      "building_train_2/denver_8",
+      "theta_online"
+    ],
+    [
+      "building_train_2/denver_8",
+      "theta_frozen"
+    ]
+  ],
+  "steps": 2016,
+  "workers": 2,
+  "seed": 20261205,
+  "occupancy_seed": 17321,
+  "python": "3.12.16 (main, Nov 24 2026, 16:59:49) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+  "runner_sha256": "fd9e72fcf5d28d5bbdab64e325b1327feeb2b7752e09ecf0e2190f2d4c02e691",
+  "source_documentation_update": {
+    "date": "2026-12-10",
+    "kind": "comments_only",
+    "before_sha256": "dc271c4af980e0148a281d8671c75075f56a2606ae3b57368cace2962201eff0",
+    "after_sha256": "05b35e5c2930522f27a62fa87935557417ccbbd4ad1a1c35af93d4ce0754df6c",
+    "ast_sha256": "f9520ad319e7ed77e70796358b1cc7abce394c15425f94d32d95786040d59b30",
+    "note": "Added explicit attribution for inherited HBD description; executable AST unchanged. Per-run protocols and raw evidence not modified."
+  }
+}

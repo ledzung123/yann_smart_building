@@ -1,14 +1,16 @@
-# Notebook nguyên bản và code Python trực tiếp
+# Notebook thuộc báo cáo hiện hành
 
-Nguồn code để chạy/sửa: [transfer_policy.py](../smart_buildings/baselines/transfer_policy.py).
-[17 phương pháp và cách chọn](../docs/methods.md), [bảng15 notebook/output](../docs/submitted-notebooks.md).
+| Mốc | Notebook |
+| --- | --- |
+| Thermal-Interval | [notebook691c4ac0e5 (1).ipynb](notebook691c4ac0e5%20(1).ipynb) |
+| Dual-risk/hysteresis | [notebook60e7bb8a4c.ipynb](notebook60e7bb8a4c.ipynb) |
+| HeatLearn | [smart-learning-heatlearn.ipynb](smart-learning-heatlearn.ipynb) |
+| Flow-Mix | [smart-buildings-flow-mix.ipynb](smart-buildings-flow-mix.ipynb) |
+| Demand | [smart-buildings-demand.ipynb](smart-buildings-demand.ipynb) |
+| Arbitration | [smart-buildings-arbitration.ipynb](smart-buildings-arbitration.ipynb) |
+| Native-Flow Arbitration | [smart-buildings-native-flow-arbitration.ipynb](smart-buildings-native-flow-arbitration.ipynb) |
 
-Thư mục [submitted/](submitted/) giữ15 file gốc có output và [manifest/hash](submitted/manifest.json), không sửa bản bằng chứng.
-Mặc định TransferPolicy chạy joint_economizer, đúng thuật toán bản cuối smart-buildings-flow-mix.ipynb.
-Các phương pháp khác chọn bằng tên trong METHODS hoặc --policies của smart_buildings.evaluate.
+[manifest.json](manifest.json) ghi hash và output gateway của năm notebook lịch sử đầu. Hai notebook bổ sung được nhận diện bằng hash trong protocol và bằng chứng tương ứng. Không sửa output lưu trong notebook thành kết quả mới.
 
-Kiểm hash/nạp notebook để đối chiếu: `python experiments/notebook_tools.py`.
-Kiểm tương đương sau hợp nhất: `python experiments/verify_consolidated.py`.
-Chạy trực tiếp module hợp nhất bằng runner: `python experiments/evaluate_submitted.py --policy smart_buildings/baselines/transfer_policy.py --config smart_buildings/training_scenarios/building_train_1/atlanta_2/config.gin --steps 288 --output results/manual_runs/final_consolidated`.
-
-Notebook snapshot không tự đồng bộ khi sửa Python. Muốn nộp bản chỉnh mới, tạo notebook mới và kiểm chứng riêng; không sửa file snapshot có hash.
+Code runtime nằm trong [transfer_policy.py](../smart_buildings/baselines/transfer_policy.py).
+Mean reward gateway Atlanta không phải public score; không tự suy điểm public từ tên notebook.

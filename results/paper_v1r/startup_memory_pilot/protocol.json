@@ -1,7 +1,0 @@
-{
-  "parent_sha256": "dea9cd2f5abb71ae55c0d7379dd736c4f7894945ed85080fd3873159ad6ecf54",
-  "rule": "Two prior observed occupied-day startup deficits below-0.05 K; next preheat adds mean deficit capped0.20 K to start-trigger and adaptive target.",
-  "causal": "Start sample captured at first observation in morning first hour, committed only after observed occupants. No saved target-building fits.",
-  "gate": "One paired Atlanta restartMarch13 06:00,864 steps each, score all; regression or gain<0.1% rejects. No further tuning.",
-  "limitation": "Known development weather window, sparse startup events. First-hour arrival confirms training day labels; no hidden zone occupancy."
-}

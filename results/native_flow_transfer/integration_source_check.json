@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "checks": [
+    "exact mild and cold parameter dictionaries",
+    "equivalent HeatBalanceDispatchPolicy AST excluding docstrings",
+    "equivalent RegimeHBD AST",
+    "equivalent Sanitizer AST"
+  ],
+  "action_parity": "pending: checked for 288 shared observations in each candidate rollout"
+}

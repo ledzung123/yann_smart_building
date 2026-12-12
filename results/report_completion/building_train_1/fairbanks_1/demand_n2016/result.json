@@ -1,0 +1,40 @@
+{
+  "protocol": {
+    "scenario": "building_train_1/fairbanks_1",
+    "variant": "demand",
+    "steps": 2016,
+    "process_seed": 20261205,
+    "occupancy_seed": 17321,
+    "config_sha256": "81f3fbcd5657e7afe2eb098a340334c667a77c1aa188b158a64ec9fb9d36d9d3",
+    "policy_sha256": "dc271c4af980e0148a281d8671c75075f56a2606ae3b57368cace2962201eff0",
+    "runner_sha256": "fd9e72fcf5d28d5bbdab64e325b1327feeb2b7752e09ecf0e2190f2d4c02e691",
+    "hourly_ablation": {
+      "old": "target[eligible] = np.maximum(0.08, target[eligible] - correction[eligible])",
+      "new": "target[eligible] = target[eligible]  # ablation: disable only hourly correction"
+    },
+    "frozen_definition": "RLS theta/covariance frozen at initial prior; disturbance/mass still adapt",
+    "prediction_metric": "issued aligned one-step delta forecast, stored before label arrives; prior shadow uses same features/disturbance",
+    "warmup_steps": 288
+  },
+  "metrics": {
+    "mean_loss": 0.037808637011407666,
+    "comfort_loss": 9.069528521441178e-05,
+    "energy_loss": 0.010647997862711886,
+    "carbon_loss": 0.02706994394014882,
+    "total_reward": -76.22221221499785,
+    "steps": 2016,
+    "total_electricity_energy_cost": 61.65089968685061,
+    "total_natural_gas_energy_cost": 688.2652385022957,
+    "total_carbon_emitted": 4085.8343535196036
+  },
+  "diagnostics": {
+    "action_seconds": 62.879993299546186,
+    "timed_actions": 2004,
+    "feedback_zone_steps": 0,
+    "mean_action_ms": 31.37724216544221,
+    "elapsed_s": 451.77813740004785,
+    "fallbacks": 0,
+    "zone_aggregates": {}
+  },
+  "reward_csv_sha256": "5818c0c45561066aeb14f7e5d242f8ecd75c633821ac4d75dd06e8fb8b973b57"
+}

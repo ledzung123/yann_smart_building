@@ -1,0 +1,61 @@
+{
+  "all_five_match": true,
+  "runs": [
+    {
+      "arm": "arbitration_old",
+      "source_protocol": "D:\\smart-building\\research-sandbox\\20261211-joint-dispatch\\tune_old_arbitration\\train\\control\\protocol.json",
+      "source_sha256": "fdaf2052cc87f3ac8300b042a1ac48a522d62f2daa62fd58859a9aed182617c1",
+      "embedded_protocol_matches_source": true,
+      "boiler": {
+        "class_name": "Boiler",
+        "energy_balance": true,
+        "initial_water_K": 340.0
+      }
+    },
+    {
+      "arm": "native",
+      "source_protocol": "D:\\smart-building\\research-sandbox\\20261211-joint-dispatch\\native_flow_30d\\native\\protocol.json",
+      "source_sha256": "5db9c9b4951fc454ecc6963ef9199603e5108dec61eb7e169579151fba0dd472",
+      "embedded_protocol_matches_source": true,
+      "boiler": {
+        "class_name": "Boiler",
+        "energy_balance": true,
+        "initial_water_K": 340.0
+      }
+    },
+    {
+      "arm": "native_flow",
+      "source_protocol": "D:\\smart-building\\research-sandbox\\20261211-joint-dispatch\\native_flow_30d\\native_flow\\protocol.json",
+      "source_sha256": "5461ce8173cf89fba8b77e262daa21aa6dbe15cef11d97c67486bfe343a531c4",
+      "embedded_protocol_matches_source": true,
+      "boiler": {
+        "class_name": "Boiler",
+        "energy_balance": true,
+        "initial_water_K": 340.0
+      }
+    },
+    {
+      "arm": "default_native",
+      "source_protocol": "D:\\smart-building\\research-sandbox\\20261211-joint-dispatch\\defaults_30d\\native\\protocol.json",
+      "source_sha256": "5db9c9b4951fc454ecc6963ef9199603e5108dec61eb7e169579151fba0dd472",
+      "embedded_protocol_matches_source": true,
+      "boiler": {
+        "class_name": "Boiler",
+        "energy_balance": true,
+        "initial_water_K": 340.0
+      }
+    },
+    {
+      "arm": "default_native_flow",
+      "source_protocol": "D:\\smart-building\\research-sandbox\\20261211-joint-dispatch\\defaults_30d\\native_flow\\protocol.json",
+      "source_sha256": "5461ce8173cf89fba8b77e262daa21aa6dbe15cef11d97c67486bfe343a531c4",
+      "embedded_protocol_matches_source": true,
+      "boiler": {
+        "class_name": "Boiler",
+        "energy_balance": true,
+        "initial_water_K": 340.0
+      }
+    }
+  ],
+  "scope": "Confirms recorded configuration and initial temperature, not a closed thermal-energy ledger; does not describe the historical HBD ablation."
+}

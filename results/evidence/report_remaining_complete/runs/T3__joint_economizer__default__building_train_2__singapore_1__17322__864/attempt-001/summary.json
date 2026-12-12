@@ -1,0 +1,31 @@
+{
+  "status": "complete",
+  "method": "joint_economizer",
+  "variant": "default",
+  "scenario": "building_train_2/singapore_1",
+  "steps": 864,
+  "requested_steps": 864,
+  "total_reward": -3.455974891392528,
+  "mean_reward": -0.003999970939111723,
+  "loss": 0.003999970939111723,
+  "comfort_loss": 8.911019165619582e-06,
+  "energy_loss": 0.003172058396659865,
+  "carbon_loss": 0.0008190015226284924,
+  "first_timestamp": "2023-02-05 06:05:00",
+  "last_timestamp": "2023-02-08 06:00:00",
+  "end_reason": "requested_steps_reached",
+  "process_seed": 20261205,
+  "requested_occupancy_seed": 17322,
+  "effective_occupancy_seed": 17322,
+  "effective_convection_seed": 5,
+  "runtime_seconds": {
+    "environment_creation": 22.935739099993953,
+    "policy_initialization": 0.0007328999927267432,
+    "policy_inference_total": 76.62659859993437,
+    "env_step_total": 286.05698709997523,
+    "whole_run": 390.3783570999949
+  },
+  "mechanism": {},
+  "reward_decomposition_validated": true,
+  "trace_timing_audited": false
+}

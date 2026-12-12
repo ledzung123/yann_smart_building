@@ -1,0 +1,1613 @@
+{
+  "environment": {
+    "implementation": "CPython",
+    "packages": {
+      "gin-config": "0.5.0",
+      "gymnasium": "1.2.0",
+      "matplotlib": "3.10.0",
+      "numpy": "2.0.2",
+      "pandas": "2.3.3",
+      "protobuf": "5.29.5",
+      "scipy": "1.16.3"
+    },
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.16 (main, Nov 24 2026, 16:59:49) [MSC v.1944 64 bit (AMD64)]",
+    "source_sha256": {
+      "experiments/evaluate_submitted.py": "5f5b06428afd7a6e89d5a5f82c2a916247623f416477797970d1c3b96612462d",
+      "experiments/notebook_tools.py": "94838184cde446474b4fac716f601103d1bf6e4207fad50599cc54144c1d101f",
+      "experiments/report_common.py": "3e3aabe327ca6dd2a5f5e4ebc7a9ae6143b9e4a1e0f510b2c0dcd18350e994f9",
+      "experiments/run_report_suite.py": "ed3c66f7ad289d17f03c46eaa847bfbc2fa9a28e6e2554c918ebb32cf30c7c3c",
+      "smart_buildings/baselines/transfer_policy.py": "363294b082b8ff87cdc377d725abe239988477761bd27790ecff90cbe9ac3176",
+      "smart_buildings/evaluate.py": "bbeac7f6e0dcb7c7861a51a297c7bb079d8714e35bc628f1f88a31241334e3f0",
+      "smart_buildings/smart_control/environment/environment.py": "ebda2845328bf8e94f62f516d32a83b00edb20a8d3d60e926471be01a6e82f25",
+      "smart_buildings/smart_control/environment/hybrid_action_environment.py": "6b3bd1ea424efa76b732e97c71a58f11897f867e21bdb8914438c9aed7288796",
+      "smart_buildings/smart_control/reward/base_setpoint_energy_carbon_reward.py": "3e456a1c36de4525a1e19e4ef3dc3713c1f965a1fe33048d73c06379b47d81ff",
+      "smart_buildings/smart_control/reward/setpoint_energy_carbon_regret.py": "2233bc8a645cd7d8c7e124d2654cff2642fce5741551a164fab1d3f06057072b",
+      "smart_buildings/smart_control/simulator/randomized_arrival_departure_occupancy.py": "a93f561e283ce562752a27075810a1bf12ee242e1e7d0c11b99c885bea461312",
+      "smart_buildings/smart_control/simulator/stochastic_convection_simulator.py": "69753916cc62de3d0e5a360d42928443fd4d32297ecb266fd655649beac6eb45",
+      "smart_buildings/smart_control/utils/scenario_generator.py": "db19359c50879156ff48761c0925460f01a1c42e1cc329d4ef401563dc96c128"
+    }
+  },
+  "environment_sha256": "7b5bd694480bdd8733d4983c95b02a05ab43be511ac71039f5ddf319daecc48c",
+  "frozen_at": "2026-12-05T04:48:36.074680+00:00",
+  "jobs": [
+    {
+      "building": "building_train_1",
+      "case": "building_train_1/fairbanks_1",
+      "config": "smart_buildings/training_scenarios/building_train_1/fairbanks_1/config.gin",
+      "config_dependencies": [
+        {
+          "path": "smart_buildings/training_scenarios/building_train_1/fairbanks_1/config.gin",
+          "sha256": "81f3fbcd5657e7afe2eb098a340334c667a77c1aa188b158a64ec9fb9d36d9d3"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_1/fairbanks_1/floor_plan.npy",
+          "sha256": "ca7b71a758dc30e61f8034260106b0bb18965302427693249bde2bba376d01b3"
+        },
+        {
+          "path": "smart_buildings/weather/csv/fairbanks.csv",
+          "sha256": "6afb9c6c2aabc35734e9399982699c4aa6e2db9a509fd8a274014cff84ec9d46"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_1/fairbanks_1/zone_map.npy",
+          "sha256": "985efc96044283a32c80af32580d4c3f0669eb279a4c8250bfc30b57cd6ec7e3"
+        }
+      ],
+      "expected_default_start_timestamp": "2023-01-01 06:00",
+      "method": "rule_v2",
+      "method_sha256": "363294b082b8ff87cdc377d725abe239988477761bd27790ecff90cbe9ac3176",
+      "protocol_sha256": "f2b5a28defe2ecaffb6e724265035c20b9066ad543f7b9f5561de5f03bf24fe3",
+      "random_seed": 20261205,
+      "role": "cold",
+      "run_id": "A__rule_v2__building_train_1__fairbanks_1",
+      "stage": "A",
+      "start_timestamp_policy": "Use the timestamp already stored in each scenario config.gin; never override it.",
+      "steps": 864,
+      "weather": "fairbanks_1"
+    },
+    {
+      "building": "building_train_1",
+      "case": "building_train_1/fairbanks_1",
+      "config": "smart_buildings/training_scenarios/building_train_1/fairbanks_1/config.gin",
+      "config_dependencies": [
+        {
+          "path": "smart_buildings/training_scenarios/building_train_1/fairbanks_1/config.gin",
+          "sha256": "81f3fbcd5657e7afe2eb098a340334c667a77c1aa188b158a64ec9fb9d36d9d3"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_1/fairbanks_1/floor_plan.npy",
+          "sha256": "ca7b71a758dc30e61f8034260106b0bb18965302427693249bde2bba376d01b3"
+        },
+        {
+          "path": "smart_buildings/weather/csv/fairbanks.csv",
+          "sha256": "6afb9c6c2aabc35734e9399982699c4aa6e2db9a509fd8a274014cff84ec9d46"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_1/fairbanks_1/zone_map.npy",
+          "sha256": "985efc96044283a32c80af32580d4c3f0669eb279a4c8250bfc30b57cd6ec7e3"
+        }
+      ],
+      "expected_default_start_timestamp": "2023-01-01 06:00",
+      "method": "pressure_v4",
+      "method_sha256": "363294b082b8ff87cdc377d725abe239988477761bd27790ecff90cbe9ac3176",
+      "protocol_sha256": "21c711363ec6078b95714794d5a67461e22a5140bec2ef021b2c8aeb6b057afc",
+      "random_seed": 20261205,
+      "role": "cold",
+      "run_id": "A__pressure_v4__building_train_1__fairbanks_1",
+      "stage": "A",
+      "start_timestamp_policy": "Use the timestamp already stored in each scenario config.gin; never override it.",
+      "steps": 864,
+      "weather": "fairbanks_1"
+    },
+    {
+      "building": "building_train_1",
+      "case": "building_train_1/fairbanks_1",
+      "config": "smart_buildings/training_scenarios/building_train_1/fairbanks_1/config.gin",
+      "config_dependencies": [
+        {
+          "path": "smart_buildings/training_scenarios/building_train_1/fairbanks_1/config.gin",
+          "sha256": "81f3fbcd5657e7afe2eb098a340334c667a77c1aa188b158a64ec9fb9d36d9d3"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_1/fairbanks_1/floor_plan.npy",
+          "sha256": "ca7b71a758dc30e61f8034260106b0bb18965302427693249bde2bba376d01b3"
+        },
+        {
+          "path": "smart_buildings/weather/csv/fairbanks.csv",
+          "sha256": "6afb9c6c2aabc35734e9399982699c4aa6e2db9a509fd8a274014cff84ec9d46"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_1/fairbanks_1/zone_map.npy",
+          "sha256": "985efc96044283a32c80af32580d4c3f0669eb279a4c8250bfc30b57cd6ec7e3"
+        }
+      ],
+      "expected_default_start_timestamp": "2023-01-01 06:00",
+      "method": "adaptive_mpc",
+      "method_sha256": "363294b082b8ff87cdc377d725abe239988477761bd27790ecff90cbe9ac3176",
+      "protocol_sha256": "f6749e71c9481eea71ace6421631d48ff7bdc941e5594011bcd533c37a912502",
+      "random_seed": 20261205,
+      "role": "cold",
+      "run_id": "A__adaptive_mpc__building_train_1__fairbanks_1",
+      "stage": "A",
+      "start_timestamp_policy": "Use the timestamp already stored in each scenario config.gin; never override it.",
+      "steps": 864,
+      "weather": "fairbanks_1"
+    },
+    {
+      "building": "building_train_1",
+      "case": "building_train_1/fairbanks_1",
+      "config": "smart_buildings/training_scenarios/building_train_1/fairbanks_1/config.gin",
+      "config_dependencies": [
+        {
+          "path": "smart_buildings/training_scenarios/building_train_1/fairbanks_1/config.gin",
+          "sha256": "81f3fbcd5657e7afe2eb098a340334c667a77c1aa188b158a64ec9fb9d36d9d3"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_1/fairbanks_1/floor_plan.npy",
+          "sha256": "ca7b71a758dc30e61f8034260106b0bb18965302427693249bde2bba376d01b3"
+        },
+        {
+          "path": "smart_buildings/weather/csv/fairbanks.csv",
+          "sha256": "6afb9c6c2aabc35734e9399982699c4aa6e2db9a509fd8a274014cff84ec9d46"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_1/fairbanks_1/zone_map.npy",
+          "sha256": "985efc96044283a32c80af32580d4c3f0669eb279a4c8250bfc30b57cd6ec7e3"
+        }
+      ],
+      "expected_default_start_timestamp": "2023-01-01 06:00",
+      "method": "thermal_interval_tuned",
+      "method_sha256": "363294b082b8ff87cdc377d725abe239988477761bd27790ecff90cbe9ac3176",
+      "protocol_sha256": "4d44ded0a3c2a8909e042422caf8d1f5ce6003732feb49687201faeacfe3549c",
+      "random_seed": 20261205,
+      "role": "cold",
+      "run_id": "A__thermal_interval_tuned__building_train_1__fairbanks_1",
+      "stage": "A",
+      "start_timestamp_policy": "Use the timestamp already stored in each scenario config.gin; never override it.",
+      "steps": 864,
+      "weather": "fairbanks_1"
+    },
+    {
+      "building": "building_train_1",
+      "case": "building_train_1/fairbanks_1",
+      "config": "smart_buildings/training_scenarios/building_train_1/fairbanks_1/config.gin",
+      "config_dependencies": [
+        {
+          "path": "smart_buildings/training_scenarios/building_train_1/fairbanks_1/config.gin",
+          "sha256": "81f3fbcd5657e7afe2eb098a340334c667a77c1aa188b158a64ec9fb9d36d9d3"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_1/fairbanks_1/floor_plan.npy",
+          "sha256": "ca7b71a758dc30e61f8034260106b0bb18965302427693249bde2bba376d01b3"
+        },
+        {
+          "path": "smart_buildings/weather/csv/fairbanks.csv",
+          "sha256": "6afb9c6c2aabc35734e9399982699c4aa6e2db9a509fd8a274014cff84ec9d46"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_1/fairbanks_1/zone_map.npy",
+          "sha256": "985efc96044283a32c80af32580d4c3f0669eb279a4c8250bfc30b57cd6ec7e3"
+        }
+      ],
+      "expected_default_start_timestamp": "2023-01-01 06:00",
+      "method": "state_cooling",
+      "method_sha256": "363294b082b8ff87cdc377d725abe239988477761bd27790ecff90cbe9ac3176",
+      "protocol_sha256": "3dca19b20a943365aae439c397238c455e4bdf4c8929430857bda9a9d9c54bc2",
+      "random_seed": 20261205,
+      "role": "cold",
+      "run_id": "A__state_cooling__building_train_1__fairbanks_1",
+      "stage": "A",
+      "start_timestamp_policy": "Use the timestamp already stored in each scenario config.gin; never override it.",
+      "steps": 864,
+      "weather": "fairbanks_1"
+    },
+    {
+      "building": "building_train_1",
+      "case": "building_train_1/fairbanks_1",
+      "config": "smart_buildings/training_scenarios/building_train_1/fairbanks_1/config.gin",
+      "config_dependencies": [
+        {
+          "path": "smart_buildings/training_scenarios/building_train_1/fairbanks_1/config.gin",
+          "sha256": "81f3fbcd5657e7afe2eb098a340334c667a77c1aa188b158a64ec9fb9d36d9d3"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_1/fairbanks_1/floor_plan.npy",
+          "sha256": "ca7b71a758dc30e61f8034260106b0bb18965302427693249bde2bba376d01b3"
+        },
+        {
+          "path": "smart_buildings/weather/csv/fairbanks.csv",
+          "sha256": "6afb9c6c2aabc35734e9399982699c4aa6e2db9a509fd8a274014cff84ec9d46"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_1/fairbanks_1/zone_map.npy",
+          "sha256": "985efc96044283a32c80af32580d4c3f0669eb279a4c8250bfc30b57cd6ec7e3"
+        }
+      ],
+      "expected_default_start_timestamp": "2023-01-01 06:00",
+      "method": "dual_hysteresis",
+      "method_sha256": "363294b082b8ff87cdc377d725abe239988477761bd27790ecff90cbe9ac3176",
+      "protocol_sha256": "2e558f506555e7f119f24cb21fbb87f0ab050d1ac03ba6a745e92861338c05db",
+      "random_seed": 20261205,
+      "role": "cold",
+      "run_id": "A__dual_hysteresis__building_train_1__fairbanks_1",
+      "stage": "A",
+      "start_timestamp_policy": "Use the timestamp already stored in each scenario config.gin; never override it.",
+      "steps": 864,
+      "weather": "fairbanks_1"
+    },
+    {
+      "building": "building_train_1",
+      "case": "building_train_1/fairbanks_1",
+      "config": "smart_buildings/training_scenarios/building_train_1/fairbanks_1/config.gin",
+      "config_dependencies": [
+        {
+          "path": "smart_buildings/training_scenarios/building_train_1/fairbanks_1/config.gin",
+          "sha256": "81f3fbcd5657e7afe2eb098a340334c667a77c1aa188b158a64ec9fb9d36d9d3"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_1/fairbanks_1/floor_plan.npy",
+          "sha256": "ca7b71a758dc30e61f8034260106b0bb18965302427693249bde2bba376d01b3"
+        },
+        {
+          "path": "smart_buildings/weather/csv/fairbanks.csv",
+          "sha256": "6afb9c6c2aabc35734e9399982699c4aa6e2db9a509fd8a274014cff84ec9d46"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_1/fairbanks_1/zone_map.npy",
+          "sha256": "985efc96044283a32c80af32580d4c3f0669eb279a4c8250bfc30b57cd6ec7e3"
+        }
+      ],
+      "expected_default_start_timestamp": "2023-01-01 06:00",
+      "method": "hourly_heatlearn",
+      "method_sha256": "363294b082b8ff87cdc377d725abe239988477761bd27790ecff90cbe9ac3176",
+      "protocol_sha256": "4bfaa059861a865d780dc3c32147b9a12423f1cba15edd719a9083e87385155b",
+      "random_seed": 20261205,
+      "role": "cold",
+      "run_id": "A__hourly_heatlearn__building_train_1__fairbanks_1",
+      "stage": "A",
+      "start_timestamp_policy": "Use the timestamp already stored in each scenario config.gin; never override it.",
+      "steps": 864,
+      "weather": "fairbanks_1"
+    },
+    {
+      "building": "building_train_1",
+      "case": "building_train_1/fairbanks_1",
+      "config": "smart_buildings/training_scenarios/building_train_1/fairbanks_1/config.gin",
+      "config_dependencies": [
+        {
+          "path": "smart_buildings/training_scenarios/building_train_1/fairbanks_1/config.gin",
+          "sha256": "81f3fbcd5657e7afe2eb098a340334c667a77c1aa188b158a64ec9fb9d36d9d3"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_1/fairbanks_1/floor_plan.npy",
+          "sha256": "ca7b71a758dc30e61f8034260106b0bb18965302427693249bde2bba376d01b3"
+        },
+        {
+          "path": "smart_buildings/weather/csv/fairbanks.csv",
+          "sha256": "6afb9c6c2aabc35734e9399982699c4aa6e2db9a509fd8a274014cff84ec9d46"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_1/fairbanks_1/zone_map.npy",
+          "sha256": "985efc96044283a32c80af32580d4c3f0669eb279a4c8250bfc30b57cd6ec7e3"
+        }
+      ],
+      "expected_default_start_timestamp": "2023-01-01 06:00",
+      "method": "joint_economizer",
+      "method_sha256": "363294b082b8ff87cdc377d725abe239988477761bd27790ecff90cbe9ac3176",
+      "protocol_sha256": "2991445bbfe24f31e76db8c7dc7e995f5875a1925bbf7e3c4475f924e002ed42",
+      "random_seed": 20261205,
+      "role": "cold",
+      "run_id": "A__joint_economizer__building_train_1__fairbanks_1",
+      "stage": "A",
+      "start_timestamp_policy": "Use the timestamp already stored in each scenario config.gin; never override it.",
+      "steps": 864,
+      "weather": "fairbanks_1"
+    },
+    {
+      "building": "building_train_1",
+      "case": "building_train_1/phoenix_5",
+      "config": "smart_buildings/training_scenarios/building_train_1/phoenix_5/config.gin",
+      "config_dependencies": [
+        {
+          "path": "smart_buildings/training_scenarios/building_train_1/phoenix_5/config.gin",
+          "sha256": "1c9d3e36b0cd5604995fa3a37281b59e653626d3b16638c27056f4d854d06283"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_1/phoenix_5/floor_plan.npy",
+          "sha256": "ca7b71a758dc30e61f8034260106b0bb18965302427693249bde2bba376d01b3"
+        },
+        {
+          "path": "smart_buildings/weather/csv/phoenix.csv",
+          "sha256": "49823d1b405ee604cb84a3f158f8ef1d9e5b1107a27d7e2426a17f960ce36f79"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_1/phoenix_5/zone_map.npy",
+          "sha256": "985efc96044283a32c80af32580d4c3f0669eb279a4c8250bfc30b57cd6ec7e3"
+        }
+      ],
+      "expected_default_start_timestamp": "2023-07-16 06:00",
+      "method": "rule_v2",
+      "method_sha256": "363294b082b8ff87cdc377d725abe239988477761bd27790ecff90cbe9ac3176",
+      "protocol_sha256": "a9a7da6cb9886564cad28c79c192380a4a519a84ad7bb185130c7cfff4955735",
+      "random_seed": 20261205,
+      "role": "hot_dry",
+      "run_id": "A__rule_v2__building_train_1__phoenix_5",
+      "stage": "A",
+      "start_timestamp_policy": "Use the timestamp already stored in each scenario config.gin; never override it.",
+      "steps": 864,
+      "weather": "phoenix_5"
+    },
+    {
+      "building": "building_train_1",
+      "case": "building_train_1/phoenix_5",
+      "config": "smart_buildings/training_scenarios/building_train_1/phoenix_5/config.gin",
+      "config_dependencies": [
+        {
+          "path": "smart_buildings/training_scenarios/building_train_1/phoenix_5/config.gin",
+          "sha256": "1c9d3e36b0cd5604995fa3a37281b59e653626d3b16638c27056f4d854d06283"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_1/phoenix_5/floor_plan.npy",
+          "sha256": "ca7b71a758dc30e61f8034260106b0bb18965302427693249bde2bba376d01b3"
+        },
+        {
+          "path": "smart_buildings/weather/csv/phoenix.csv",
+          "sha256": "49823d1b405ee604cb84a3f158f8ef1d9e5b1107a27d7e2426a17f960ce36f79"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_1/phoenix_5/zone_map.npy",
+          "sha256": "985efc96044283a32c80af32580d4c3f0669eb279a4c8250bfc30b57cd6ec7e3"
+        }
+      ],
+      "expected_default_start_timestamp": "2023-07-16 06:00",
+      "method": "pressure_v4",
+      "method_sha256": "363294b082b8ff87cdc377d725abe239988477761bd27790ecff90cbe9ac3176",
+      "protocol_sha256": "bb3802a165fca45e29195311d23ee1665c698c59b304b6f9a8b46c2c66aeff5a",
+      "random_seed": 20261205,
+      "role": "hot_dry",
+      "run_id": "A__pressure_v4__building_train_1__phoenix_5",
+      "stage": "A",
+      "start_timestamp_policy": "Use the timestamp already stored in each scenario config.gin; never override it.",
+      "steps": 864,
+      "weather": "phoenix_5"
+    },
+    {
+      "building": "building_train_1",
+      "case": "building_train_1/phoenix_5",
+      "config": "smart_buildings/training_scenarios/building_train_1/phoenix_5/config.gin",
+      "config_dependencies": [
+        {
+          "path": "smart_buildings/training_scenarios/building_train_1/phoenix_5/config.gin",
+          "sha256": "1c9d3e36b0cd5604995fa3a37281b59e653626d3b16638c27056f4d854d06283"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_1/phoenix_5/floor_plan.npy",
+          "sha256": "ca7b71a758dc30e61f8034260106b0bb18965302427693249bde2bba376d01b3"
+        },
+        {
+          "path": "smart_buildings/weather/csv/phoenix.csv",
+          "sha256": "49823d1b405ee604cb84a3f158f8ef1d9e5b1107a27d7e2426a17f960ce36f79"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_1/phoenix_5/zone_map.npy",
+          "sha256": "985efc96044283a32c80af32580d4c3f0669eb279a4c8250bfc30b57cd6ec7e3"
+        }
+      ],
+      "expected_default_start_timestamp": "2023-07-16 06:00",
+      "method": "adaptive_mpc",
+      "method_sha256": "363294b082b8ff87cdc377d725abe239988477761bd27790ecff90cbe9ac3176",
+      "protocol_sha256": "8d78a396cde3e729853d89b501c24ffd77296a518dd73374be54335fd440cca6",
+      "random_seed": 20261205,
+      "role": "hot_dry",
+      "run_id": "A__adaptive_mpc__building_train_1__phoenix_5",
+      "stage": "A",
+      "start_timestamp_policy": "Use the timestamp already stored in each scenario config.gin; never override it.",
+      "steps": 864,
+      "weather": "phoenix_5"
+    },
+    {
+      "building": "building_train_1",
+      "case": "building_train_1/phoenix_5",
+      "config": "smart_buildings/training_scenarios/building_train_1/phoenix_5/config.gin",
+      "config_dependencies": [
+        {
+          "path": "smart_buildings/training_scenarios/building_train_1/phoenix_5/config.gin",
+          "sha256": "1c9d3e36b0cd5604995fa3a37281b59e653626d3b16638c27056f4d854d06283"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_1/phoenix_5/floor_plan.npy",
+          "sha256": "ca7b71a758dc30e61f8034260106b0bb18965302427693249bde2bba376d01b3"
+        },
+        {
+          "path": "smart_buildings/weather/csv/phoenix.csv",
+          "sha256": "49823d1b405ee604cb84a3f158f8ef1d9e5b1107a27d7e2426a17f960ce36f79"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_1/phoenix_5/zone_map.npy",
+          "sha256": "985efc96044283a32c80af32580d4c3f0669eb279a4c8250bfc30b57cd6ec7e3"
+        }
+      ],
+      "expected_default_start_timestamp": "2023-07-16 06:00",
+      "method": "thermal_interval_tuned",
+      "method_sha256": "363294b082b8ff87cdc377d725abe239988477761bd27790ecff90cbe9ac3176",
+      "protocol_sha256": "0236d57444195f16659f405c5ea2cb8fd22af88749c62dbbe6eca028fa775bc4",
+      "random_seed": 20261205,
+      "role": "hot_dry",
+      "run_id": "A__thermal_interval_tuned__building_train_1__phoenix_5",
+      "stage": "A",
+      "start_timestamp_policy": "Use the timestamp already stored in each scenario config.gin; never override it.",
+      "steps": 864,
+      "weather": "phoenix_5"
+    },
+    {
+      "building": "building_train_1",
+      "case": "building_train_1/phoenix_5",
+      "config": "smart_buildings/training_scenarios/building_train_1/phoenix_5/config.gin",
+      "config_dependencies": [
+        {
+          "path": "smart_buildings/training_scenarios/building_train_1/phoenix_5/config.gin",
+          "sha256": "1c9d3e36b0cd5604995fa3a37281b59e653626d3b16638c27056f4d854d06283"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_1/phoenix_5/floor_plan.npy",
+          "sha256": "ca7b71a758dc30e61f8034260106b0bb18965302427693249bde2bba376d01b3"
+        },
+        {
+          "path": "smart_buildings/weather/csv/phoenix.csv",
+          "sha256": "49823d1b405ee604cb84a3f158f8ef1d9e5b1107a27d7e2426a17f960ce36f79"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_1/phoenix_5/zone_map.npy",
+          "sha256": "985efc96044283a32c80af32580d4c3f0669eb279a4c8250bfc30b57cd6ec7e3"
+        }
+      ],
+      "expected_default_start_timestamp": "2023-07-16 06:00",
+      "method": "state_cooling",
+      "method_sha256": "363294b082b8ff87cdc377d725abe239988477761bd27790ecff90cbe9ac3176",
+      "protocol_sha256": "94126e50c5f8de1160733f7b126611f033ed39a9217817b808929456231e8cd5",
+      "random_seed": 20261205,
+      "role": "hot_dry",
+      "run_id": "A__state_cooling__building_train_1__phoenix_5",
+      "stage": "A",
+      "start_timestamp_policy": "Use the timestamp already stored in each scenario config.gin; never override it.",
+      "steps": 864,
+      "weather": "phoenix_5"
+    },
+    {
+      "building": "building_train_1",
+      "case": "building_train_1/phoenix_5",
+      "config": "smart_buildings/training_scenarios/building_train_1/phoenix_5/config.gin",
+      "config_dependencies": [
+        {
+          "path": "smart_buildings/training_scenarios/building_train_1/phoenix_5/config.gin",
+          "sha256": "1c9d3e36b0cd5604995fa3a37281b59e653626d3b16638c27056f4d854d06283"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_1/phoenix_5/floor_plan.npy",
+          "sha256": "ca7b71a758dc30e61f8034260106b0bb18965302427693249bde2bba376d01b3"
+        },
+        {
+          "path": "smart_buildings/weather/csv/phoenix.csv",
+          "sha256": "49823d1b405ee604cb84a3f158f8ef1d9e5b1107a27d7e2426a17f960ce36f79"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_1/phoenix_5/zone_map.npy",
+          "sha256": "985efc96044283a32c80af32580d4c3f0669eb279a4c8250bfc30b57cd6ec7e3"
+        }
+      ],
+      "expected_default_start_timestamp": "2023-07-16 06:00",
+      "method": "dual_hysteresis",
+      "method_sha256": "363294b082b8ff87cdc377d725abe239988477761bd27790ecff90cbe9ac3176",
+      "protocol_sha256": "3aeae4c40418ce54352fa9c2f6762d9933271036f3c2959c0ce0cd523c57b195",
+      "random_seed": 20261205,
+      "role": "hot_dry",
+      "run_id": "A__dual_hysteresis__building_train_1__phoenix_5",
+      "stage": "A",
+      "start_timestamp_policy": "Use the timestamp already stored in each scenario config.gin; never override it.",
+      "steps": 864,
+      "weather": "phoenix_5"
+    },
+    {
+      "building": "building_train_1",
+      "case": "building_train_1/phoenix_5",
+      "config": "smart_buildings/training_scenarios/building_train_1/phoenix_5/config.gin",
+      "config_dependencies": [
+        {
+          "path": "smart_buildings/training_scenarios/building_train_1/phoenix_5/config.gin",
+          "sha256": "1c9d3e36b0cd5604995fa3a37281b59e653626d3b16638c27056f4d854d06283"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_1/phoenix_5/floor_plan.npy",
+          "sha256": "ca7b71a758dc30e61f8034260106b0bb18965302427693249bde2bba376d01b3"
+        },
+        {
+          "path": "smart_buildings/weather/csv/phoenix.csv",
+          "sha256": "49823d1b405ee604cb84a3f158f8ef1d9e5b1107a27d7e2426a17f960ce36f79"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_1/phoenix_5/zone_map.npy",
+          "sha256": "985efc96044283a32c80af32580d4c3f0669eb279a4c8250bfc30b57cd6ec7e3"
+        }
+      ],
+      "expected_default_start_timestamp": "2023-07-16 06:00",
+      "method": "hourly_heatlearn",
+      "method_sha256": "363294b082b8ff87cdc377d725abe239988477761bd27790ecff90cbe9ac3176",
+      "protocol_sha256": "e814cacf9189666c84b83d83af7b18bb95e3eef5070be2d5da811e94778179cf",
+      "random_seed": 20261205,
+      "role": "hot_dry",
+      "run_id": "A__hourly_heatlearn__building_train_1__phoenix_5",
+      "stage": "A",
+      "start_timestamp_policy": "Use the timestamp already stored in each scenario config.gin; never override it.",
+      "steps": 864,
+      "weather": "phoenix_5"
+    },
+    {
+      "building": "building_train_1",
+      "case": "building_train_1/phoenix_5",
+      "config": "smart_buildings/training_scenarios/building_train_1/phoenix_5/config.gin",
+      "config_dependencies": [
+        {
+          "path": "smart_buildings/training_scenarios/building_train_1/phoenix_5/config.gin",
+          "sha256": "1c9d3e36b0cd5604995fa3a37281b59e653626d3b16638c27056f4d854d06283"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_1/phoenix_5/floor_plan.npy",
+          "sha256": "ca7b71a758dc30e61f8034260106b0bb18965302427693249bde2bba376d01b3"
+        },
+        {
+          "path": "smart_buildings/weather/csv/phoenix.csv",
+          "sha256": "49823d1b405ee604cb84a3f158f8ef1d9e5b1107a27d7e2426a17f960ce36f79"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_1/phoenix_5/zone_map.npy",
+          "sha256": "985efc96044283a32c80af32580d4c3f0669eb279a4c8250bfc30b57cd6ec7e3"
+        }
+      ],
+      "expected_default_start_timestamp": "2023-07-16 06:00",
+      "method": "joint_economizer",
+      "method_sha256": "363294b082b8ff87cdc377d725abe239988477761bd27790ecff90cbe9ac3176",
+      "protocol_sha256": "d6fd7223a03b4eaf67ccc0a04bd0c9ef126af24c650f5ff159ef78c417fb79db",
+      "random_seed": 20261205,
+      "role": "hot_dry",
+      "run_id": "A__joint_economizer__building_train_1__phoenix_5",
+      "stage": "A",
+      "start_timestamp_policy": "Use the timestamp already stored in each scenario config.gin; never override it.",
+      "steps": 864,
+      "weather": "phoenix_5"
+    },
+    {
+      "building": "building_train_2",
+      "case": "building_train_2/denver_8",
+      "config": "smart_buildings/training_scenarios/building_train_2/denver_8/config.gin",
+      "config_dependencies": [
+        {
+          "path": "smart_buildings/training_scenarios/building_train_2/denver_8/config.gin",
+          "sha256": "d5ccca10bcd203468393017e839a4fc9570b7297fbad6b55dc3a0d94663d3d04"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_2/denver_8/floor_plan.npy",
+          "sha256": "c5ad1d2e5add3675587481a45533de0b46ef51cf50f0230b483baea377786d3e"
+        },
+        {
+          "path": "smart_buildings/weather/csv/denver.csv",
+          "sha256": "07cfd7c330d2121b6c91c863d5d62236e42834c2f0cd7443c5d7ec10093b3b86"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_2/denver_8/zone_map.npy",
+          "sha256": "888a5cb6077bc048e1460565b33b25b7cc959aec30899930271845833b37f1c8"
+        }
+      ],
+      "expected_default_start_timestamp": "2023-11-05 06:00",
+      "method": "rule_v2",
+      "method_sha256": "363294b082b8ff87cdc377d725abe239988477761bd27790ecff90cbe9ac3176",
+      "protocol_sha256": "af26f41664ddd2ff65c8172a2e6c47fc6f6f4e6b720a3b148eeaae209d1a60c4",
+      "random_seed": 20261205,
+      "role": "intermediate_conditions",
+      "run_id": "A__rule_v2__building_train_2__denver_8",
+      "stage": "A",
+      "start_timestamp_policy": "Use the timestamp already stored in each scenario config.gin; never override it.",
+      "steps": 864,
+      "weather": "denver_8"
+    },
+    {
+      "building": "building_train_2",
+      "case": "building_train_2/denver_8",
+      "config": "smart_buildings/training_scenarios/building_train_2/denver_8/config.gin",
+      "config_dependencies": [
+        {
+          "path": "smart_buildings/training_scenarios/building_train_2/denver_8/config.gin",
+          "sha256": "d5ccca10bcd203468393017e839a4fc9570b7297fbad6b55dc3a0d94663d3d04"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_2/denver_8/floor_plan.npy",
+          "sha256": "c5ad1d2e5add3675587481a45533de0b46ef51cf50f0230b483baea377786d3e"
+        },
+        {
+          "path": "smart_buildings/weather/csv/denver.csv",
+          "sha256": "07cfd7c330d2121b6c91c863d5d62236e42834c2f0cd7443c5d7ec10093b3b86"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_2/denver_8/zone_map.npy",
+          "sha256": "888a5cb6077bc048e1460565b33b25b7cc959aec30899930271845833b37f1c8"
+        }
+      ],
+      "expected_default_start_timestamp": "2023-11-05 06:00",
+      "method": "pressure_v4",
+      "method_sha256": "363294b082b8ff87cdc377d725abe239988477761bd27790ecff90cbe9ac3176",
+      "protocol_sha256": "644e9655d47899a3312a812d495845bc9618f1e6a3f7786e475f4e689355f7b5",
+      "random_seed": 20261205,
+      "role": "intermediate_conditions",
+      "run_id": "A__pressure_v4__building_train_2__denver_8",
+      "stage": "A",
+      "start_timestamp_policy": "Use the timestamp already stored in each scenario config.gin; never override it.",
+      "steps": 864,
+      "weather": "denver_8"
+    },
+    {
+      "building": "building_train_2",
+      "case": "building_train_2/denver_8",
+      "config": "smart_buildings/training_scenarios/building_train_2/denver_8/config.gin",
+      "config_dependencies": [
+        {
+          "path": "smart_buildings/training_scenarios/building_train_2/denver_8/config.gin",
+          "sha256": "d5ccca10bcd203468393017e839a4fc9570b7297fbad6b55dc3a0d94663d3d04"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_2/denver_8/floor_plan.npy",
+          "sha256": "c5ad1d2e5add3675587481a45533de0b46ef51cf50f0230b483baea377786d3e"
+        },
+        {
+          "path": "smart_buildings/weather/csv/denver.csv",
+          "sha256": "07cfd7c330d2121b6c91c863d5d62236e42834c2f0cd7443c5d7ec10093b3b86"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_2/denver_8/zone_map.npy",
+          "sha256": "888a5cb6077bc048e1460565b33b25b7cc959aec30899930271845833b37f1c8"
+        }
+      ],
+      "expected_default_start_timestamp": "2023-11-05 06:00",
+      "method": "adaptive_mpc",
+      "method_sha256": "363294b082b8ff87cdc377d725abe239988477761bd27790ecff90cbe9ac3176",
+      "protocol_sha256": "e1b17ad99b2d1e0f2a85cecd64947d000eebf803f987d60e434aebb85fed0888",
+      "random_seed": 20261205,
+      "role": "intermediate_conditions",
+      "run_id": "A__adaptive_mpc__building_train_2__denver_8",
+      "stage": "A",
+      "start_timestamp_policy": "Use the timestamp already stored in each scenario config.gin; never override it.",
+      "steps": 864,
+      "weather": "denver_8"
+    },
+    {
+      "building": "building_train_2",
+      "case": "building_train_2/denver_8",
+      "config": "smart_buildings/training_scenarios/building_train_2/denver_8/config.gin",
+      "config_dependencies": [
+        {
+          "path": "smart_buildings/training_scenarios/building_train_2/denver_8/config.gin",
+          "sha256": "d5ccca10bcd203468393017e839a4fc9570b7297fbad6b55dc3a0d94663d3d04"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_2/denver_8/floor_plan.npy",
+          "sha256": "c5ad1d2e5add3675587481a45533de0b46ef51cf50f0230b483baea377786d3e"
+        },
+        {
+          "path": "smart_buildings/weather/csv/denver.csv",
+          "sha256": "07cfd7c330d2121b6c91c863d5d62236e42834c2f0cd7443c5d7ec10093b3b86"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_2/denver_8/zone_map.npy",
+          "sha256": "888a5cb6077bc048e1460565b33b25b7cc959aec30899930271845833b37f1c8"
+        }
+      ],
+      "expected_default_start_timestamp": "2023-11-05 06:00",
+      "method": "thermal_interval_tuned",
+      "method_sha256": "363294b082b8ff87cdc377d725abe239988477761bd27790ecff90cbe9ac3176",
+      "protocol_sha256": "e8c564733de3484ca666d2cd4179312a32da8a57f4b35e158770b7f0d472a1e6",
+      "random_seed": 20261205,
+      "role": "intermediate_conditions",
+      "run_id": "A__thermal_interval_tuned__building_train_2__denver_8",
+      "stage": "A",
+      "start_timestamp_policy": "Use the timestamp already stored in each scenario config.gin; never override it.",
+      "steps": 864,
+      "weather": "denver_8"
+    },
+    {
+      "building": "building_train_2",
+      "case": "building_train_2/denver_8",
+      "config": "smart_buildings/training_scenarios/building_train_2/denver_8/config.gin",
+      "config_dependencies": [
+        {
+          "path": "smart_buildings/training_scenarios/building_train_2/denver_8/config.gin",
+          "sha256": "d5ccca10bcd203468393017e839a4fc9570b7297fbad6b55dc3a0d94663d3d04"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_2/denver_8/floor_plan.npy",
+          "sha256": "c5ad1d2e5add3675587481a45533de0b46ef51cf50f0230b483baea377786d3e"
+        },
+        {
+          "path": "smart_buildings/weather/csv/denver.csv",
+          "sha256": "07cfd7c330d2121b6c91c863d5d62236e42834c2f0cd7443c5d7ec10093b3b86"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_2/denver_8/zone_map.npy",
+          "sha256": "888a5cb6077bc048e1460565b33b25b7cc959aec30899930271845833b37f1c8"
+        }
+      ],
+      "expected_default_start_timestamp": "2023-11-05 06:00",
+      "method": "state_cooling",
+      "method_sha256": "363294b082b8ff87cdc377d725abe239988477761bd27790ecff90cbe9ac3176",
+      "protocol_sha256": "4598f2ad6d7f6397b8b1526498cc6f0f0d57445850a55ca3982fbaf69c119579",
+      "random_seed": 20261205,
+      "role": "intermediate_conditions",
+      "run_id": "A__state_cooling__building_train_2__denver_8",
+      "stage": "A",
+      "start_timestamp_policy": "Use the timestamp already stored in each scenario config.gin; never override it.",
+      "steps": 864,
+      "weather": "denver_8"
+    },
+    {
+      "building": "building_train_2",
+      "case": "building_train_2/denver_8",
+      "config": "smart_buildings/training_scenarios/building_train_2/denver_8/config.gin",
+      "config_dependencies": [
+        {
+          "path": "smart_buildings/training_scenarios/building_train_2/denver_8/config.gin",
+          "sha256": "d5ccca10bcd203468393017e839a4fc9570b7297fbad6b55dc3a0d94663d3d04"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_2/denver_8/floor_plan.npy",
+          "sha256": "c5ad1d2e5add3675587481a45533de0b46ef51cf50f0230b483baea377786d3e"
+        },
+        {
+          "path": "smart_buildings/weather/csv/denver.csv",
+          "sha256": "07cfd7c330d2121b6c91c863d5d62236e42834c2f0cd7443c5d7ec10093b3b86"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_2/denver_8/zone_map.npy",
+          "sha256": "888a5cb6077bc048e1460565b33b25b7cc959aec30899930271845833b37f1c8"
+        }
+      ],
+      "expected_default_start_timestamp": "2023-11-05 06:00",
+      "method": "dual_hysteresis",
+      "method_sha256": "363294b082b8ff87cdc377d725abe239988477761bd27790ecff90cbe9ac3176",
+      "protocol_sha256": "9af865ed3bb8c892443675e5a06f7a3cc7fab859d7a49c1e15ffee8d91557179",
+      "random_seed": 20261205,
+      "role": "intermediate_conditions",
+      "run_id": "A__dual_hysteresis__building_train_2__denver_8",
+      "stage": "A",
+      "start_timestamp_policy": "Use the timestamp already stored in each scenario config.gin; never override it.",
+      "steps": 864,
+      "weather": "denver_8"
+    },
+    {
+      "building": "building_train_2",
+      "case": "building_train_2/denver_8",
+      "config": "smart_buildings/training_scenarios/building_train_2/denver_8/config.gin",
+      "config_dependencies": [
+        {
+          "path": "smart_buildings/training_scenarios/building_train_2/denver_8/config.gin",
+          "sha256": "d5ccca10bcd203468393017e839a4fc9570b7297fbad6b55dc3a0d94663d3d04"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_2/denver_8/floor_plan.npy",
+          "sha256": "c5ad1d2e5add3675587481a45533de0b46ef51cf50f0230b483baea377786d3e"
+        },
+        {
+          "path": "smart_buildings/weather/csv/denver.csv",
+          "sha256": "07cfd7c330d2121b6c91c863d5d62236e42834c2f0cd7443c5d7ec10093b3b86"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_2/denver_8/zone_map.npy",
+          "sha256": "888a5cb6077bc048e1460565b33b25b7cc959aec30899930271845833b37f1c8"
+        }
+      ],
+      "expected_default_start_timestamp": "2023-11-05 06:00",
+      "method": "hourly_heatlearn",
+      "method_sha256": "363294b082b8ff87cdc377d725abe239988477761bd27790ecff90cbe9ac3176",
+      "protocol_sha256": "a9ee4b4580043e436903145903688dbf885a1a90bcfa3806227bff929fc37d9a",
+      "random_seed": 20261205,
+      "role": "intermediate_conditions",
+      "run_id": "A__hourly_heatlearn__building_train_2__denver_8",
+      "stage": "A",
+      "start_timestamp_policy": "Use the timestamp already stored in each scenario config.gin; never override it.",
+      "steps": 864,
+      "weather": "denver_8"
+    },
+    {
+      "building": "building_train_2",
+      "case": "building_train_2/denver_8",
+      "config": "smart_buildings/training_scenarios/building_train_2/denver_8/config.gin",
+      "config_dependencies": [
+        {
+          "path": "smart_buildings/training_scenarios/building_train_2/denver_8/config.gin",
+          "sha256": "d5ccca10bcd203468393017e839a4fc9570b7297fbad6b55dc3a0d94663d3d04"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_2/denver_8/floor_plan.npy",
+          "sha256": "c5ad1d2e5add3675587481a45533de0b46ef51cf50f0230b483baea377786d3e"
+        },
+        {
+          "path": "smart_buildings/weather/csv/denver.csv",
+          "sha256": "07cfd7c330d2121b6c91c863d5d62236e42834c2f0cd7443c5d7ec10093b3b86"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_2/denver_8/zone_map.npy",
+          "sha256": "888a5cb6077bc048e1460565b33b25b7cc959aec30899930271845833b37f1c8"
+        }
+      ],
+      "expected_default_start_timestamp": "2023-11-05 06:00",
+      "method": "joint_economizer",
+      "method_sha256": "363294b082b8ff87cdc377d725abe239988477761bd27790ecff90cbe9ac3176",
+      "protocol_sha256": "e8a3ab7e89edec226e6809d55003a80be876a453a4e2e249eb301f44b723d25a",
+      "random_seed": 20261205,
+      "role": "intermediate_conditions",
+      "run_id": "A__joint_economizer__building_train_2__denver_8",
+      "stage": "A",
+      "start_timestamp_policy": "Use the timestamp already stored in each scenario config.gin; never override it.",
+      "steps": 864,
+      "weather": "denver_8"
+    },
+    {
+      "building": "building_train_2",
+      "case": "building_train_2/singapore_1",
+      "config": "smart_buildings/training_scenarios/building_train_2/singapore_1/config.gin",
+      "config_dependencies": [
+        {
+          "path": "smart_buildings/training_scenarios/building_train_2/singapore_1/config.gin",
+          "sha256": "a89f131416ddeffd8c001fc83a01737cef516df5a8c79294aad58f9c1f8f3200"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_2/singapore_1/floor_plan.npy",
+          "sha256": "c5ad1d2e5add3675587481a45533de0b46ef51cf50f0230b483baea377786d3e"
+        },
+        {
+          "path": "smart_buildings/weather/csv/singapore.csv",
+          "sha256": "8bd8a168ee194d70215c2969b90383692bae6ee19bec5da2ca605a71ef382a92"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_2/singapore_1/zone_map.npy",
+          "sha256": "888a5cb6077bc048e1460565b33b25b7cc959aec30899930271845833b37f1c8"
+        }
+      ],
+      "expected_default_start_timestamp": "2023-02-05 06:00",
+      "method": "rule_v2",
+      "method_sha256": "363294b082b8ff87cdc377d725abe239988477761bd27790ecff90cbe9ac3176",
+      "protocol_sha256": "782dca8fe1ab01070243a103034fdbac663b1712ff42d395e8c3eba974679543",
+      "random_seed": 20261205,
+      "role": "hot_humid",
+      "run_id": "A__rule_v2__building_train_2__singapore_1",
+      "stage": "A",
+      "start_timestamp_policy": "Use the timestamp already stored in each scenario config.gin; never override it.",
+      "steps": 864,
+      "weather": "singapore_1"
+    },
+    {
+      "building": "building_train_2",
+      "case": "building_train_2/singapore_1",
+      "config": "smart_buildings/training_scenarios/building_train_2/singapore_1/config.gin",
+      "config_dependencies": [
+        {
+          "path": "smart_buildings/training_scenarios/building_train_2/singapore_1/config.gin",
+          "sha256": "a89f131416ddeffd8c001fc83a01737cef516df5a8c79294aad58f9c1f8f3200"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_2/singapore_1/floor_plan.npy",
+          "sha256": "c5ad1d2e5add3675587481a45533de0b46ef51cf50f0230b483baea377786d3e"
+        },
+        {
+          "path": "smart_buildings/weather/csv/singapore.csv",
+          "sha256": "8bd8a168ee194d70215c2969b90383692bae6ee19bec5da2ca605a71ef382a92"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_2/singapore_1/zone_map.npy",
+          "sha256": "888a5cb6077bc048e1460565b33b25b7cc959aec30899930271845833b37f1c8"
+        }
+      ],
+      "expected_default_start_timestamp": "2023-02-05 06:00",
+      "method": "pressure_v4",
+      "method_sha256": "363294b082b8ff87cdc377d725abe239988477761bd27790ecff90cbe9ac3176",
+      "protocol_sha256": "cb722c505c16f3c3cbb6e97e9557860daee603e7ab1924902c154f6ecec0f710",
+      "random_seed": 20261205,
+      "role": "hot_humid",
+      "run_id": "A__pressure_v4__building_train_2__singapore_1",
+      "stage": "A",
+      "start_timestamp_policy": "Use the timestamp already stored in each scenario config.gin; never override it.",
+      "steps": 864,
+      "weather": "singapore_1"
+    },
+    {
+      "building": "building_train_2",
+      "case": "building_train_2/singapore_1",
+      "config": "smart_buildings/training_scenarios/building_train_2/singapore_1/config.gin",
+      "config_dependencies": [
+        {
+          "path": "smart_buildings/training_scenarios/building_train_2/singapore_1/config.gin",
+          "sha256": "a89f131416ddeffd8c001fc83a01737cef516df5a8c79294aad58f9c1f8f3200"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_2/singapore_1/floor_plan.npy",
+          "sha256": "c5ad1d2e5add3675587481a45533de0b46ef51cf50f0230b483baea377786d3e"
+        },
+        {
+          "path": "smart_buildings/weather/csv/singapore.csv",
+          "sha256": "8bd8a168ee194d70215c2969b90383692bae6ee19bec5da2ca605a71ef382a92"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_2/singapore_1/zone_map.npy",
+          "sha256": "888a5cb6077bc048e1460565b33b25b7cc959aec30899930271845833b37f1c8"
+        }
+      ],
+      "expected_default_start_timestamp": "2023-02-05 06:00",
+      "method": "adaptive_mpc",
+      "method_sha256": "363294b082b8ff87cdc377d725abe239988477761bd27790ecff90cbe9ac3176",
+      "protocol_sha256": "4808c819e62511ded1b5c32c2865faa41e6f9eab58131111cabd9e5e3d1b06d0",
+      "random_seed": 20261205,
+      "role": "hot_humid",
+      "run_id": "A__adaptive_mpc__building_train_2__singapore_1",
+      "stage": "A",
+      "start_timestamp_policy": "Use the timestamp already stored in each scenario config.gin; never override it.",
+      "steps": 864,
+      "weather": "singapore_1"
+    },
+    {
+      "building": "building_train_2",
+      "case": "building_train_2/singapore_1",
+      "config": "smart_buildings/training_scenarios/building_train_2/singapore_1/config.gin",
+      "config_dependencies": [
+        {
+          "path": "smart_buildings/training_scenarios/building_train_2/singapore_1/config.gin",
+          "sha256": "a89f131416ddeffd8c001fc83a01737cef516df5a8c79294aad58f9c1f8f3200"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_2/singapore_1/floor_plan.npy",
+          "sha256": "c5ad1d2e5add3675587481a45533de0b46ef51cf50f0230b483baea377786d3e"
+        },
+        {
+          "path": "smart_buildings/weather/csv/singapore.csv",
+          "sha256": "8bd8a168ee194d70215c2969b90383692bae6ee19bec5da2ca605a71ef382a92"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_2/singapore_1/zone_map.npy",
+          "sha256": "888a5cb6077bc048e1460565b33b25b7cc959aec30899930271845833b37f1c8"
+        }
+      ],
+      "expected_default_start_timestamp": "2023-02-05 06:00",
+      "method": "thermal_interval_tuned",
+      "method_sha256": "363294b082b8ff87cdc377d725abe239988477761bd27790ecff90cbe9ac3176",
+      "protocol_sha256": "26c6298627fea978511580645efd1d98d64bf6e5b9aedfb6494158e7db41a1dc",
+      "random_seed": 20261205,
+      "role": "hot_humid",
+      "run_id": "A__thermal_interval_tuned__building_train_2__singapore_1",
+      "stage": "A",
+      "start_timestamp_policy": "Use the timestamp already stored in each scenario config.gin; never override it.",
+      "steps": 864,
+      "weather": "singapore_1"
+    },
+    {
+      "building": "building_train_2",
+      "case": "building_train_2/singapore_1",
+      "config": "smart_buildings/training_scenarios/building_train_2/singapore_1/config.gin",
+      "config_dependencies": [
+        {
+          "path": "smart_buildings/training_scenarios/building_train_2/singapore_1/config.gin",
+          "sha256": "a89f131416ddeffd8c001fc83a01737cef516df5a8c79294aad58f9c1f8f3200"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_2/singapore_1/floor_plan.npy",
+          "sha256": "c5ad1d2e5add3675587481a45533de0b46ef51cf50f0230b483baea377786d3e"
+        },
+        {
+          "path": "smart_buildings/weather/csv/singapore.csv",
+          "sha256": "8bd8a168ee194d70215c2969b90383692bae6ee19bec5da2ca605a71ef382a92"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_2/singapore_1/zone_map.npy",
+          "sha256": "888a5cb6077bc048e1460565b33b25b7cc959aec30899930271845833b37f1c8"
+        }
+      ],
+      "expected_default_start_timestamp": "2023-02-05 06:00",
+      "method": "state_cooling",
+      "method_sha256": "363294b082b8ff87cdc377d725abe239988477761bd27790ecff90cbe9ac3176",
+      "protocol_sha256": "fb29651aac1eff0d24ff33c5b1c10e5cd94ef9e50a1896ecb17008a9bb017e2d",
+      "random_seed": 20261205,
+      "role": "hot_humid",
+      "run_id": "A__state_cooling__building_train_2__singapore_1",
+      "stage": "A",
+      "start_timestamp_policy": "Use the timestamp already stored in each scenario config.gin; never override it.",
+      "steps": 864,
+      "weather": "singapore_1"
+    },
+    {
+      "building": "building_train_2",
+      "case": "building_train_2/singapore_1",
+      "config": "smart_buildings/training_scenarios/building_train_2/singapore_1/config.gin",
+      "config_dependencies": [
+        {
+          "path": "smart_buildings/training_scenarios/building_train_2/singapore_1/config.gin",
+          "sha256": "a89f131416ddeffd8c001fc83a01737cef516df5a8c79294aad58f9c1f8f3200"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_2/singapore_1/floor_plan.npy",
+          "sha256": "c5ad1d2e5add3675587481a45533de0b46ef51cf50f0230b483baea377786d3e"
+        },
+        {
+          "path": "smart_buildings/weather/csv/singapore.csv",
+          "sha256": "8bd8a168ee194d70215c2969b90383692bae6ee19bec5da2ca605a71ef382a92"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_2/singapore_1/zone_map.npy",
+          "sha256": "888a5cb6077bc048e1460565b33b25b7cc959aec30899930271845833b37f1c8"
+        }
+      ],
+      "expected_default_start_timestamp": "2023-02-05 06:00",
+      "method": "dual_hysteresis",
+      "method_sha256": "363294b082b8ff87cdc377d725abe239988477761bd27790ecff90cbe9ac3176",
+      "protocol_sha256": "d41ef765091ba3f6bee5fc8cccb5221544297141400d68a2b5749171b163c817",
+      "random_seed": 20261205,
+      "role": "hot_humid",
+      "run_id": "A__dual_hysteresis__building_train_2__singapore_1",
+      "stage": "A",
+      "start_timestamp_policy": "Use the timestamp already stored in each scenario config.gin; never override it.",
+      "steps": 864,
+      "weather": "singapore_1"
+    },
+    {
+      "building": "building_train_2",
+      "case": "building_train_2/singapore_1",
+      "config": "smart_buildings/training_scenarios/building_train_2/singapore_1/config.gin",
+      "config_dependencies": [
+        {
+          "path": "smart_buildings/training_scenarios/building_train_2/singapore_1/config.gin",
+          "sha256": "a89f131416ddeffd8c001fc83a01737cef516df5a8c79294aad58f9c1f8f3200"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_2/singapore_1/floor_plan.npy",
+          "sha256": "c5ad1d2e5add3675587481a45533de0b46ef51cf50f0230b483baea377786d3e"
+        },
+        {
+          "path": "smart_buildings/weather/csv/singapore.csv",
+          "sha256": "8bd8a168ee194d70215c2969b90383692bae6ee19bec5da2ca605a71ef382a92"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_2/singapore_1/zone_map.npy",
+          "sha256": "888a5cb6077bc048e1460565b33b25b7cc959aec30899930271845833b37f1c8"
+        }
+      ],
+      "expected_default_start_timestamp": "2023-02-05 06:00",
+      "method": "hourly_heatlearn",
+      "method_sha256": "363294b082b8ff87cdc377d725abe239988477761bd27790ecff90cbe9ac3176",
+      "protocol_sha256": "3397db890302f7b92b0d85dd69332845620871f512272297911b8bb077ec4ec0",
+      "random_seed": 20261205,
+      "role": "hot_humid",
+      "run_id": "A__hourly_heatlearn__building_train_2__singapore_1",
+      "stage": "A",
+      "start_timestamp_policy": "Use the timestamp already stored in each scenario config.gin; never override it.",
+      "steps": 864,
+      "weather": "singapore_1"
+    },
+    {
+      "building": "building_train_2",
+      "case": "building_train_2/singapore_1",
+      "config": "smart_buildings/training_scenarios/building_train_2/singapore_1/config.gin",
+      "config_dependencies": [
+        {
+          "path": "smart_buildings/training_scenarios/building_train_2/singapore_1/config.gin",
+          "sha256": "a89f131416ddeffd8c001fc83a01737cef516df5a8c79294aad58f9c1f8f3200"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_2/singapore_1/floor_plan.npy",
+          "sha256": "c5ad1d2e5add3675587481a45533de0b46ef51cf50f0230b483baea377786d3e"
+        },
+        {
+          "path": "smart_buildings/weather/csv/singapore.csv",
+          "sha256": "8bd8a168ee194d70215c2969b90383692bae6ee19bec5da2ca605a71ef382a92"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_2/singapore_1/zone_map.npy",
+          "sha256": "888a5cb6077bc048e1460565b33b25b7cc959aec30899930271845833b37f1c8"
+        }
+      ],
+      "expected_default_start_timestamp": "2023-02-05 06:00",
+      "method": "joint_economizer",
+      "method_sha256": "363294b082b8ff87cdc377d725abe239988477761bd27790ecff90cbe9ac3176",
+      "protocol_sha256": "7fcca875d195ce39aa4561c615129f95df87207a0d71a2cf005b7eaf015d8af5",
+      "random_seed": 20261205,
+      "role": "hot_humid",
+      "run_id": "A__joint_economizer__building_train_2__singapore_1",
+      "stage": "A",
+      "start_timestamp_policy": "Use the timestamp already stored in each scenario config.gin; never override it.",
+      "steps": 864,
+      "weather": "singapore_1"
+    },
+    {
+      "building": "building_train_4",
+      "case": "building_train_4/fairbanks_4",
+      "config": "smart_buildings/training_scenarios/building_train_4/fairbanks_4/config.gin",
+      "config_dependencies": [
+        {
+          "path": "smart_buildings/training_scenarios/building_train_4/fairbanks_4/config.gin",
+          "sha256": "416555dc562bfb7e8d2d599fb953780d1ef8a29c7795668a180b869dda0468e0"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_4/fairbanks_4/floor_plan.npy",
+          "sha256": "be2f99a922c984593abdf502661c40216f6468f5fc6db81870a72b2355bc3b4d"
+        },
+        {
+          "path": "smart_buildings/weather/csv/fairbanks.csv",
+          "sha256": "6afb9c6c2aabc35734e9399982699c4aa6e2db9a509fd8a274014cff84ec9d46"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_4/fairbanks_4/zone_map.npy",
+          "sha256": "04eab637a71db1241e199af4d567fcc544e753811e8118ba97eec3c1df6ed45c"
+        }
+      ],
+      "expected_default_start_timestamp": "2023-05-07 06:00",
+      "method": "thermal_interval_tuned",
+      "method_sha256": "363294b082b8ff87cdc377d725abe239988477761bd27790ecff90cbe9ac3176",
+      "protocol_sha256": "d779e8b9c6cf0f0cc41810783b2fff356bb4d19b97947d9e4b26e5158b1670d0",
+      "random_seed": 20261205,
+      "role": "extended_check_historical_exposure",
+      "run_id": "B__thermal_interval_tuned__building_train_4__fairbanks_4",
+      "stage": "B",
+      "start_timestamp_policy": "Use the timestamp already stored in each scenario config.gin; never override it.",
+      "steps": 2016,
+      "weather": "fairbanks_4"
+    },
+    {
+      "building": "building_train_4",
+      "case": "building_train_4/fairbanks_4",
+      "config": "smart_buildings/training_scenarios/building_train_4/fairbanks_4/config.gin",
+      "config_dependencies": [
+        {
+          "path": "smart_buildings/training_scenarios/building_train_4/fairbanks_4/config.gin",
+          "sha256": "416555dc562bfb7e8d2d599fb953780d1ef8a29c7795668a180b869dda0468e0"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_4/fairbanks_4/floor_plan.npy",
+          "sha256": "be2f99a922c984593abdf502661c40216f6468f5fc6db81870a72b2355bc3b4d"
+        },
+        {
+          "path": "smart_buildings/weather/csv/fairbanks.csv",
+          "sha256": "6afb9c6c2aabc35734e9399982699c4aa6e2db9a509fd8a274014cff84ec9d46"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_4/fairbanks_4/zone_map.npy",
+          "sha256": "04eab637a71db1241e199af4d567fcc544e753811e8118ba97eec3c1df6ed45c"
+        }
+      ],
+      "expected_default_start_timestamp": "2023-05-07 06:00",
+      "method": "hourly_heatlearn",
+      "method_sha256": "363294b082b8ff87cdc377d725abe239988477761bd27790ecff90cbe9ac3176",
+      "protocol_sha256": "9c989b67d6b63c004b390d5e4b05cb517c1e486d1505bf58b65c8f107dfa2759",
+      "random_seed": 20261205,
+      "role": "extended_check_historical_exposure",
+      "run_id": "B__hourly_heatlearn__building_train_4__fairbanks_4",
+      "stage": "B",
+      "start_timestamp_policy": "Use the timestamp already stored in each scenario config.gin; never override it.",
+      "steps": 2016,
+      "weather": "fairbanks_4"
+    },
+    {
+      "building": "building_train_4",
+      "case": "building_train_4/fairbanks_4",
+      "config": "smart_buildings/training_scenarios/building_train_4/fairbanks_4/config.gin",
+      "config_dependencies": [
+        {
+          "path": "smart_buildings/training_scenarios/building_train_4/fairbanks_4/config.gin",
+          "sha256": "416555dc562bfb7e8d2d599fb953780d1ef8a29c7795668a180b869dda0468e0"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_4/fairbanks_4/floor_plan.npy",
+          "sha256": "be2f99a922c984593abdf502661c40216f6468f5fc6db81870a72b2355bc3b4d"
+        },
+        {
+          "path": "smart_buildings/weather/csv/fairbanks.csv",
+          "sha256": "6afb9c6c2aabc35734e9399982699c4aa6e2db9a509fd8a274014cff84ec9d46"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_4/fairbanks_4/zone_map.npy",
+          "sha256": "04eab637a71db1241e199af4d567fcc544e753811e8118ba97eec3c1df6ed45c"
+        }
+      ],
+      "expected_default_start_timestamp": "2023-05-07 06:00",
+      "method": "joint_economizer",
+      "method_sha256": "363294b082b8ff87cdc377d725abe239988477761bd27790ecff90cbe9ac3176",
+      "protocol_sha256": "7198c36c050f198f48ff9d4eea125b3dcfe23709cec609c57d912e10954f63e2",
+      "random_seed": 20261205,
+      "role": "extended_check_historical_exposure",
+      "run_id": "B__joint_economizer__building_train_4__fairbanks_4",
+      "stage": "B",
+      "start_timestamp_policy": "Use the timestamp already stored in each scenario config.gin; never override it.",
+      "steps": 2016,
+      "weather": "fairbanks_4"
+    },
+    {
+      "building": "building_train_4",
+      "case": "building_train_4/phoenix_8",
+      "config": "smart_buildings/training_scenarios/building_train_4/phoenix_8/config.gin",
+      "config_dependencies": [
+        {
+          "path": "smart_buildings/training_scenarios/building_train_4/phoenix_8/config.gin",
+          "sha256": "52f2ce3b9f03ca66c806b78f3d2490c92214b15ff794891797d9d43ecc61f8f0"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_4/phoenix_8/floor_plan.npy",
+          "sha256": "be2f99a922c984593abdf502661c40216f6468f5fc6db81870a72b2355bc3b4d"
+        },
+        {
+          "path": "smart_buildings/weather/csv/phoenix.csv",
+          "sha256": "49823d1b405ee604cb84a3f158f8ef1d9e5b1107a27d7e2426a17f960ce36f79"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_4/phoenix_8/zone_map.npy",
+          "sha256": "04eab637a71db1241e199af4d567fcc544e753811e8118ba97eec3c1df6ed45c"
+        }
+      ],
+      "expected_default_start_timestamp": "2023-11-19 06:00",
+      "method": "thermal_interval_tuned",
+      "method_sha256": "363294b082b8ff87cdc377d725abe239988477761bd27790ecff90cbe9ac3176",
+      "protocol_sha256": "749f731064fbf31a13bc0c276983ec8e12d2c71293a4ca0b365d10b729ddff88",
+      "random_seed": 20261205,
+      "role": "extended_check_historical_exposure",
+      "run_id": "B__thermal_interval_tuned__building_train_4__phoenix_8",
+      "stage": "B",
+      "start_timestamp_policy": "Use the timestamp already stored in each scenario config.gin; never override it.",
+      "steps": 2016,
+      "weather": "phoenix_8"
+    },
+    {
+      "building": "building_train_4",
+      "case": "building_train_4/phoenix_8",
+      "config": "smart_buildings/training_scenarios/building_train_4/phoenix_8/config.gin",
+      "config_dependencies": [
+        {
+          "path": "smart_buildings/training_scenarios/building_train_4/phoenix_8/config.gin",
+          "sha256": "52f2ce3b9f03ca66c806b78f3d2490c92214b15ff794891797d9d43ecc61f8f0"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_4/phoenix_8/floor_plan.npy",
+          "sha256": "be2f99a922c984593abdf502661c40216f6468f5fc6db81870a72b2355bc3b4d"
+        },
+        {
+          "path": "smart_buildings/weather/csv/phoenix.csv",
+          "sha256": "49823d1b405ee604cb84a3f158f8ef1d9e5b1107a27d7e2426a17f960ce36f79"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_4/phoenix_8/zone_map.npy",
+          "sha256": "04eab637a71db1241e199af4d567fcc544e753811e8118ba97eec3c1df6ed45c"
+        }
+      ],
+      "expected_default_start_timestamp": "2023-11-19 06:00",
+      "method": "hourly_heatlearn",
+      "method_sha256": "363294b082b8ff87cdc377d725abe239988477761bd27790ecff90cbe9ac3176",
+      "protocol_sha256": "b4d68c0a272c7b46182054bafcb27fd3e8272885977ea236729141bc02ad3ccf",
+      "random_seed": 20261205,
+      "role": "extended_check_historical_exposure",
+      "run_id": "B__hourly_heatlearn__building_train_4__phoenix_8",
+      "stage": "B",
+      "start_timestamp_policy": "Use the timestamp already stored in each scenario config.gin; never override it.",
+      "steps": 2016,
+      "weather": "phoenix_8"
+    },
+    {
+      "building": "building_train_4",
+      "case": "building_train_4/phoenix_8",
+      "config": "smart_buildings/training_scenarios/building_train_4/phoenix_8/config.gin",
+      "config_dependencies": [
+        {
+          "path": "smart_buildings/training_scenarios/building_train_4/phoenix_8/config.gin",
+          "sha256": "52f2ce3b9f03ca66c806b78f3d2490c92214b15ff794891797d9d43ecc61f8f0"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_4/phoenix_8/floor_plan.npy",
+          "sha256": "be2f99a922c984593abdf502661c40216f6468f5fc6db81870a72b2355bc3b4d"
+        },
+        {
+          "path": "smart_buildings/weather/csv/phoenix.csv",
+          "sha256": "49823d1b405ee604cb84a3f158f8ef1d9e5b1107a27d7e2426a17f960ce36f79"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_4/phoenix_8/zone_map.npy",
+          "sha256": "04eab637a71db1241e199af4d567fcc544e753811e8118ba97eec3c1df6ed45c"
+        }
+      ],
+      "expected_default_start_timestamp": "2023-11-19 06:00",
+      "method": "joint_economizer",
+      "method_sha256": "363294b082b8ff87cdc377d725abe239988477761bd27790ecff90cbe9ac3176",
+      "protocol_sha256": "7264f3c8ab2073cb440c856b032af7083f99b6c64022254029853daf7e0eed69",
+      "random_seed": 20261205,
+      "role": "extended_check_historical_exposure",
+      "run_id": "B__joint_economizer__building_train_4__phoenix_8",
+      "stage": "B",
+      "start_timestamp_policy": "Use the timestamp already stored in each scenario config.gin; never override it.",
+      "steps": 2016,
+      "weather": "phoenix_8"
+    },
+    {
+      "building": "building_train_7",
+      "case": "building_train_7/fairbanks_7",
+      "config": "smart_buildings/training_scenarios/building_train_7/fairbanks_7/config.gin",
+      "config_dependencies": [
+        {
+          "path": "smart_buildings/training_scenarios/building_train_7/fairbanks_7/config.gin",
+          "sha256": "7d25f0c67048de3919d83202c21ce677ad07412e1d25f0854d77961b74626bca"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_7/fairbanks_7/floor_plan.npy",
+          "sha256": "9c7fe4e658b4d441397531da7a27dfdcf2b7d134be3328700bf0535315f90e7f"
+        },
+        {
+          "path": "smart_buildings/weather/csv/fairbanks.csv",
+          "sha256": "6afb9c6c2aabc35734e9399982699c4aa6e2db9a509fd8a274014cff84ec9d46"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_7/fairbanks_7/zone_map.npy",
+          "sha256": "adceed60263993cfabe4eb98b71c2647d1ec9ad3e7b759e9be0494c31b45266b"
+        }
+      ],
+      "expected_default_start_timestamp": "2023-09-10 06:00",
+      "method": "thermal_interval_tuned",
+      "method_sha256": "363294b082b8ff87cdc377d725abe239988477761bd27790ecff90cbe9ac3176",
+      "protocol_sha256": "8d09946f6d51874cd33a4eec83dbe6f58f80674d7ac99eb0de8c629d92c7b72b",
+      "random_seed": 20261205,
+      "role": "extended_check_historical_exposure",
+      "run_id": "B__thermal_interval_tuned__building_train_7__fairbanks_7",
+      "stage": "B",
+      "start_timestamp_policy": "Use the timestamp already stored in each scenario config.gin; never override it.",
+      "steps": 2016,
+      "weather": "fairbanks_7"
+    },
+    {
+      "building": "building_train_7",
+      "case": "building_train_7/fairbanks_7",
+      "config": "smart_buildings/training_scenarios/building_train_7/fairbanks_7/config.gin",
+      "config_dependencies": [
+        {
+          "path": "smart_buildings/training_scenarios/building_train_7/fairbanks_7/config.gin",
+          "sha256": "7d25f0c67048de3919d83202c21ce677ad07412e1d25f0854d77961b74626bca"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_7/fairbanks_7/floor_plan.npy",
+          "sha256": "9c7fe4e658b4d441397531da7a27dfdcf2b7d134be3328700bf0535315f90e7f"
+        },
+        {
+          "path": "smart_buildings/weather/csv/fairbanks.csv",
+          "sha256": "6afb9c6c2aabc35734e9399982699c4aa6e2db9a509fd8a274014cff84ec9d46"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_7/fairbanks_7/zone_map.npy",
+          "sha256": "adceed60263993cfabe4eb98b71c2647d1ec9ad3e7b759e9be0494c31b45266b"
+        }
+      ],
+      "expected_default_start_timestamp": "2023-09-10 06:00",
+      "method": "hourly_heatlearn",
+      "method_sha256": "363294b082b8ff87cdc377d725abe239988477761bd27790ecff90cbe9ac3176",
+      "protocol_sha256": "e7a6e6152751eb3e2c80f24eb8573507c60e2437f9b01e0de600aa233fb7445a",
+      "random_seed": 20261205,
+      "role": "extended_check_historical_exposure",
+      "run_id": "B__hourly_heatlearn__building_train_7__fairbanks_7",
+      "stage": "B",
+      "start_timestamp_policy": "Use the timestamp already stored in each scenario config.gin; never override it.",
+      "steps": 2016,
+      "weather": "fairbanks_7"
+    },
+    {
+      "building": "building_train_7",
+      "case": "building_train_7/fairbanks_7",
+      "config": "smart_buildings/training_scenarios/building_train_7/fairbanks_7/config.gin",
+      "config_dependencies": [
+        {
+          "path": "smart_buildings/training_scenarios/building_train_7/fairbanks_7/config.gin",
+          "sha256": "7d25f0c67048de3919d83202c21ce677ad07412e1d25f0854d77961b74626bca"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_7/fairbanks_7/floor_plan.npy",
+          "sha256": "9c7fe4e658b4d441397531da7a27dfdcf2b7d134be3328700bf0535315f90e7f"
+        },
+        {
+          "path": "smart_buildings/weather/csv/fairbanks.csv",
+          "sha256": "6afb9c6c2aabc35734e9399982699c4aa6e2db9a509fd8a274014cff84ec9d46"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_7/fairbanks_7/zone_map.npy",
+          "sha256": "adceed60263993cfabe4eb98b71c2647d1ec9ad3e7b759e9be0494c31b45266b"
+        }
+      ],
+      "expected_default_start_timestamp": "2023-09-10 06:00",
+      "method": "joint_economizer",
+      "method_sha256": "363294b082b8ff87cdc377d725abe239988477761bd27790ecff90cbe9ac3176",
+      "protocol_sha256": "67a84a18b7ada5a7972d8ca0705495835ed952fa61c7d6202b569dcbe0c28068",
+      "random_seed": 20261205,
+      "role": "extended_check_historical_exposure",
+      "run_id": "B__joint_economizer__building_train_7__fairbanks_7",
+      "stage": "B",
+      "start_timestamp_policy": "Use the timestamp already stored in each scenario config.gin; never override it.",
+      "steps": 2016,
+      "weather": "fairbanks_7"
+    },
+    {
+      "building": "building_train_7",
+      "case": "building_train_7/phoenix_3",
+      "config": "smart_buildings/training_scenarios/building_train_7/phoenix_3/config.gin",
+      "config_dependencies": [
+        {
+          "path": "smart_buildings/training_scenarios/building_train_7/phoenix_3/config.gin",
+          "sha256": "622f101bf5831db2d055a4dc7f58c18541638db73f29dda0b238401a044900ef"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_7/phoenix_3/floor_plan.npy",
+          "sha256": "9c7fe4e658b4d441397531da7a27dfdcf2b7d134be3328700bf0535315f90e7f"
+        },
+        {
+          "path": "smart_buildings/weather/csv/phoenix.csv",
+          "sha256": "49823d1b405ee604cb84a3f158f8ef1d9e5b1107a27d7e2426a17f960ce36f79"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_7/phoenix_3/zone_map.npy",
+          "sha256": "adceed60263993cfabe4eb98b71c2647d1ec9ad3e7b759e9be0494c31b45266b"
+        }
+      ],
+      "expected_default_start_timestamp": "2023-04-23 06:00",
+      "method": "thermal_interval_tuned",
+      "method_sha256": "363294b082b8ff87cdc377d725abe239988477761bd27790ecff90cbe9ac3176",
+      "protocol_sha256": "b14065b0c950c598d251968ef1efed2c3f8f21da9972d3be54fd512f097ff4d4",
+      "random_seed": 20261205,
+      "role": "extended_check_historical_exposure",
+      "run_id": "B__thermal_interval_tuned__building_train_7__phoenix_3",
+      "stage": "B",
+      "start_timestamp_policy": "Use the timestamp already stored in each scenario config.gin; never override it.",
+      "steps": 2016,
+      "weather": "phoenix_3"
+    },
+    {
+      "building": "building_train_7",
+      "case": "building_train_7/phoenix_3",
+      "config": "smart_buildings/training_scenarios/building_train_7/phoenix_3/config.gin",
+      "config_dependencies": [
+        {
+          "path": "smart_buildings/training_scenarios/building_train_7/phoenix_3/config.gin",
+          "sha256": "622f101bf5831db2d055a4dc7f58c18541638db73f29dda0b238401a044900ef"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_7/phoenix_3/floor_plan.npy",
+          "sha256": "9c7fe4e658b4d441397531da7a27dfdcf2b7d134be3328700bf0535315f90e7f"
+        },
+        {
+          "path": "smart_buildings/weather/csv/phoenix.csv",
+          "sha256": "49823d1b405ee604cb84a3f158f8ef1d9e5b1107a27d7e2426a17f960ce36f79"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_7/phoenix_3/zone_map.npy",
+          "sha256": "adceed60263993cfabe4eb98b71c2647d1ec9ad3e7b759e9be0494c31b45266b"
+        }
+      ],
+      "expected_default_start_timestamp": "2023-04-23 06:00",
+      "method": "hourly_heatlearn",
+      "method_sha256": "363294b082b8ff87cdc377d725abe239988477761bd27790ecff90cbe9ac3176",
+      "protocol_sha256": "c2d655bba5286dae732d364923b79ec69559f27c042637827f8e5014cca461c9",
+      "random_seed": 20261205,
+      "role": "extended_check_historical_exposure",
+      "run_id": "B__hourly_heatlearn__building_train_7__phoenix_3",
+      "stage": "B",
+      "start_timestamp_policy": "Use the timestamp already stored in each scenario config.gin; never override it.",
+      "steps": 2016,
+      "weather": "phoenix_3"
+    },
+    {
+      "building": "building_train_7",
+      "case": "building_train_7/phoenix_3",
+      "config": "smart_buildings/training_scenarios/building_train_7/phoenix_3/config.gin",
+      "config_dependencies": [
+        {
+          "path": "smart_buildings/training_scenarios/building_train_7/phoenix_3/config.gin",
+          "sha256": "622f101bf5831db2d055a4dc7f58c18541638db73f29dda0b238401a044900ef"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_7/phoenix_3/floor_plan.npy",
+          "sha256": "9c7fe4e658b4d441397531da7a27dfdcf2b7d134be3328700bf0535315f90e7f"
+        },
+        {
+          "path": "smart_buildings/weather/csv/phoenix.csv",
+          "sha256": "49823d1b405ee604cb84a3f158f8ef1d9e5b1107a27d7e2426a17f960ce36f79"
+        },
+        {
+          "path": "smart_buildings/training_scenarios/building_train_7/phoenix_3/zone_map.npy",
+          "sha256": "adceed60263993cfabe4eb98b71c2647d1ec9ad3e7b759e9be0494c31b45266b"
+        }
+      ],
+      "expected_default_start_timestamp": "2023-04-23 06:00",
+      "method": "joint_economizer",
+      "method_sha256": "363294b082b8ff87cdc377d725abe239988477761bd27790ecff90cbe9ac3176",
+      "protocol_sha256": "4e0537d8449b2fd5c3a309619f23b6aec2cd83ca9bca932ad57844e502977022",
+      "random_seed": 20261205,
+      "role": "extended_check_historical_exposure",
+      "run_id": "B__joint_economizer__building_train_7__phoenix_3",
+      "stage": "B",
+      "start_timestamp_policy": "Use the timestamp already stored in each scenario config.gin; never override it.",
+      "steps": 2016,
+      "weather": "phoenix_3"
+    }
+  ],
+  "plan": {
+    "baseline_method": "thermal_interval_tuned",
+    "benchmark_run_ids": [
+      "A__thermal_interval_tuned__building_train_1__fairbanks_1",
+      "A__joint_economizer__building_train_1__fairbanks_1",
+      "A__thermal_interval_tuned__building_train_1__phoenix_5",
+      "A__joint_economizer__building_train_1__phoenix_5"
+    ],
+    "created_local_date": "2026-12-05",
+    "expected_total_runs": 44,
+    "expected_total_steps": 51840,
+    "output_dir_template": "results/report_suite/runs/{run_id}/attempt-{attempt:03d}",
+    "policy_module": "smart_buildings/baselines/transfer_policy.py",
+    "random_seed": 20261205,
+    "randomness_policy": "Record the fixed Python/NumPy run seed and the stochastic-convection and occupancy seeds; do not alter scenario or simulator settings.",
+    "results_dir": "results/report_suite",
+    "schema_version": 1,
+    "stages": {
+      "A": {
+        "methods": [
+          "rule_v2",
+          "pressure_v4",
+          "adaptive_mpc",
+          "thermal_interval_tuned",
+          "state_cooling",
+          "dual_hysteresis",
+          "hourly_heatlearn",
+          "joint_economizer"
+        ],
+        "purpose": "Development-stage comparison; not a pure ablation",
+        "scenarios": [
+          {
+            "case": "building_train_1/fairbanks_1",
+            "role": "cold"
+          },
+          {
+            "case": "building_train_1/phoenix_5",
+            "role": "hot_dry"
+          },
+          {
+            "case": "building_train_2/denver_8",
+            "role": "intermediate_conditions"
+          },
+          {
+            "case": "building_train_2/singapore_1",
+            "role": "hot_humid"
+          }
+        ],
+        "steps": 864
+      },
+      "B": {
+        "methods": [
+          "thermal_interval_tuned",
+          "hourly_heatlearn",
+          "joint_economizer"
+        ],
+        "purpose": "Extended check on additional buildings; not a completely unseen validation set",
+        "scenarios": [
+          {
+            "case": "building_train_4/fairbanks_4",
+            "role": "extended_check_historical_exposure"
+          },
+          {
+            "case": "building_train_4/phoenix_8",
+            "role": "extended_check_historical_exposure"
+          },
+          {
+            "case": "building_train_7/fairbanks_7",
+            "role": "extended_check_historical_exposure"
+          },
+          {
+            "case": "building_train_7/phoenix_3",
+            "role": "extended_check_historical_exposure"
+          }
+        ],
+        "steps": 2016
+      }
+    },
+    "start_timestamp_policy": "Use the timestamp already stored in each scenario config.gin; never override it.",
+    "title": "Transfer policy report evidence suite"
+  },
+  "plan_sha256": "8b523354680bf88e239d3ffb8b9765ffc8e188b96d305a07d52e58437bc819b5"
+}

@@ -1,0 +1,40 @@
+{
+  "protocol": {
+    "scenario": "building_train_1/atlanta_2",
+    "branch": "arbitration",
+    "steps": 864,
+    "seed": 20261205,
+    "occupancy_seed": 17321,
+    "notebook_sha256": "cc0e25be2ac953d8af08cbad937abfb33d614d3a357e83ca1c344c671787f2a1",
+    "runner_sha256": "edad0007c08bac070209755ee0732228d9a6d60a797ba172820fd15bdc1dacf0",
+    "config_sha256": "08533748557ba141464d86a8877823b5ea82616f2bfe60cb454dd46e4c3351a5"
+  },
+  "metrics": {
+    "steps": 864,
+    "total_reward": -0.27943261816108134,
+    "mean_loss": 0.0003234173821308812,
+    "comfort_loss": 7.986292989296354e-06,
+    "energy_loss": 0.00023612866753629298,
+    "carbon_loss": 7.930242316231469e-05
+  },
+  "diagnostics": {
+    "dispatches": 3456,
+    "flow_selected": 224,
+    "hbd_selected": 3232,
+    "proxy_gain_over_hbd_W_sum": 2346.5268041297304,
+    "proxy_gain_over_flow_W_sum": 105212.26746547292,
+    "action_seconds": 82.29972299994552,
+    "timed_actions": 852,
+    "parity_actions": 36,
+    "elapsed_s": 204.95500329999777,
+    "mean_action_ms": 96.59591901402055,
+    "fallbacks": 0,
+    "sanitizer_fixes": {
+      "nonfinite": 0,
+      "clipped": 0,
+      "shape": 0
+    }
+  },
+  "raw_sha256": "2eb3bf2471fc6e66b464bb30950e5d27e15b8c0e6726d33f7785bbded7ddddbd",
+  "pairing_sha256": "5c79e730397f89e33438f9046651aec46a559aa4b3faa82daa015cbbc50166c4"
+}

@@ -1,0 +1,11 @@
+scenario,variant,mae_K,prior_shadow_mae_K,valid_zone_steps,min_samples_per_zone,max_samples_per_zone,note
+building_train_1/fairbanks_1,flow_mix,0.10193596337568758,0.5634627880771306,67212,1715,1728,After 288-step warmup; finite aligned labels with abs(delta_T)<3 K only; shadow shares trajectory and disturbance.
+building_train_1/fairbanks_1,hourly_off,0.10157038020986602,0.5630455176309281,67224,1717,1728,After 288-step warmup; finite aligned labels with abs(delta_T)<3 K only; shadow shares trajectory and disturbance.
+building_train_1/fairbanks_1,hourly_on,0.10151630817165551,0.5629031796310836,67225,1717,1728,After 288-step warmup; finite aligned labels with abs(delta_T)<3 K only; shadow shares trajectory and disturbance.
+building_train_1/fairbanks_1,theta_frozen,0.44367652479234027,0.44367652479234027,67238,1719,1728,After 288-step warmup; finite aligned labels with abs(delta_T)<3 K only; shadow shares trajectory and disturbance.
+building_train_1/fairbanks_1,theta_online,0.10175913764886134,0.5629734037381801,67225,1717,1728,After 288-step warmup; finite aligned labels with abs(delta_T)<3 K only; shadow shares trajectory and disturbance.
+building_train_1/phoenix_5,flow_mix,0.04014564131827788,0.3102088733812567,67296,1723,1728,After 288-step warmup; finite aligned labels with abs(delta_T)<3 K only; shadow shares trajectory and disturbance.
+building_train_2/denver_8,hourly_off,0.02802495590601489,0.1115607072898738,146700,1722,1728,After 288-step warmup; finite aligned labels with abs(delta_T)<3 K only; shadow shares trajectory and disturbance.
+building_train_2/denver_8,hourly_on,0.02802226746675953,0.11156317022156312,146700,1722,1728,After 288-step warmup; finite aligned labels with abs(delta_T)<3 K only; shadow shares trajectory and disturbance.
+building_train_2/denver_8,theta_frozen,0.0785794475203477,0.0785794475203477,146704,1722,1728,After 288-step warmup; finite aligned labels with abs(delta_T)<3 K only; shadow shares trajectory and disturbance.
+building_train_2/denver_8,theta_online,0.028092780432277448,0.1111454215061034,146700,1722,1728,After 288-step warmup; finite aligned labels with abs(delta_T)<3 K only; shadow shares trajectory and disturbance.

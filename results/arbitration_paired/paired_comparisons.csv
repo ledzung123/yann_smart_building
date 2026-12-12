@@ -1,0 +1,3 @@
+scenario,reference,loss_reduction_percent,delta_mean_loss,delta_comfort_loss,delta_energy_loss,delta_carbon_loss
+building_train_1/atlanta_2,flow,7.059487898049361,-2.456583295632435e-05,7.174695604936525e-07,-1.95755944366317e-05,-5.707704999453935e-06
+building_train_1/fairbanks_1,flow,-0.001451927937564151,2.850064346505976e-07,3.5389000865626618e-09,6.609862558161483e-08,2.153539214681116e-07

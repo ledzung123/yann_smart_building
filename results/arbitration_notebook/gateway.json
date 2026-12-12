@@ -1,0 +1,11 @@
+{
+  "source": "submission/smart-buildings-arbitration.ipynb",
+  "sha256": "cc0e25be2ac953d8af08cbad937abfb33d614d3a357e83ca1c344c671787f2a1",
+  "evidence_type": "embedded gateway output; not new paired rollout",
+  "scenario": "building_train_1/atlanta_2",
+  "total_reward": -22.628230747852285,
+  "steps": 8641,
+  "mean_reward": -0.0026187050975410584,
+  "episode_seconds": 934,
+  "public_score": null
+}

@@ -1,0 +1,54 @@
+{
+  "audit_passed": true,
+  "steps": 8641,
+  "loss_change_percent": -1.0985001903124458,
+  "component_deltas": {
+    "loss": -2.876648049606736e-05,
+    "comfort": -4.046512964272535e-05,
+    "energy": 7.207562558392624e-07,
+    "carbon": 1.0977892890818913e-05
+  },
+  "old": {
+    "steps": 8641,
+    "loss": 0.0026187050989845747,
+    "comfort": 4.517188751887263e-05,
+    "energy": 0.0012130111919294226,
+    "carbon": 0.0013605220195362794,
+    "total_reward": -22.628230747852285
+  },
+  "new": {
+    "steps": 8641,
+    "loss": 0.0025899386184885073,
+    "comfort": 4.7067578761472834e-06,
+    "energy": 0.0012137319481852619,
+    "carbon": 0.0013714999124270983,
+    "total_reward": -22.379659610551244
+  },
+  "scope": "Atlanta 30 days, one seed; whole configuration comparison, not isolated mechanism causality",
+  "checked_protocol_keys": [
+    "case",
+    "process_seed",
+    "occupancy_seed",
+    "days",
+    "max_steps",
+    "start_timestamp",
+    "occupancy_normalization_used",
+    "boiler",
+    "warmup_intervention",
+    "source_hashes"
+  ],
+  "raw_sha256_verified": true,
+  "timestamp_occupancy_paired": true,
+  "source_locations": {
+    "arbitration_old": "D:\\smart-building\\research-sandbox\\20261211-joint-dispatch\\tune_old_arbitration\\train\\control",
+    "native": "D:\\smart-building\\research-sandbox\\20261211-joint-dispatch\\native_flow_30d\\native",
+    "native_flow": "D:\\smart-building\\research-sandbox\\20261211-joint-dispatch\\native_flow_30d\\native_flow",
+    "default_native": "D:\\smart-building\\research-sandbox\\20261211-joint-dispatch\\defaults_30d\\native",
+    "default_native_flow": "D:\\smart-building\\research-sandbox\\20261211-joint-dispatch\\defaults_30d\\native_flow"
+  },
+  "missing": [
+    "Native-Flow hot/cold different-building pairs",
+    "verified original author and publication URL",
+    "verified Native-Flow public score"
+  ]
+}

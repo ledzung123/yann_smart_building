@@ -1,0 +1,37 @@
+{
+  "completed": [
+    {
+      "case": "building_train_1/atlanta_2",
+      "branch": "flow",
+      "returncode": 0
+    },
+    {
+      "case": "building_train_1/atlanta_2",
+      "branch": "hbd",
+      "returncode": 0
+    },
+    {
+      "case": "building_train_1/atlanta_2",
+      "branch": "arbitration",
+      "returncode": 0
+    },
+    {
+      "case": "building_train_1/fairbanks_1",
+      "branch": "flow",
+      "returncode": 0
+    },
+    {
+      "case": "building_train_1/fairbanks_1",
+      "branch": "hbd",
+      "returncode": 0
+    },
+    {
+      "case": "building_train_1/fairbanks_1",
+      "branch": "arbitration",
+      "returncode": 0
+    }
+  ],
+  "total": 6,
+  "finished": true,
+  "success": true
+}

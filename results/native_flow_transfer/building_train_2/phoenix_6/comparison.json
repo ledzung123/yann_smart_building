@@ -1,0 +1,27 @@
+{
+  "case": "building_train_2/phoenix_6",
+  "audit_passed": true,
+  "arbitration": {
+    "loss": 0.007617210663507678,
+    "comfort": 0.00014503868168085142,
+    "energy": 0.006072611366546462,
+    "carbon": 0.0013995606207384893,
+    "total_reward": -15.356296697631478,
+    "steps": 2016
+  },
+  "native_flow": {
+    "loss": 0.007517882450465261,
+    "comfort": 2.55573296584882e-05,
+    "energy": 0.006089012550618795,
+    "carbon": 0.0014033125504659164,
+    "total_reward": -15.156051020137966,
+    "steps": 2016
+  },
+  "loss_change_percent": -1.3039971904450054,
+  "parity_steps": 288,
+  "component_deltas": {
+    "comfort": -0.00011948135202236322,
+    "energy": 1.6401184072332986e-05,
+    "carbon": 3.7519297274271786e-06
+  }
+}

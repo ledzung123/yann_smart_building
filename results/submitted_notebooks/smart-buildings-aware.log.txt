@@ -1,4 +1,0 @@
-Episode finished! Total reward: {'agent_0': -24.456475763865456}
-[gateway] building_train_1/atlanta_2: mean reward=-0.0028 over 8641 steps in 806s
-[gateway] mean scenario reward total, for logs only: -0.0028
-

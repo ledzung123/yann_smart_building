@@ -1,0 +1,145 @@
+{
+  "verified": true,
+  "files": [
+    {
+      "path": "runs/A__dual_hysteresis__building_train_1__fairbanks_1/attempt-001/reward_components.csv",
+      "sha256": "db4ac661c8ad60c767d207b7071d4100d29d1da2d7e3011c06e0457c5b41030b",
+      "bytes": 195248
+    },
+    {
+      "path": "runs/A__dual_hysteresis__building_train_1__phoenix_5/attempt-001/reward_components.csv",
+      "sha256": "3a5f7b823bebbd74fcc6b8e157415657a7c39fa6cdbc5b5c9bee7d47c2f7c5bb",
+      "bytes": 197459
+    },
+    {
+      "path": "runs/A__dual_hysteresis__building_train_2__denver_8/attempt-001/reward_components.csv",
+      "sha256": "80b5f566427d8e781b68956c3424701672607011ec8e33e09e0a629bf7377a17",
+      "bytes": 196024
+    },
+    {
+      "path": "runs/A__dual_hysteresis__building_train_2__singapore_1/attempt-001/reward_components.csv",
+      "sha256": "0cdc2218ee9730e612c55aa31ce2b91994b0a5753b955239920f56431a171170",
+      "bytes": 197632
+    },
+    {
+      "path": "runs/A__hourly_heatlearn__building_train_1__fairbanks_1/attempt-001/reward_components.csv",
+      "sha256": "2605fc8803e94040a0da1cf5a859d6778461920e525eae23d1b2dff4e02e3ab3",
+      "bytes": 195269
+    },
+    {
+      "path": "runs/A__hourly_heatlearn__building_train_1__phoenix_5/attempt-001/reward_components.csv",
+      "sha256": "ce0522846af2beb9aebb6fbff31a44d589d672ba1051e65686aa666ac1ab255d",
+      "bytes": 197845
+    },
+    {
+      "path": "runs/A__hourly_heatlearn__building_train_2__denver_8/attempt-001/reward_components.csv",
+      "sha256": "9a8ce6fcc34347cbd7e49479a18a7006e1a3c691d7e0dcf8c9a09a96375a6c30",
+      "bytes": 196133
+    },
+    {
+      "path": "runs/A__hourly_heatlearn__building_train_2__singapore_1/attempt-001/reward_components.csv",
+      "sha256": "a3a3692ccd05712e2b251de481d2dd601356c82a3784729c3fce7289453a383f",
+      "bytes": 198043
+    },
+    {
+      "path": "runs/A__joint_economizer__building_train_1__fairbanks_1/attempt-001/reward_components.csv",
+      "sha256": "e23811ec3a3281938b9b010f2fe1f3ae73f2a9538b9a4d9c0e7d30dc5928c5d0",
+      "bytes": 195321
+    },
+    {
+      "path": "runs/A__joint_economizer__building_train_1__phoenix_5/attempt-001/reward_components.csv",
+      "sha256": "ce0522846af2beb9aebb6fbff31a44d589d672ba1051e65686aa666ac1ab255d",
+      "bytes": 197845
+    },
+    {
+      "path": "runs/A__joint_economizer__building_train_2__denver_8/attempt-001/reward_components.csv",
+      "sha256": "2ad941b658cc80d375abee1fbf0794c7f8bac21c29e477645df86112a1ff33a5",
+      "bytes": 196101
+    },
+    {
+      "path": "runs/A__joint_economizer__building_train_2__singapore_1/attempt-001/reward_components.csv",
+      "sha256": "4d7682ba309886c6e4194f5e4c69a183fe5c6a03c401d7e3e8cafae46724814c",
+      "bytes": 198065
+    },
+    {
+      "path": "runs/A__thermal_interval_tuned__building_train_1__fairbanks_1/attempt-001/reward_components.csv",
+      "sha256": "8862d9da535a20a0a8188255a2fa3852b51aa783602104d446db8a5fbb210940",
+      "bytes": 195211
+    },
+    {
+      "path": "runs/A__thermal_interval_tuned__building_train_1__phoenix_5/attempt-001/reward_components.csv",
+      "sha256": "d5f21c1771174a765bdc236faa645509d638740cd55035ac5868fd1e36f4d601",
+      "bytes": 197262
+    },
+    {
+      "path": "runs/A__thermal_interval_tuned__building_train_2__denver_8/attempt-001/reward_components.csv",
+      "sha256": "2a6a29a909f4793c2437673c39b5daa1c759af0c3f9b6954934abba4be0645e9",
+      "bytes": 196042
+    },
+    {
+      "path": "runs/A__thermal_interval_tuned__building_train_2__singapore_1/attempt-001/reward_components.csv",
+      "sha256": "7a1d4aafb6dab6cd8b9f489b0f651b8175c37d9e38a27c69a47f03da593f2d9a",
+      "bytes": 197373
+    },
+    {
+      "path": "runs/B__hourly_heatlearn__building_train_4__fairbanks_4/attempt-001/reward_components.csv",
+      "sha256": "2019f1920194e656d6bb49f8f064198d9d965593ea22bf1c1b2d4d9e1df7428c",
+      "bytes": 463232
+    },
+    {
+      "path": "runs/B__hourly_heatlearn__building_train_4__phoenix_8/attempt-001/reward_components.csv",
+      "sha256": "cec957e523927834cd2fca9a14bc4975aeb005284ca84f2a1f597c15c4aa7e3c",
+      "bytes": 460850
+    },
+    {
+      "path": "runs/B__hourly_heatlearn__building_train_7__fairbanks_7/attempt-001/reward_components.csv",
+      "sha256": "9774a7eb92fc1161046d11e0cffd44085a007de3136651f9b54d3ea51c819c51",
+      "bytes": 461583
+    },
+    {
+      "path": "runs/B__hourly_heatlearn__building_train_7__phoenix_3/attempt-001/reward_components.csv",
+      "sha256": "dd55c1e673e722999fd61dbc3699d6003f5abfcb02e823600a14a9116425a24a",
+      "bytes": 459759
+    },
+    {
+      "path": "runs/B__joint_economizer__building_train_4__fairbanks_4/attempt-001/reward_components.csv",
+      "sha256": "68a7006afcb1739b808ad159cf6c6e9eabf3397ce6f85d5298196ee2e2ac00e3",
+      "bytes": 463274
+    },
+    {
+      "path": "runs/B__joint_economizer__building_train_4__phoenix_8/attempt-001/reward_components.csv",
+      "sha256": "74ca17f7a0e3436c66483ca966b3168362eeed64b79d469b572d7c8e37e8345b",
+      "bytes": 460957
+    },
+    {
+      "path": "runs/B__joint_economizer__building_train_7__fairbanks_7/attempt-001/reward_components.csv",
+      "sha256": "b412bc887652a3f982b5229d1d1f78c59c3d2c637b28fd9d6dfd3d5ab7b09d3d",
+      "bytes": 461491
+    },
+    {
+      "path": "runs/B__joint_economizer__building_train_7__phoenix_3/attempt-001/reward_components.csv",
+      "sha256": "950d7149d6ca68368464b3eceaf2a3a7322596bd12f95d2ef4ed190a87b46b3b",
+      "bytes": 459731
+    },
+    {
+      "path": "runs/B__thermal_interval_tuned__building_train_4__fairbanks_4/attempt-001/reward_components.csv",
+      "sha256": "3e0d0d43613f1e83f1c0de3fe343fe0b60c323bd0608a4f7cab9bb72af94232a",
+      "bytes": 463135
+    },
+    {
+      "path": "runs/B__thermal_interval_tuned__building_train_4__phoenix_8/attempt-001/reward_components.csv",
+      "sha256": "941ad6cf18590e0fdd62c12820110e17cef38a42216c0f53ea28675b0faf88d5",
+      "bytes": 460502
+    },
+    {
+      "path": "runs/B__thermal_interval_tuned__building_train_7__fairbanks_7/attempt-001/reward_components.csv",
+      "sha256": "e4ea3474a135b75e314a835d3c338b19f63d03e909981bcad028ba0a444d09da",
+      "bytes": 461386
+    },
+    {
+      "path": "runs/B__thermal_interval_tuned__building_train_7__phoenix_3/attempt-001/reward_components.csv",
+      "sha256": "a63d94d3484cb46dbc35e46c2470f7426fde7ee9f1094fa46e8d1aa6d5257b49",
+      "bytes": 459147
+    }
+  ]
+}

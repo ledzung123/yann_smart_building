@@ -1,6 +1,0 @@
-variant,n_valid,mean_paired_relative_percent,mean_default_loss,mean_off_loss,worst_scenario
-hourly_off,4,-0.060947392933202726,0.010031181011604043,0.01003937588655459,building_train_1/phoenix_5
-latch_off,4,-0.5936324932208414,0.010031181011604043,0.010084313116876745,building_train_1/fairbanks_1
-adaptive_preheat_off,4,0.06136030021411387,0.010031181011604043,0.010020705524119117,building_train_1/fairbanks_1
-cooling_adaptation_off,4,-0.5511863897792624,0.010031181011604043,0.010074465278287772,building_train_1/fairbanks_1
-heating_adaptation_off,4,-0.1538081345467346,0.010031181011604043,0.01004884518064839,building_train_1/phoenix_5

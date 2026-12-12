@@ -15,12 +15,17 @@ The competition runs on Kaggle. For the rules, the leaderboard, the submission
 template and how to enter, see the competition page:
 **<https://www.kaggle.com/competitions/neurips-2026-smart-buildings/>**
 
-## Team methods
+## Control methods and retained evidence
 
-All15 submitted controllers and2 retained failed controls are normal Python class/function definitions in [transfer_policy.py](smart_buildings/baselines/transfer_policy.py).
-[Methods and selection guide](docs/methods.md). [Original notebooks and logged results](docs/submitted-notebooks.md).
+Seven controllers are implemented directly in [transfer_policy.py](smart_buildings/baselines/transfer_policy.py): Thermal-Interval, Dual-risk/hysteresis, HeatLearn, Flow-Mix, Demand, Arbitration and Native-Flow Arbitration. The default remains Flow-Mix (joint_economizer).
 
-[Report evidence and raw-data restore guide](docs/evidence-index.md). Large report raw traces are stored losslessly in verified archives; summary tables and figures remain directly accessible.
+- [Experiment runners and analysis](experiments/README.md) reproduce and audit the retained comparisons.
+- [Result tables](results/tables/), [selected historical evidence](results/evidence/), [mechanism comparisons](results/report_completion/) and [Native-Flow transfer tests](results/native_flow_transfer/) contain the evaluation evidence.
+- [Submission notebooks](submission/) retain the exact controller sources required for action-parity checks.
+
+Report documents and LaTeX sources are kept locally and are not included in this repository snapshot. Failed research branches and temporary report-generation scripts are excluded. The simulator, starter-kit baselines and dependencies are retained so the experiments remain runnable.
+
+The grey-box/RLS foundation follows Shieh and Fu (arXiv:2611.33656). HBD components are adapted from elreyleon's alifeofavibecoder notebook; the Native-Flow regime configuration comes from the locally supplied une-vie-viber.ipynb. The retained notebooks and run protocols identify the configurations used. Integration, dispatch arbitration and evaluation are distinguished from these inherited components. Original starter-kit copyright and license notices are preserved.
 
 ## Task
 

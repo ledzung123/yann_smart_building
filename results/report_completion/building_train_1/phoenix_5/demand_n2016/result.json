@@ -1,0 +1,40 @@
+{
+  "protocol": {
+    "scenario": "building_train_1/phoenix_5",
+    "variant": "demand",
+    "steps": 2016,
+    "process_seed": 20261205,
+    "occupancy_seed": 17321,
+    "config_sha256": "1c9d3e36b0cd5604995fa3a37281b59e653626d3b16638c27056f4d854d06283",
+    "policy_sha256": "dc271c4af980e0148a281d8671c75075f56a2606ae3b57368cace2962201eff0",
+    "runner_sha256": "fd9e72fcf5d28d5bbdab64e325b1327feeb2b7752e09ecf0e2190f2d4c02e691",
+    "hourly_ablation": {
+      "old": "target[eligible] = np.maximum(0.08, target[eligible] - correction[eligible])",
+      "new": "target[eligible] = target[eligible]  # ablation: disable only hourly correction"
+    },
+    "frozen_definition": "RLS theta/covariance frozen at initial prior; disturbance/mass still adapt",
+    "prediction_metric": "issued aligned one-step delta forecast, stored before label arrives; prior shadow uses same features/disturbance",
+    "warmup_steps": 288
+  },
+  "metrics": {
+    "mean_loss": 0.012035162473607454,
+    "comfort_loss": 0.00012272209170587038,
+    "energy_loss": 0.009679711420118572,
+    "carbon_loss": 0.00223272896033623,
+    "total_reward": -24.262887546792626,
+    "steps": 2016,
+    "total_electricity_energy_cost": 644.8822841644287,
+    "total_natural_gas_energy_cost": 0.0,
+    "total_carbon_emitted": 338.2002739459276
+  },
+  "diagnostics": {
+    "action_seconds": 160.52084769919747,
+    "timed_actions": 2004,
+    "feedback_zone_steps": 0,
+    "mean_action_ms": 80.10022340279315,
+    "elapsed_s": 563.7045880999649,
+    "fallbacks": 0,
+    "zone_aggregates": {}
+  },
+  "reward_csv_sha256": "801b4f2535e97bf48913ceac6e2b70404def79aa5b19810bb3c5eac979e1a7f7"
+}

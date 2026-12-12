@@ -1,0 +1,13 @@
+{
+  "verified_runs": 12,
+  "matched_pairs": 6,
+  "complete": true,
+  "hashes_and_reward_identity_verified": true,
+  "negative_loss_change_is_better": true,
+  "paired_timestamps_and_occupancy_verified": true,
+  "historical_policy_hashes_preserved": true,
+  "current_source_compatibility_and_config_hashes_verified": true,
+  "current_policy_sha256": "2b8868133fcf54eeb4e0a060380ac98b11c8e27173220a3358a5f2eea286660e",
+  "per_step_reward_decomposition_verified": true,
+  "interpretation": "Frozen means theta/covariance only. Prior shadow MAE uses the online trajectory, not a separate controller. One seed per scenario, no population significance claim."
+}

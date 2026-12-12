@@ -1,0 +1,32 @@
+[
+  {
+    "method": "thermal_interval_tuned",
+    "steps": 360,
+    "exact_action_parity": true,
+    "notebook_sha256": "b59fb6486cbd159fcb2afa37d1219c35780f012b44386f03e0d17d850880c3d7"
+  },
+  {
+    "method": "dual_hysteresis",
+    "steps": 360,
+    "exact_action_parity": true,
+    "notebook_sha256": "f2f99fec1d8b0ed53d8864612c385ff7f10f4beab0d54fb566004d52c3733abd"
+  },
+  {
+    "method": "hourly_heatlearn",
+    "steps": 360,
+    "exact_action_parity": true,
+    "notebook_sha256": "65b62638e1d6fcd74bc9a0e45a32c0910198a14c104420061533c02667281fb8"
+  },
+  {
+    "method": "joint_economizer",
+    "steps": 360,
+    "exact_action_parity": true,
+    "notebook_sha256": "f9308aea39edfd32b8290501045192028e3bed3321f2975153ab52f13c18702b"
+  },
+  {
+    "method": "demand",
+    "steps": 360,
+    "exact_action_parity": true,
+    "notebook_sha256": "237b3ef2e0ea573693da572069c7631bd0c2dcad600eb0b89223cb865ee40dcb"
+  }
+]

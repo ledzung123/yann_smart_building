@@ -1,0 +1,62 @@
+{
+  "arm": "native_flow",
+  "reference": "native",
+  "loss_change_percent": -0.7269082413966288,
+  "component_delta": {
+    "comfort": -1.6372060273420063e-05,
+    "energy": -2.2589262997838293e-06,
+    "carbon": -3.333439733718517e-07
+  },
+  "mean_reward": -0.0025899386184885073,
+  "steps": 8641,
+  "paired_time_occupancy_verified": true,
+  "native": {
+    "steps": 8641,
+    "loss": 0.002608902949035083,
+    "comfort": 2.1078818149567348e-05,
+    "energy": 0.0012159908744850457,
+    "carbon": 0.0013718332564004701,
+    "total_reward": -22.543530383843972
+  },
+  "candidate": {
+    "steps": 8641,
+    "loss": 0.0025899386184885073,
+    "comfort": 4.7067578761472834e-06,
+    "energy": 0.0012137319481852619,
+    "carbon": 0.0013714999124270983,
+    "total_reward": -22.379659610551244
+  },
+  "native_diagnostics": {
+    "occupancy_departures_seen": 1288,
+    "occupancy_departures_credited": 1155,
+    "occupancy_released_zone_steps": 15064,
+    "occupancy_ahu_on_steps": 13612,
+    "occupancy_ahu_off_steps": 20952,
+    "occupancy_shortfall_k": 9.313521823130486,
+    "occupancy_signature": 1.0258007745826614,
+    "occupancy_capacity": 2,
+    "occupancy_day_disabled": 0.0,
+    "occupancy_lead_scale": 0.5,
+    "regime_cold_share": 0.0,
+    "regime_switches": 0
+  },
+  "candidate_diagnostics": {
+    "occupancy_departures_seen": 1288,
+    "occupancy_departures_credited": 1183,
+    "occupancy_released_zone_steps": 15669,
+    "occupancy_ahu_on_steps": 13603,
+    "occupancy_ahu_off_steps": 20961,
+    "occupancy_shortfall_k": 4.354834406872385,
+    "occupancy_arbitration_hbd_or_tie": 28786,
+    "occupancy_arbitration_flowmix": 5778,
+    "occupancy_signature": 1.0159385454499104,
+    "occupancy_capacity": 2,
+    "occupancy_day_disabled": 0.0,
+    "occupancy_lead_scale": 0.5,
+    "regime_cold_share": 0.0,
+    "regime_switches": 0
+  },
+  "native_total_difference_from_user_log": 0.0,
+  "decision": "eligible for climate validation; not a public-score claim",
+  "data_audit_passed": true
+}

@@ -1,9 +1,0 @@
-{
-  "id": "hand_trial",
-  "params": {
-    "risk_multiplier": 1.8,
-    "ema": 0.15,
-    "surplus_target": 0.1,
-    "correction_cap": 0.14
-  }
-}

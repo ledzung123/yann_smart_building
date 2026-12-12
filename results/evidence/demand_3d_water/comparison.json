@@ -1,0 +1,114 @@
+{
+  "steps": 864,
+  "flow_sha256": "f9308aea39edfd32b8290501045192028e3bed3321f2975153ab52f13c18702b",
+  "hbd_sha256": "7636f5d563b1b90e42cecead31af9c80eb79021973656b3ec1b0f22f60d4f1f3",
+  "design": "HBD front end + Flow-Mix plant; HBD water/pump encoder retained",
+  "results": {
+    "flowmix": {
+      "policy": "flowmix",
+      "total_reward": -0.5288883556859219,
+      "total_steps": 864,
+      "avg_reward": -0.0006121393005624095,
+      "avg_occupancy": 14.356481481481481,
+      "avg_zone_temp": 295.17420869370034,
+      "productivity_weight": 0.6,
+      "energy_weight": 0.2,
+      "carbon_weight": 0.2,
+      "total_normalized_productivity_regret": -0.0017582506989128888,
+      "total_normalized_energy_cost": 1.484930500460905,
+      "total_normalized_carbon_emission": 1.1542365377827082,
+      "seconds_per_step": 0.13454404804441664,
+      "n_discrete_action": 5,
+      "n_continuous_action": 92,
+      "num_zone_temp_features": 39,
+      "num_ahus": 4
+    },
+    "hbd": {
+      "policy": "heat_balance_dispatch",
+      "total_reward": -0.27876691245182883,
+      "total_steps": 864,
+      "avg_reward": -0.00032264688941183894,
+      "avg_occupancy": 14.356481481481481,
+      "avg_zone_temp": 295.28637381245267,
+      "productivity_weight": 0.6,
+      "energy_weight": 0.2,
+      "carbon_weight": 0.2,
+      "total_normalized_productivity_regret": -0.011640386825149562,
+      "total_normalized_energy_cost": 1.0171631364210043,
+      "total_normalized_carbon_emission": 0.34175026255252305,
+      "seconds_per_step": 0.13496960975505687,
+      "n_discrete_action": 5,
+      "n_continuous_action": 92,
+      "num_zone_temp_features": 39,
+      "num_ahus": 4,
+      "audit": {
+        "controller_errors": 0,
+        "guarded_steps": 0,
+        "bridge_calls": 0,
+        "sanitizer_fixes": {
+          "nonfinite": 0,
+          "clipped": 0,
+          "shape": 0
+        }
+      }
+    },
+    "hybrid": {
+      "policy": "hbd_demand_flowmix_dispatch",
+      "total_reward": -0.30065749783534557,
+      "total_steps": 864,
+      "avg_reward": -0.00034798321508720554,
+      "avg_occupancy": 14.356481481481481,
+      "avg_zone_temp": 295.25297527067386,
+      "productivity_weight": 0.6,
+      "energy_weight": 0.2,
+      "carbon_weight": 0.2,
+      "total_normalized_productivity_regret": -0.01046710573747589,
+      "total_normalized_energy_cost": 1.1046424117230345,
+      "total_normalized_carbon_emission": 0.36724375365884043,
+      "seconds_per_step": 0.16199657100218315,
+      "n_discrete_action": 5,
+      "n_continuous_action": 92,
+      "num_zone_temp_features": 39,
+      "num_ahus": 4,
+      "audit": {
+        "controller_errors": 0,
+        "guarded_steps": 0,
+        "bridge_calls": 3456,
+        "sanitizer_fixes": {
+          "nonfinite": 0,
+          "clipped": 0,
+          "shape": 0
+        }
+      }
+    },
+    "hybrid_water350": {
+      "policy": "hbd_demand_flowmix_dispatch",
+      "total_reward": -0.5086677853250876,
+      "total_steps": 864,
+      "avg_reward": -0.0005887358626447773,
+      "avg_occupancy": 14.356481481481481,
+      "avg_zone_temp": 295.2549881957901,
+      "productivity_weight": 0.6,
+      "energy_weight": 0.2,
+      "carbon_weight": 0.2,
+      "total_normalized_productivity_regret": -0.01058674073205168,
+      "total_normalized_energy_cost": 1.3696112211036962,
+      "total_normalized_carbon_emission": 1.1419674947974272,
+      "seconds_per_step": 0.13712619962515654,
+      "n_discrete_action": 5,
+      "n_continuous_action": 92,
+      "num_zone_temp_features": 39,
+      "num_ahus": 4,
+      "audit": {
+        "controller_errors": 0,
+        "guarded_steps": 0,
+        "bridge_calls": 3456,
+        "sanitizer_fixes": {
+          "nonfinite": 0,
+          "clipped": 0,
+          "shape": 0
+        }
+      }
+    }
+  }
+}

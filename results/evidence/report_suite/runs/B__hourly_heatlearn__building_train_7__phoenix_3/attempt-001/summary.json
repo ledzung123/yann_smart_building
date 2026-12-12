@@ -1,0 +1,28 @@
+{
+  "status": "complete",
+  "method": "hourly_heatlearn",
+  "scenario": "building_train_7/phoenix_3",
+  "steps": 2016,
+  "requested_steps": 2016,
+  "total_reward": -8.84011987638946,
+  "mean_reward": -0.004384980097415407,
+  "loss": 0.004384980097415407,
+  "comfort_loss": 7.451834069423483e-07,
+  "energy_loss": 0.0034833580908243903,
+  "carbon_loss": 0.0009008768124355303,
+  "first_timestamp": "2023-04-23 06:05:00",
+  "last_timestamp": "2023-04-30 06:00:00",
+  "default_start_timestamp": "2023-04-23 06:00",
+  "actual_start_timestamp": "2023-04-23 06:00:00",
+  "end_reason": "requested_steps_reached",
+  "runtime_seconds": {
+    "environment_creation": 13.973303500009933,
+    "policy_initialization": 0.023869399999966845,
+    "policy_inference_total": 60.476317499997094,
+    "rollout_total": 265.54396459991403,
+    "whole_run": 345.7906488000008
+  },
+  "reward_decomposition_validated": true,
+  "protocol_sha256": "1b2fae1bd62076b634f7d7945c7e6956f9c2b18c35740f4086d759b7674ef40b",
+  "kaggle_score": null
+}

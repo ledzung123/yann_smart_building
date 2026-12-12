@@ -1,0 +1,40 @@
+{
+  "protocol": {
+    "scenario": "building_train_1/fairbanks_1",
+    "branch": "flow",
+    "steps": 864,
+    "seed": 20261205,
+    "occupancy_seed": 17321,
+    "notebook_sha256": "cc0e25be2ac953d8af08cbad937abfb33d614d3a357e83ca1c344c671787f2a1",
+    "runner_sha256": "edad0007c08bac070209755ee0732228d9a6d60a797ba172820fd15bdc1dacf0",
+    "config_sha256": "81f3fbcd5657e7afe2eb098a340334c667a77c1aa188b158a64ec9fb9d36d9d3"
+  },
+  "metrics": {
+    "steps": 864,
+    "total_reward": -16.959902290414902,
+    "mean_loss": 0.019629516539832064,
+    "comfort_loss": 6.610931100750308e-05,
+    "energy_loss": 0.005556084503900315,
+    "carbon_loss": 0.014007322755639541
+  },
+  "diagnostics": {
+    "dispatches": 0,
+    "flow_selected": 0,
+    "hbd_selected": 0,
+    "proxy_gain_over_hbd_W_sum": 0.0,
+    "proxy_gain_over_flow_W_sum": 0.0,
+    "action_seconds": 6.455090000104974,
+    "timed_actions": 852,
+    "parity_actions": 36,
+    "elapsed_s": 120.16348600000492,
+    "mean_action_ms": 7.576396713738232,
+    "fallbacks": 0,
+    "sanitizer_fixes": {
+      "nonfinite": 0,
+      "clipped": 0,
+      "shape": 0
+    }
+  },
+  "raw_sha256": "560c9f685c6294b2f2b8f5c8db811361e127ba118bdf7a0d435e70aa89e70d4d",
+  "pairing_sha256": "e162acc962d5645ac40a065bd3c0a9a4e3cf400cd7fb8e15679085726ef7778e"
+}

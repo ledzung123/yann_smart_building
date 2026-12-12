@@ -1,9 +1,0 @@
-{
-  "policy": "D:\\smart-building\\starter-kit\\smart_buildings\\baselines\\transfer_policy.py",
-  "policy_sha256": "db980daedabd6ed9c13e16e0ab51b3683714c4a73bc59c1316e53de08b48080e",
-  "config": "D:\\smart-building\\starter-kit\\smart_buildings\\training_scenarios\\building_train_1\\atlanta_2\\config.gin",
-  "config_sha256": "08533748557ba141464d86a8877823b5ea82616f2bfe60cb454dd46e4c3351a5",
-  "steps": 2,
-  "restart": null,
-  "local_gateway_base_only": true
-}

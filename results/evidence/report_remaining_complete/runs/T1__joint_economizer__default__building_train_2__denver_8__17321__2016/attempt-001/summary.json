@@ -1,0 +1,31 @@
+{
+  "status": "complete",
+  "method": "joint_economizer",
+  "variant": "default",
+  "scenario": "building_train_2/denver_8",
+  "steps": 2016,
+  "requested_steps": 2016,
+  "total_reward": -9.624792143436903,
+  "mean_reward": -0.004774202452101638,
+  "loss": 0.004774202452101638,
+  "comfort_loss": 0.00032591362963455326,
+  "energy_loss": 0.0012773699992297942,
+  "carbon_loss": 0.003170918826041679,
+  "first_timestamp": "2023-11-05 06:05:00",
+  "last_timestamp": "2023-11-12 06:00:00",
+  "end_reason": "requested_steps_reached",
+  "process_seed": 20261205,
+  "requested_occupancy_seed": 17321,
+  "effective_occupancy_seed": 17321,
+  "effective_convection_seed": 5,
+  "runtime_seconds": {
+    "environment_creation": 17.42935039999429,
+    "policy_initialization": 0.0010477000032551587,
+    "policy_inference_total": 116.8397952997766,
+    "env_step_total": 504.9515138006245,
+    "whole_run": 647.3813295
+  },
+  "mechanism": {},
+  "reward_decomposition_validated": true,
+  "trace_timing_audited": false
+}

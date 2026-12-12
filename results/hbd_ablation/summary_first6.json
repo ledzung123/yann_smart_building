@@ -1,0 +1,74 @@
+{
+    "notebook_sha256":  "7636f5d563b1b90e42cecead31af9c80eb79021973656b3ec1b0f22f60d4f1f3",
+    "config":  "building_train_1/atlanta_2",
+    "steps":  8641,
+    "baseline_reward":  -22.73426637891498,
+    "variants":  [
+                     {
+                         "variant":  "control",
+                         "total_reward":  -22.73426637891498,
+                         "avg_reward":  -0.002630976319744819,
+                         "delta_vs_control":  0.00000000000000,
+                         "productivity_regret":  -0.6527602083966926,
+                         "energy_cost":  52.82164346702848,
+                         "carbon":  58.8914078019734,
+                         "steps":  8641,
+                         "result_file":  "results\\hbd_notebook_variants\\control\\result.json"
+                     },
+                     {
+                         "variant":  "water_350",
+                         "total_reward":  -23.295842990839446,
+                         "avg_reward":  -0.0026959660908273866,
+                         "delta_vs_control":  -0.561576611924466,
+                         "productivity_regret":  -0.6558010147811686,
+                         "energy_cost":  53.3848128044483,
+                         "carbon":  61.12699889091891,
+                         "steps":  8641,
+                         "result_file":  "results\\hbd_notebook_variants\\water_350\\result.json"
+                     },
+                     {
+                         "variant":  "comfort_hard",
+                         "total_reward":  -22.771541793319557,
+                         "avg_reward":  -0.0026352901045387754,
+                         "delta_vs_control":  -0.037275414404577,
+                         "productivity_regret":  -0.6445399585245539,
+                         "energy_cost":  52.98617530442061,
+                         "carbon":  58.937913610112446,
+                         "steps":  8641,
+                         "result_file":  "results\\hbd_notebook_variants\\comfort_hard\\result.json"
+                     },
+                     {
+                         "variant":  "margin_fixed023",
+                         "total_reward":  -23.97846599350396,
+                         "avg_reward":  -0.0027749642394982016,
+                         "delta_vs_control":  -1.24419961458898,
+                         "productivity_regret":  -0.00915113995597494,
+                         "energy_cost":  56.65867495399016,
+                         "carbon":  63.20620152610354,
+                         "steps":  8641,
+                         "result_file":  "results\\hbd_notebook_variants\\margin_fixed023\\result.json"
+                     },
+                     {
+                         "variant":  "elec_w_19",
+                         "total_reward":  -22.71257017607968,
+                         "avg_reward":  -0.002628465475764342,
+                         "delta_vs_control":  0.02169620283530,
+                         "productivity_regret":  -0.6494331812370078,
+                         "energy_cost":  52.74217215086901,
+                         "carbon":  58.872379232532694,
+                         "steps":  8641,
+                         "result_file":  "results\\hbd_notebook_variants\\elec_w_19\\result.json"
+                     },
+                     {
+                         "variant":  "setback_6",
+                         "total_reward":  -22.73426637891498,
+                         "avg_reward":  -0.002630976319744819,
+                         "delta_vs_control":  0.00000000000000,
+                         "productivity_regret":  -0.6527602083966926,
+                         "energy_cost":  52.82164346702848,
+                         "carbon":  58.8914078019734,
+                         "steps":  8641,
+                         "result_file":  "results\\hbd_notebook_variants\\setback_6\\result.json"
+                     }
+                 ]
+}

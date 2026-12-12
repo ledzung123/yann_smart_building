@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "scenario": "building_train_1/atlanta_2",
+      "steps": 144,
+      "exact_action_match": true
+    },
+    {
+      "scenario": "building_train_1/fairbanks_1",
+      "steps": 144,
+      "exact_action_match": true
+    }
+  ],
+  "policy_sha256": "586e8b40793b328073632173fa5a7aca53cb3963e5f6c076f48cfbf6502377f5",
+  "notebook_sha256": "cc0e25be2ac953d8af08cbad937abfb33d614d3a357e83ca1c344c671787f2a1"
+}

@@ -1,0 +1,39 @@
+{
+  "source": "summary_first6.json, restored verbatim from the user attachment",
+  "source_sha256": "39d6478c231c37fd7a220025d96107a1f0a40304a53fc19989d66bd673e00fb4",
+  "contrast": "Within the historical HBD controller; not a decomposition of the public HBD–Flow-Mix gap",
+  "raw_episode_files_available": false,
+  "protocol_note": "Summary records scenario, step count and notebook hash; occupancy/process seeds and boiler mode are not recorded here.",
+  "comparisons": [
+    {
+      "variant": "control",
+      "total_reward": -22.73426637891498,
+      "loss_change_percent": 0.0
+    },
+    {
+      "variant": "water_350",
+      "total_reward": -23.295842990839446,
+      "loss_change_percent": 2.470176967950466
+    },
+    {
+      "variant": "comfort_hard",
+      "total_reward": -22.771541793319557,
+      "loss_change_percent": 0.16396136907741443
+    },
+    {
+      "variant": "margin_fixed023",
+      "total_reward": -23.97846599350396,
+      "loss_change_percent": 5.4727942122773765
+    },
+    {
+      "variant": "elec_w_19",
+      "total_reward": -22.71257017607968,
+      "loss_change_percent": -0.0954339254836234
+    },
+    {
+      "variant": "setback_6",
+      "total_reward": -22.73426637891498,
+      "loss_change_percent": 0.0
+    }
+  ]
+}

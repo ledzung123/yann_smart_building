@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "runs": 6,
+  "pairing_verified": true,
+  "raw_rewards_verified": true,
+  "action_parity_steps_per_run": 36
+}
